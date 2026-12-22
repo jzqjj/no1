@@ -60,8 +60,6 @@
 - `data/seed-status.js`, `data/seed-status.json`: 원작자 정책 자동 확인 결과 (매일 새로 만듦, 직접 고치지 않음)
 - `tests/test-check-seeds.mjs`: 자동 확인 판단 규칙 시험 (저장소 폴더에서 `node tests/test-check-seeds.mjs`)
 - `tests/test-national.mjs`: 복지로 중앙부처 고르는 규칙과 변환 시험 (저장소 폴더에서 `node tests/test-national.mjs`)
-- `api/recommend.js`: AI 정책 추천 서버 함수 (Vercel이 자동으로 실행, 아래 'AI 정책 추천')
-- `tests/test-recommend.mjs`: AI 정책 추천 서버 함수 시험 (실제 AI는 부르지 않음)
 - `scripts/`: 네 곳에서 정책을 가져와 앱 형식으로 바꾸는 수집 프로그램
 - `.github/workflows/collect-ontong.yml`: 매일 한국시간 오전 6시 17분에 수집하고, 바뀐 자료가 있으면 저장소에 올림 (Vercel이 보고 다시 배포)
 - `tools/add_api.py`: 원작자 v29 원본 파일에 이 연동과 표시 기능을 붙이는 도구 (`python3 -I tools/add_api.py 원본폴더 결과폴더`, 원본 글자가 달라졌으면 멈추고 알려 줌). 팀원 v31처럼 연동이 이미 들어 있는 파일에는 쓰지 않고, 바뀐 데이터 연결 부분만 옮겨 붙입니다.
@@ -88,22 +86,6 @@
 - 겹치는 사업: 원작자 정책이나 다른 출처에 같은 이름의 사업이 있으면 한 번만 보입니다 (예: 기초연금은 원작자 정책으로). 다만 '대전', 구 이름으로 시작하는 대전 사업은 이름이 비슷해도 전국 사업과 다른 사업으로 보고 둘 다 보여 줍니다 (예: 대전 청년 월세 지원과 정부 청년월세 지원).
 - 하루 호출 한도: 이 API는 개발계정 하루 100회까지라서, 상세 내용은 `data/national-details.json`에 저장해 두고 하루 최대 60건씩 받습니다. 새로 생긴 서비스와 받은 지 14일 지난 것만 다시 받습니다.
 - 고르는 규칙을 바꾼 뒤에는 `node scripts/collect-national.mjs --rebuild`로 API를 부르지 않고 저장된 자료로 정책 파일만 다시 만들 수 있습니다.
-
-### AI 정책 추천 (Google Gemini 무료 등급)
-'필요한 지원 검색'에 쓰거나 '말로 찾기'로 말한 문장을 AI가 읽고, 앱의 정책 목록 안에서 맞는 정책을 골라 맨 위에 'AI 추천 정책'으로 보여 줍니다. 기기 안 검색 결과는 그 아래에 그대로 남습니다.
-- 구조: 화면(app.js) → 서버 함수 `api/recommend.js`(Vercel) → Google Gemini. 인증키는 서버 함수만 알고, 화면 코드에는 없습니다.
-- 켜는 법 (처음 한 번)
-  1. Google AI Studio(aistudio.google.com)에서 'Get API key'로 Gemini API 키를 만듭니다. 결제 정보를 연결하지 않으면 무료 등급입니다.
-  2. Vercel 대시보드 > 이 프로젝트 > Settings > Environment Variables 에서 이름 `GEMINI_API_KEY`, 값에 키를 넣고 저장합니다. 키는 채팅이나 파일에 붙여 넣지 않습니다.
-  3. Deployments 탭에서 맨 위 배포의 점 세 개 메뉴 > Redeploy 를 누릅니다. 그 뒤부터 AI 추천이 켜집니다.
-- 키를 넣기 전에는 지금과 똑같이 기기 안 검색만 보입니다. AI가 응답하지 않거나 한도를 넘어도 기기 안 검색 결과는 그대로 보입니다.
-- 개인정보: 처음 쓸 때 동의 창을 띄웁니다. 무료 등급은 구글이 입력 내용을 서비스 개선에 쓰고 사람이 검토할 수 있어서, 전화번호, 주민등록번호, 이메일 모양은 보내기 전에 지웁니다. 저장된 프로필은 보내지 않고, 그 순간 입력한 문장과 정책 목록 요약만 보냅니다.
-- 정확성: AI는 앱의 정책 목록 안에서만 고르게 하고, 목록에 없는 번호와 마감된 정책은 화면에서 다시 걸러 냅니다. 최종 자격은 상세보기와 공식 공고로 확인하라는 안내가 함께 나옵니다.
-- 한도: 한 사람이 1분에 5번까지. Gemini 무료 등급의 분당, 하루 한도를 넘으면 안내와 함께 기기 안 검색만 보여 줍니다. 하루 한도는 미국 태평양 시간 자정(한국 시간 오후 4~5시)에 다시 채워집니다.
-- 모델: 기본은 gemini-3.5-flash-lite, 안 되면 gemini-3.1-flash-lite, gemini-2.5-flash-lite 순서로 씁니다. 바꾸려면 `GEMINI_MODEL` 환경 변수에 쉼표로 적습니다.
-- 약관 참고: Gemini API 추가 약관에는 18세 미만 대상 서비스와 의료 판단에 쓰지 못하게 하는 조항이 있어, 이 기능은 청년, 어르신 정책 추천에만 쓰고 건강 확인 화면에는 연결하지 않았습니다.
-- ChatGPT(OpenAI)와 Claude API는 무료 등급이 없어서 이번에는 Gemini만 연결했습니다.
-- 팀원이 새 화면 판을 주면, app.js의 'AI 정책 추천 연결' 부분과 runAiAnalyze 끝의 `aiEnhance(text,extracted)` 호출도 데이터 연결 부분과 함께 옮겨 붙입니다.
 
 ### 예산 소진 사업 고치는 법 (GitHub에서 바로)
 1. 저장소에서 `data/policy-status.js`를 열고 오른쪽 위 연필 모양(Edit) 버튼을 누릅니다.
