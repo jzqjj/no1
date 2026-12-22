@@ -1,4 +1,4 @@
-"""원작자의 대전핏 v29 파일에 공공 API 자동 연동(온통청년, 정부24, 복지로)과 요청한 표시 기능을 붙입니다.
+"""원작자의 대전핏 v29 파일에 공공 API 자동 연동(온통청년, 정부24, 복지로, 복지로 중앙부처)과 요청한 표시 기능을 붙입니다.
 
 사용법: python3 -I tools/add_api.py 원본폴더 결과폴더
 
@@ -6,10 +6,10 @@
  - 결과폴더: 연동을 붙인 파일을 쓸 폴더 (data, scripts, .github 폴더는 따로 복사)
 
 바꾸는 것 (디자인, 문구, 다른 기능은 그대로 둠)
- 1. HTML 3개: data/gov24-policies.js, data/bokjiro-policies.js 를 app.js 보다 먼저 읽게 두 줄 추가.
+ 1. HTML 3개: data/gov24-policies.js, data/bokjiro-policies.js, data/national-policies.js 등을 app.js 보다 먼저 읽게 추가.
     app.js 버전 표시만 v29 에서 v29-api 로 바꿔 브라우저가 옛 app.js를 쓰지 않게 함 (CSS는 그대로).
- 2. app.js 안에 원래 있던 '온통청년 자동 연동' 부분을 온통청년, 정부24, 복지로 세 곳을 읽도록 넓힘.
-    - 같은 사업이 여러 곳에 있으면 한 번만 보임 (원본 정책, 온통청년, 정부24, 복지로 순서로 먼저 있는 것)
+ 2. app.js 안에 원래 있던 '온통청년 자동 연동' 부분을 온통청년, 정부24, 복지로, 복지로 중앙부처 네 곳을 읽도록 넓힘.
+    - 같은 사업이 여러 곳에 있으면 한 번만 보임 (원본 정책, 온통청년, 정부24, 복지로, 복지로 중앙부처 순서로 먼저 있는 것)
     - 원본의 문구 방식('…에서 가져온 저장된 정보입니다')을 그대로 따름
  3. 정책 카드의 출처 이름과 검색어, '연동 정책 보기' 버튼이 출처마다 맞게 나오도록 세 곳을 고침.
  4. 예산 소진: data/policy-status.js 에 적힌 사업은 마감으로 보고 '지난 정책' 탭으로 옮김 (HTML이 이 파일도 읽음).
@@ -53,10 +53,11 @@ def between(t, start, end, new, what):
     return t[:a] + new + t[b:]
 
 
-SOURCES = r"""// ===== 공공 API 자동 연동 시작 (scripts/collect-*.mjs -> data/ontong-policies.js, data/gov24-policies.js, data/bokjiro-policies.js) =====
-// 온통청년(청년정책), 정부24(어르신 정책), 복지로(청년, 어르신 복지서비스)에서 모은 정책을 아래 정책 목록 뒤에 더합니다.
-// 세 파일은 GitHub Actions가 매일 아침 새로 만듭니다. 파일이 없거나 비어 있으면 기존 정책만 보입니다.
-const apiSources=(()=>{const out=[];try{for(const [key,label,kind,aud,home,ownLink,feed] of [['ontong','온통청년','청년정책','청년','https://www.youthcenter.go.kr/',true,window.DAEJEONFIT_API],['gov24','정부24','어르신 정책','어르신','https://www.gov.kr/',true,window.DAEJEONFIT_GOV24],['bokjiro','복지로','청년, 어르신 복지서비스','','https://www.bokjiro.go.kr/',false,window.DAEJEONFIT_BOKJIRO]])if(feed&&typeof feed==='object'&&Array.isArray(feed.policies))out.push({key,label,kind,aud,home,ownLink,feed})}catch(e){}return out})();"""
+SOURCES = r"""// ===== 공공 API 자동 연동 시작 (scripts/collect-*.mjs -> data/ontong-policies.js, data/gov24-policies.js, data/bokjiro-policies.js, data/national-policies.js) =====
+// 온통청년(청년정책), 정부24(어르신 정책), 복지로(대전 청년, 어르신 복지서비스), 복지로 중앙부처(전국 공통 청년, 어르신 복지서비스)에서 모은 정책을 아래 정책 목록 뒤에 더합니다.
+// 네 파일은 GitHub Actions가 매일 아침 새로 만듭니다. 파일이 없거나 비어 있으면 기존 정책만 보입니다.
+// q: '연동 정책 보기' 버튼을 눌렀을 때 넣을 검색어 (없으면 출처 이름)
+const apiSources=(()=>{const out=[];try{for(const [key,label,kind,aud,home,ownLink,feed,q] of [['ontong','온통청년','청년정책','청년','https://www.youthcenter.go.kr/',true,window.DAEJEONFIT_API],['gov24','정부24','어르신 정책','어르신','https://www.gov.kr/',true,window.DAEJEONFIT_GOV24],['bokjiro','복지로','청년, 어르신 복지서비스','','https://www.bokjiro.go.kr/',false,window.DAEJEONFIT_BOKJIRO],['national','복지로 중앙부처','전국 공통 청년, 어르신 복지서비스','','https://www.bokjiro.go.kr/',false,window.DAEJEONFIT_NATIONAL,'중앙부처']])if(feed&&typeof feed==='object'&&Array.isArray(feed.policies))out.push({key,label,kind,aud,home,ownLink,feed,q:q||label})}catch(e){}return out})();"""
 
 KEY = r"""// 비교용 이름: 괄호, 연도, 기호를 지우고, 앞의 지역 이름(대전, 구 이름)과 '노인, 어르신, 무료', 끝의 '지원, 사업, 지급, 서비스' 같은 말을 뗌
 // (예: '대전시 장수축하금'과 '장수축하금 지급'이 같은 이름이 됨)
@@ -65,7 +66,7 @@ const ontongKey=s=>String(s??'').replace(/\([^)]*\)|20\d\d년?|[^가-힣A-Za-z0-
 const ontongSame=(a,b)=>{if(a.length<4||b.length<4)return false;if(a===b)return true;const g=s=>new Set([...s].slice(1).map((c,i)=>s[i]+c)),x=g(a),y=g(b);let n=0;for(const v of x)if(y.has(v))n++;return 2*n/(x.size+y.size)>=0.7};"""
 
 POLICIES = r"""// 이름이 같은 기존 정책이 있으면 기존 정책을 남기고, 기존 정책은 마감됐고 자동 연동 쪽에 새 접수 기간이 있으면 새 공고로 보고 함께 보여 줍니다.
-// 자동 연동끼리 같은 사업이면 먼저 온 쪽(온통청년, 정부24, 복지로 순)만 보여 줍니다.
+// 자동 연동끼리 같은 사업이면 먼저 온 쪽(온통청년, 정부24, 복지로, 복지로 중앙부처 순)만 보여 줍니다.
 function ontongPolicies(sources,seed){
  const ids=new Set(seed.map(p=>p.id)),out=[],seen=[],GU=['동구','중구','서구','유성구','대덕구'];
  // 구 이름이 서로 다른 사업(예: 동구 사업과 서구 사업)은 이름이 비슷해도 다른 사업으로 봄
@@ -107,7 +108,7 @@ function ontongGuide(){
  let html='';
  for(const s of [...apiSources].sort((a,b)=>Number(a.ownLink)-Number(b.ownLink))){
   const n=policies.filter(p=>p.api&&p.api.source===s.key).length,f=s.feed;
-  html+=(s.ownLink?'<br><a class="source-link" href="'+s.home+'" target="_blank" rel="noopener">'+s.label+'</a>':'')+'<p class="small-empty">'+(n?'이 중 '+s.kind+' '+n+'개는 '+s.label+'에서 가져온 저장된 정보입니다.':f.updatedAt?s.label+' 마지막 수집 기록입니다. 현재 추가 수집된 대전 '+s.kind+iga(s.kind)+' 없습니다.':s.label+' 추가 수집 기록이 아직 없습니다.')+(f.updatedOn?' (마지막 확인 '+esc(f.updatedOn)+')':'')+'</p>'+(n?'<button class="textbtn" data-ontong="'+s.key+'">'+s.label+' 연동 정책 보기</button>':'');
+  html+=(s.ownLink?'<br><a class="source-link" href="'+s.home+'" target="_blank" rel="noopener">'+s.label+'</a>':'')+'<p class="small-empty">'+(n?'이 중 '+s.kind+' '+n+'개는 '+s.label+'에서 가져온 저장된 정보입니다.':f.updatedAt?s.label+' 마지막 수집 기록입니다. 현재 추가 수집된 '+(s.key==='national'?'':'대전 ')+s.kind+iga(s.kind)+' 없습니다.':s.label+' 추가 수집 기록이 아직 없습니다.')+(f.updatedOn?' (마지막 확인 '+esc(f.updatedOn)+')':'')+'</p>'+(n?'<button class="textbtn" data-ontong="'+s.key+'">'+s.label+' 연동 정책 보기</button>':'');
  }
  return html;
 }
@@ -200,7 +201,7 @@ def patch_app(t):
     t = once(t, "p.extra,p.api?'온통청년':''].join(' ')", "p.extra,p.api?p.sourceLabel:''].join(' ')", '검색어 (출처 이름)')
     t = once(t, "+' \u00b7 '+(p.api?'온통청년':'공식 안내')+'</span>", "+' \u00b7 '+(p.api?p.sourceLabel:'공식 안내')+'</span>", '정책 카드 출처 이름')
     t = once(t, "document.addEventListener('click',e=>{if(!e.target.closest('[data-ontong]'))return;stopVoice();page='explore';cat='전체';st.audience='청년';query='온통청년';",
-             "document.addEventListener('click',e=>{const b=e.target.closest('[data-ontong]');if(!b)return;const s=apiSources.find(x=>x.key===b.dataset.ontong)||apiSources[0];if(!s)return;stopVoice();page='explore';cat='전체';st.audience=s.aud||'전체';query=s.label;",
+             "document.addEventListener('click',e=>{const b=e.target.closest('[data-ontong]');if(!b)return;const s=apiSources.find(x=>x.key===b.dataset.ontong)||apiSources[0];if(!s)return;stopVoice();page='explore';cat='전체';st.audience=s.aud||'전체';query=s.q;",
              '연동 정책 보기 버튼')
     if 'ontongFeed' in t:
         sys.exit('[멈춤] ontongFeed 가 아직 남아 있어요')
@@ -210,7 +211,7 @@ def patch_app(t):
 def patch_html(t, name):
     t = once(t, f'<script src="data/ontong-policies.js"></script><script src="app.js?v={OLD_VER}"></script>',
              f'<script src="data/policy-status.js"></script><script src="data/ontong-policies.js"></script><script src="data/gov24-policies.js"></script>'
-             f'<script src="data/bokjiro-policies.js"></script><script src="data/seed-status.js"></script><script src="app.js?v={NEW_VER}"></script>',
+             f'<script src="data/bokjiro-policies.js"></script><script src="data/national-policies.js"></script><script src="data/seed-status.js"></script><script src="app.js?v={NEW_VER}"></script>',
              name + ' 데이터 파일 읽기')
     t, _, _ = undot_source(t)
     if DOT in t:

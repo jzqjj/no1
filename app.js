@@ -1021,10 +1021,11 @@ const policySeed=[
   "sourceLabel": "유성구보건소"
  }
 ];
-// ===== 공공 API 자동 연동 시작 (scripts/collect-*.mjs -> data/ontong-policies.js, data/gov24-policies.js, data/bokjiro-policies.js) =====
-// 온통청년(청년정책), 정부24(어르신 정책), 복지로(청년, 어르신 복지서비스)에서 모은 정책을 아래 정책 목록 뒤에 더합니다.
-// 세 파일은 GitHub Actions가 매일 아침 새로 만듭니다. 파일이 없거나 비어 있으면 기존 정책만 보입니다.
-const apiSources=(()=>{const out=[];try{for(const [key,label,kind,aud,home,ownLink,feed] of [['ontong','온통청년','청년정책','청년','https://www.youthcenter.go.kr/',true,window.DAEJEONFIT_API],['gov24','정부24','어르신 정책','어르신','https://www.gov.kr/',true,window.DAEJEONFIT_GOV24],['bokjiro','복지로','청년, 어르신 복지서비스','','https://www.bokjiro.go.kr/',false,window.DAEJEONFIT_BOKJIRO]])if(feed&&typeof feed==='object'&&Array.isArray(feed.policies))out.push({key,label,kind,aud,home,ownLink,feed})}catch(e){}return out})();
+// ===== 공공 API 자동 연동 시작 (scripts/collect-*.mjs -> data/ontong-policies.js, data/gov24-policies.js, data/bokjiro-policies.js, data/national-policies.js) =====
+// 온통청년(청년정책), 정부24(어르신 정책), 복지로(대전 청년, 어르신 복지서비스), 복지로 중앙부처(전국 공통 청년, 어르신 복지서비스)에서 모은 정책을 아래 정책 목록 뒤에 더합니다.
+// 네 파일은 GitHub Actions가 매일 아침 새로 만듭니다. 파일이 없거나 비어 있으면 기존 정책만 보입니다.
+// q: '연동 정책 보기' 버튼을 눌렀을 때 넣을 검색어 (없으면 출처 이름)
+const apiSources=(()=>{const out=[];try{for(const [key,label,kind,aud,home,ownLink,feed,q] of [['ontong','온통청년','청년정책','청년','https://www.youthcenter.go.kr/',true,window.DAEJEONFIT_API],['gov24','정부24','어르신 정책','어르신','https://www.gov.kr/',true,window.DAEJEONFIT_GOV24],['bokjiro','복지로','청년, 어르신 복지서비스','','https://www.bokjiro.go.kr/',false,window.DAEJEONFIT_BOKJIRO],['national','복지로 중앙부처','전국 공통 청년, 어르신 복지서비스','','https://www.bokjiro.go.kr/',false,window.DAEJEONFIT_NATIONAL,'중앙부처']])if(feed&&typeof feed==='object'&&Array.isArray(feed.policies))out.push({key,label,kind,aud,home,ownLink,feed,q:q||label})}catch(e){}return out})();
 const ontongText=v=>String(v??'').replace(/&/g,'＆').replace(/</g,'〈').replace(/>/g,'〉').replace(/"/g,'”').replace(/'/g,'’').replace(/[ \t]*[\u00b7\u318d][ \t]*/g,', ').trim();
 const ontongUrl=v=>{const u=String(v??'').trim();return /^https?:\/\/[^\s"'<>`\\]+$/i.test(u)?u:''};
 // 비교용 이름: 괄호, 연도, 기호를 지우고, 앞의 지역 이름(대전, 구 이름)과 '노인, 어르신, 무료', 끝의 '지원, 사업, 지급, 서비스' 같은 말을 뗌
@@ -1035,7 +1036,7 @@ const ontongSame=(a,b)=>{if(a.length<4||b.length<4)return false;if(a===b)return 
 const ontongCodes=(v,re)=>Array.isArray(v)?v.map(String).filter(c=>re.test(c)):[];
 const ontongGu={'30110':'동구','30140':'중구','30170':'서구','30200':'유성구','30230':'대덕구'};
 // 이름이 같은 기존 정책이 있으면 기존 정책을 남기고, 기존 정책은 마감됐고 자동 연동 쪽에 새 접수 기간이 있으면 새 공고로 보고 함께 보여 줍니다.
-// 자동 연동끼리 같은 사업이면 먼저 온 쪽(온통청년, 정부24, 복지로 순)만 보여 줍니다.
+// 자동 연동끼리 같은 사업이면 먼저 온 쪽(온통청년, 정부24, 복지로, 복지로 중앙부처 순)만 보여 줍니다.
 function ontongPolicies(sources,seed){
  const ids=new Set(seed.map(p=>p.id)),out=[],seen=[],GU=['동구','중구','서구','유성구','대덕구'];
  // 구 이름이 서로 다른 사업(예: 동구 사업과 서구 사업)은 이름이 비슷해도 다른 사업으로 봄
@@ -1096,7 +1097,7 @@ function ontongGuide(){
  let html='';
  for(const s of [...apiSources].sort((a,b)=>Number(a.ownLink)-Number(b.ownLink))){
   const n=policies.filter(p=>p.api&&p.api.source===s.key).length,f=s.feed;
-  html+=(s.ownLink?'<br><a class="source-link" href="'+s.home+'" target="_blank" rel="noopener">'+s.label+'</a>':'')+'<p class="small-empty">'+(n?'이 중 '+s.kind+' '+n+'개는 '+s.label+'에서 가져온 저장된 정보입니다.':f.updatedAt?s.label+' 마지막 수집 기록입니다. 현재 추가 수집된 대전 '+s.kind+iga(s.kind)+' 없습니다.':s.label+' 추가 수집 기록이 아직 없습니다.')+(f.updatedOn?' (마지막 확인 '+esc(f.updatedOn)+')':'')+'</p>'+(n?'<button class="textbtn" data-ontong="'+s.key+'">'+s.label+' 연동 정책 보기</button>':'');
+  html+=(s.ownLink?'<br><a class="source-link" href="'+s.home+'" target="_blank" rel="noopener">'+s.label+'</a>':'')+'<p class="small-empty">'+(n?'이 중 '+s.kind+' '+n+'개는 '+s.label+'에서 가져온 저장된 정보입니다.':f.updatedAt?s.label+' 마지막 수집 기록입니다. 현재 추가 수집된 '+(s.key==='national'?'':'대전 ')+s.kind+iga(s.kind)+' 없습니다.':s.label+' 추가 수집 기록이 아직 없습니다.')+(f.updatedOn?' (마지막 확인 '+esc(f.updatedOn)+')':'')+'</p>'+(n?'<button class="textbtn" data-ontong="'+s.key+'">'+s.label+' 연동 정책 보기</button>':'');
  }
  return html;
 }
@@ -2008,7 +2009,7 @@ document.addEventListener('submit',e=>{
 });
 $('#modal').addEventListener('close',stopVoice);
 window.addEventListener('pagehide',stopVoice);
-document.addEventListener('click',e=>{const b=e.target.closest('[data-ontong]');if(!b)return;const s=apiSources.find(x=>x.key===b.dataset.ontong)||apiSources[0];if(!s)return;stopVoice();page='explore';cat='전체';st.audience=s.aud||'전체';query=s.label;selectedDate='';persist();render();window.scrollTo({top:0,behavior:'instant'})});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ontong]');if(!b)return;const s=apiSources.find(x=>x.key===b.dataset.ontong)||apiSources[0];if(!s)return;stopVoice();page='explore';cat='전체';st.audience=s.aud||'전체';query=s.q;selectedDate='';persist();render();window.scrollTo({top:0,behavior:'instant'})});
 render();
 
 

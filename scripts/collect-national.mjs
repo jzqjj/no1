@@ -4,7 +4,7 @@
 // 이 API는 개발계정 하루 호출 한도가 100회라서 호출을 아낍니다.
 //  - 전체 목록 1회 (원작자 정책 자동 확인도 이 목록을 같이 씀)
 //  - 목록에 생애주기가 없으면 생애주기별 목록 7회
-//  - 상세는 data/national-details.json 에 저장해 두고, 처음 보는 서비스와 오래된 것부터 하루 최대 NATIONAL_MAX_DETAIL(기본 40)회만 새로 받음
+//  - 상세는 data/national-details.json 에 저장해 두고, 처음 보는 서비스와 오래된 것부터 하루 최대 NATIONAL_MAX_DETAIL(기본 60)회만 새로 받음
 //    (상세를 아직 못 받은 서비스는 다음 날 받아서 넣음)
 //
 // 실행: DATA_GO_KR_KEY=인증키 node scripts/collect-national.mjs
@@ -21,7 +21,7 @@ import { saveCache } from './seed-cache.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://apis.data.go.kr/B554287/NationalWelfareInformationsV001/';
-const MAX_DETAIL = Math.max(0, Math.min(80, Number(process.env.NATIONAL_MAX_DETAIL || 40)));
+const MAX_DETAIL = Math.max(0, Math.min(80, Number(process.env.NATIONAL_MAX_DETAIL || 60)));
 const REFRESH_DAYS = 14;   // 상세를 받은 지 이만큼 지나면 다시 받음 (하루 한도 안에서 오래된 것부터)
 
 const args = process.argv.slice(2);

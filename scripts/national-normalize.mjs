@@ -32,6 +32,9 @@ const rowsOf = v => asList(v).map(x => ({
   value: tidy(x?.servSeDetailLink ?? x?.wlfareInfoReldCn)
 })).filter(x => x.name || x.value);
 const isUrl = s => /^https?:\/\//i.test(String(s ?? '').trim());
+// 문장 끝에 바로 붙은 각주('…지급합니다.* 25일이 …')는 다음 줄로 나누고, 줄을 이을 때 문장 끝 마침표는 뗌 ('합니다., 단' 대신 '합니다, 단')
+const notes = s => String(s ?? '').replace(/([.다)])\s*\*+\s*(?=\S)/g, '$1\n');
+const join = ls => ls.map(l => l.replace(/[.。]\s*$/, '')).join(', ');
 
 // 서비스 1건 변환. 서비스 ID나 이름이 이상하면 null
 export function normalizeNational(r, { detail = null, aud = '어르신', life = [], today = new Date(), verifiedOn } = {}) {
@@ -42,11 +45,11 @@ export function normalizeNational(r, { detail = null, aud = '어르신', life = 
   const pick = k => (blank(d[k]) ? r?.[k] : d[k]);
 
   const desc = text(pick('servDgst')) || text(lines(split(d.wlfareInfoOutlCn))[0]);
-  const support = lines(split(pick('alwServCn')));
+  const support = lines(split(notes(pick('alwServCn'))));
   const amount = won(amountText(support, desc) || desc);
   const targetText = pick('tgtrDtlCn') ?? pick('sprtTrgtCn');
-  const target = lines(split(targetText)).map(won);
-  const cond = ['전국 공통 (대전 시민 포함)', ...target].join(', ');
+  const target = lines(split(notes(targetText))).map(won);
+  const cond = join(['전국 공통 (대전 시민 포함)', ...target]);
 
   // 나이: 지원 대상 글의 'OO세 이상', 'OO세~OO세'
   const all = tidy(targetText);
@@ -57,9 +60,10 @@ export function normalizeNational(r, { detail = null, aud = '어르신', life = 
   if (min != null && (min < 10 || min > 100)) min = null;
   if (max != null && (max < 15 || max > 100 || (min != null && max < min))) max = null;
 
-  // 신청 방법: 상세의 신청방법 목록 글, 없으면 신청방법 글
+  // 신청 방법: 상세의 신청방법 목록(applmetList) 중 '신청기관' 줄의 글. 조사, 결정 기관 줄은 신청 방법이 아니라서 뺌
   const applyRows = rowsOf(d.applmetList);
-  const applyText = applyRows.map(x => [x.name, isUrl(x.value) ? '' : x.value].filter(Boolean).join(': ')).filter(Boolean).join('\n') || tidy(d.aplyMtdCn, { keepLines: true });
+  const applyLine = applyRows.find(x => /신청/.test(x.name) && x.value && !isUrl(x.value)) || applyRows.find(x => !/조사|결정/.test(x.name) && x.value && !isUrl(x.value));
+  const applyText = (applyLine ? applyLine.value : '') || tidy(d.aplyMtdCn, { keepLines: true });
   const how = methodText(split(applyText));
   const applyUrl = url(applyRows.map(x => x.value).find(isUrl) || (tidy(applyText).match(/https?:\/\/[^\s()<>"']+/) || [])[0]);
   const contactRows = rowsOf(d.inqplCtadrList).filter(x => !isUrl(x.value));
@@ -111,11 +115,11 @@ export function normalizeNational(r, { detail = null, aud = '어르신', life = 
     official: true,
     verifiedOn: verifiedOn || today.toISOString().slice(0, 10).replace(/-/g, '.'),
     deadlineTime: '',
-    agencyRole: '담당: ' + ([ministry, org].filter(Boolean).join(' ') || '중앙부처'),
+    agencyRole: '담당: ' + ((org && !ministry.includes(org) ? [ministry, org] : [ministry]).filter(Boolean).join(' ') || '중앙부처'),
     sourceNote: '복지로(한국사회보장정보원 중앙부처 복지서비스)에서 자동으로 가져온 전국 공통 정책입니다.',
     api: { source: 'national', scope: 'national', serviceId: id, life, theme: themes, household: names(pick('trgterIndvdlArray')), ministry }
   };
-  if (!blank(d.slctCritCn)) p.selectionRule = cut(won(lines(split(d.slctCritCn)).join(', ')), 120);
+  if (!blank(d.slctCritCn)) p.selectionRule = cut(won(join(lines(split(notes(d.slctCritCn))))), 120);
   const links = [[applyUrl, '신청 페이지'], [homepage, '관련 홈페이지']].filter(([u], i, a) => u && u !== p.source && a.findIndex(([v]) => v === u) === i);
   if (links[0]) { p.source2 = links[0][0]; p.source2Label = links[0][1]; }
   if (links[1]) { p.source3 = links[1][0]; p.source3Label = links[1][1]; }
