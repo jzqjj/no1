@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T14:09:32.527Z",
+ "updatedAt": "2026-12-22T14:30:14.184Z",
  "updatedOn": "2026.12.22",
  "counts": {
   "present": 21,
@@ -110,7 +110,7 @@
   "official-y11": {
    "links": [
     "gov24-135200005027",
-    "bokjiro-WLF00005411"
+    "national-WLF00005411"
    ],
    "checkedOn": "2026.12.22",
    "result": "present",
@@ -124,7 +124,7 @@
   "official-s2": {
    "links": [
     "gov24-SSE000000050",
-    "bokjiro-WLF00003191"
+    "national-WLF00003191"
    ],
    "checkedOn": "2026.12.22",
    "result": "present",
@@ -165,7 +165,7 @@
   "official-s6": {
    "links": [
     "gov24-SSE000000170",
-    "bokjiro-WLF00001164"
+    "national-WLF00001164"
    ],
    "checkedOn": "2026.12.22",
    "result": "present",
@@ -231,7 +231,7 @@
   },
   "official-s13": {
    "links": [
-    "bokjiro-WLF00003213"
+    "national-WLF00003213"
    ],
    "checkedOn": "2026.12.22",
    "result": "present",
@@ -245,7 +245,7 @@
   "official-y14": {
    "links": [
     "ontong-20260107005400212076",
-    "bokjiro-WLF00005567"
+    "national-WLF00005567"
    ],
    "checkedOn": "2026.12.22",
    "result": "present",
@@ -286,7 +286,7 @@
   "official-y19": {
    "links": [
     "gov24-B55370100044",
-    "bokjiro-WLF00006266"
+    "national-WLF00006266"
    ],
    "checkedOn": "2026.12.22",
    "result": "present",
@@ -300,7 +300,7 @@
   "official-s16": {
    "links": [
     "gov24-SPE000000060",
-    "bokjiro-WLF00001136"
+    "national-WLF00001136"
    ],
    "checkedOn": "2026.12.22",
    "result": "present",
