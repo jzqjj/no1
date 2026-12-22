@@ -26,6 +26,29 @@ export function pickNational(r, life = [], households = []) {
   return null;
 }
 
+// 응답 글에 섞여 오는 HTML 문자 표기(&#9312; 같은 번호, &rsquo; 같은 이름)를 실제 글자로 바꿈. 안전한 글자로 바꾸는 일은 그 뒤에 따로 함
+const ENTITY = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ', rsquo: '’', lsquo: '‘', rdquo: '”', ldquo: '“', middot: ',', divide: '÷', times: '×', hellip: '…', ndash: '-', mdash: '-', bull: '-', sim: '~', middle: ',', lowast: '*', prime: '′', rarr: '→', larr: '←' };
+export function decodeEntities(s) {
+  let out = String(s ?? '');
+  for (let i = 0; i < 2 && /&(#\d+|#x[0-9a-f]+|[a-z]+);/i.test(out); i++) {
+    out = out.replace(/&(#\d+|#x[0-9a-f]+|[a-z]+);/gi, (m, v) => {
+      if (v[0] === '#') { const n = v[1] === 'x' || v[1] === 'X' ? parseInt(v.slice(2), 16) : Number(v.slice(1)); return n > 31 && n < 0x110000 ? String.fromCodePoint(n) : ''; }
+      return ENTITY[v.toLowerCase()] ?? m;
+    });
+  }
+  return out;
+}
+const decodeDeep = v => (typeof v === 'string' ? decodeEntities(v) : Array.isArray(v) ? v.map(decodeDeep) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, decodeDeep(x)])) : v);
+
+// 개인이 아니라 기관, 사업주, 단체, 대학 등을 지원하는 사업이거나, 섬, 벽지 주민만 받는 사업이면 그 까닭 (대전 시민이 신청하는 정책이 아니라서 뺌)
+export function notForResidents(detail) {
+  const target = tidy(decodeEntities(detail?.tgtrDtlCn ?? detail?.sprtTrgtCn));
+  const first = target.split(/(?<=다)\.\s|\n/)[0] || target;
+  if (/(사업주|사업장|기업|법인|단체|대학|기관|지방자치단체|지자체)(을|를)\s*(지원|대상으로)/.test(first)) return '기관, 사업주, 단체 대상';
+  if (/도서\s*벽지|도서\s*지역|섬\s*지역/.test(target)) return '섬, 벽지 주민 대상';
+  return null;
+}
+
 // 상세의 하위 목록(신청방법, 문의처, 관련 누리집) 한 줄: 이름과 내용(주소, 전화번호, 설명)
 const rowsOf = v => asList(v).map(x => ({
   name: text(x?.servSeDetailNm ?? x?.wlfareInfoReldNm),
@@ -37,8 +60,8 @@ const notes = s => String(s ?? '').replace(/([.다)])\s*\*+\s*(?=\S)/g, '$1\n');
 const join = ls => ls.map(l => l.replace(/[.。]\s*$/, '')).join(', ');
 
 // 서비스 1건 변환. 서비스 ID나 이름이 이상하면 null
-export function normalizeNational(r, { detail = null, aud = '어르신', life = [], today = new Date(), verifiedOn } = {}) {
-  const d = detail || {};
+export function normalizeNational(r0, { detail = null, aud = '어르신', life = [], today = new Date(), verifiedOn } = {}) {
+  const d = decodeDeep(detail || {}), r = decodeDeep(r0 || {});
   const id = String(r?.servId ?? d.servId ?? '').trim();
   const name = text(r?.servNm ?? d.servNm);
   if (!/^[0-9A-Za-z_-]{4,60}$/.test(id) || !name) return null;

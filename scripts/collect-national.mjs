@@ -10,12 +10,13 @@
 // 실행: DATA_GO_KR_KEY=인증키 node scripts/collect-national.mjs
 // 점검: NATIONAL_DEBUG=1 을 붙이면 응답 모양만 실행 기록에 남기고 정책 파일은 쓰지 않음 (인증키는 남기지 않음)
 // 시험: node scripts/collect-national.mjs --from-dir 폴더 --out 폴더   (폴더의 list.json, life.json, details.json 으로, 인터넷 없이)
+// 다시 만들기: node scripts/collect-national.mjs --rebuild   (API를 부르지 않고 저장해 둔 목록, 상세로 정책 파일만 새로 만듦. 고르는 규칙을 바꿨을 때)
 
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseXml, asList } from './xml-lite.mjs';
-import { LIFE, lifeNames, pickNational, normalizeNational } from './national-normalize.mjs';
+import { LIFE, lifeNames, pickNational, normalizeNational, notForResidents } from './national-normalize.mjs';
 import { names } from './bokjiro-normalize.mjs';
 import { saveCache } from './seed-cache.mjs';
 
@@ -26,6 +27,7 @@ const REFRESH_DAYS = 14;   // 상세를 받은 지 이만큼 지나면 다시 �
 
 const args = process.argv.slice(2);
 const fromDir = args.includes('--from-dir') ? resolve(args[args.indexOf('--from-dir') + 1]) : null;
+const REBUILD = args.includes('--rebuild');
 const OUT = args.includes('--out') ? resolve(args[args.indexOf('--out') + 1]) : join(ROOT, 'data');
 const DEBUG = process.env.NATIONAL_DEBUG === '1';
 const now = new Date();
@@ -104,6 +106,9 @@ function trimDetail(d) {
   }
   return out;
 }
+// 목록에서 남길 것 (다시 만들기용)
+const ROW_KEYS = ['servId', 'servNm', 'servDgst', 'servDtlLink', 'jurMnofNm', 'jurOrgNm', 'lifeArray', 'trgterIndvdlArray', 'intrsThemaArray', 'onapPsbltYn', 'sprtCycNm', 'srvPvsnNm', 'rprsCtadr', 'svcfrstRegTs'];
+const trimRow = r => Object.fromEntries(ROW_KEYS.filter(k => r?.[k] != null && typeof r[k] !== 'object').map(k => [k, String(r[k]).slice(0, 1000)]));
 const short = v => (typeof v === 'string' ? (v.length > 300 ? v.slice(0, 300) + '…' : v) : Array.isArray(v) ? v.slice(0, 3).map(short) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, short(x)])) : v);
 const daysSince = d => (today - new Date(String(d) + 'T00:00:00Z')) / 86400000;
 
@@ -113,7 +118,10 @@ async function main() {
   let rows, lifeMap = null;
   const cache = (() => { try { return existsSync(detailsPath) ? JSON.parse(readFileSync(detailsPath, 'utf8')).items || {} : {}; } catch { return {}; } })();
 
-  if (fromDir) {
+  if (REBUILD) {
+    rows = Object.values(cache).map(c => c.row).filter(r => r && r.servId); rows.complete = true;
+    console.log(`저장해 둔 목록 ${rows.length}건으로 다시 만들어요 (API 호출 없음).`);
+  } else if (fromDir) {
     const read = f => (existsSync(join(fromDir, f)) ? JSON.parse(readFileSync(join(fromDir, f), 'utf8')) : null);
     rows = asList(read('list.json')); rows.complete = true;
     const life = read('life.json');
@@ -180,7 +188,7 @@ async function main() {
   }
 
   // 상세 받기: 처음 보는 서비스 먼저, 그다음 오래된 것. 하루 한도를 넘지 않게 MAX_DETAIL 회까지
-  if (!fromDir) {
+  if (!fromDir && !REBUILD) {
     const fresh = pickedAll.filter(x => !cache[x.id]);
     const stale = pickedAll.filter(x => cache[x.id] && daysSince(cache[x.id].fetchedOn) >= REFRESH_DAYS).sort((a, b) => String(cache[a.id].fetchedOn).localeCompare(String(cache[b.id].fetchedOn)));
     let got = 0, failed = 0;
@@ -201,13 +209,17 @@ async function main() {
     console.log(`상세: 새로 ${got}건 받음, 실패 ${failed}건 (처음 보는 서비스 ${fresh.length}건, 다시 받을 때가 된 서비스 ${stale.length}건)`);
   }
 
-  // 변환: 상세가 있는 서비스만 넣음. 상세의 가구 상황에 보훈 대상만 있으면 뺌
-  const policies = [];
+  // 변환: 상세가 있는 서비스만 넣음. 상세의 가구 상황에 보훈 대상만 있으면 빼고,
+  // 기관, 사업주, 단체를 지원하는 사업이나 섬, 벽지 주민만 받는 사업도 뺌 (대전 시민이 신청하는 정책이 아님)
+  const policies = [], skipped = {};
   let waiting = 0, broken = 0;
   for (const x of pickedAll) {
     const c = cache[x.id];
     if (!c) { waiting++; continue; }
-    if (!pickNational(x.r, x.life, names(c.detail?.trgterIndvdlArray ?? x.r.trgterIndvdlArray))) continue;
+    c.row = trimRow(x.r);
+    if (!pickNational(x.r, x.life, names(c.detail?.trgterIndvdlArray ?? x.r.trgterIndvdlArray))) { skipped['보훈 대상'] = (skipped['보훈 대상'] || 0) + 1; continue; }
+    const why = notForResidents(c.detail);
+    if (why) { skipped[why] = (skipped[why] || 0) + 1; continue; }
     const p = normalizeNational(x.r, { detail: c.detail, aud: x.aud, life: x.life, today, verifiedOn });
     if (!p) { broken++; continue; }
     policies.push(p);
@@ -217,14 +229,15 @@ async function main() {
   // 저장된 상세는 지금 고른 서비스 것만 남김
   const keepIds = new Set(pickedAll.map(x => x.id));
   const items = Object.fromEntries(Object.entries(cache).filter(([id]) => keepIds.has(id)).sort(([a], [b]) => a.localeCompare(b)));
-  const payload = { updatedAt: now.toISOString(), updatedOn: verifiedOn, source: '복지로 중앙부처 복지서비스', fetched: rows.length, picked: pickedAll.length, waiting, count: policies.length, policies };
+  const payload = { updatedAt: now.toISOString(), updatedOn: verifiedOn, source: '복지로 중앙부처 복지서비스', fetched: rows.length, picked: pickedAll.length, waiting, skipped, count: policies.length, policies };
   mkdirSync(OUT, { recursive: true });
   writeFileSync(join(OUT, 'national-policies.json'), JSON.stringify(payload, null, 1) + '\n');
   writeFileSync(join(OUT, 'national-policies.js'),
     '/* 자동으로 만든 파일입니다. 직접 고치지 마세요. scripts/collect-national.mjs 가 매일 새로 만듭니다. */\n' +
     'window.DAEJEONFIT_NATIONAL=' + JSON.stringify(payload) + ';\n');
   writeFileSync(detailsPath, JSON.stringify({ 설명: '중앙부처 복지서비스 상세 응답을 저장해 둔 것입니다. 하루 호출 한도 때문에 scripts/collect-national.mjs 가 다시 쓰고, 오래된 것부터 새로 받습니다.', updatedAt: now.toISOString(), items }, null, 1) + '\n');
-  console.log(`중앙부처 복지서비스 ${rows.length}건 중 ${pickedAll.length}건을 골라 ${policies.length}건을 저장했어요. (상세를 기다리는 서비스 ${waiting}건, 형식 오류 ${broken}건, API 호출 ${calls}회)`);
+  const skipText = Object.entries(skipped).map(([k, v]) => `${k} ${v}건`).join(', ');
+  console.log(`중앙부처 복지서비스 ${rows.length}건 중 ${pickedAll.length}건을 골라 ${policies.length}건을 저장했어요. (뺀 것: ${skipText || '없음'}, 상세를 기다리는 서비스 ${waiting}건, 형식 오류 ${broken}건, API 호출 ${calls}회)`);
   for (const p of policies.slice(0, 30)) console.log(`  - [${p.aud}] ${p.name} | ${p.type} | ${p.period}`);
 }
 

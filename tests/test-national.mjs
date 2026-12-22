@@ -2,7 +2,7 @@
 // tests/fixtures 의 목록, 상세는 실제 응답 모양을 줄여 둔 것입니다 (긴 글은 잘림)
 import assert from 'node:assert';
 import { readFileSync } from 'node:fs';
-import { pickNational, normalizeNational, lifeNames } from '../scripts/national-normalize.mjs';
+import { pickNational, normalizeNational, lifeNames, notForResidents, decodeEntities } from '../scripts/national-normalize.mjs';
 
 const list = JSON.parse(readFileSync(new URL('./fixtures/national-list.json', import.meta.url), 'utf8'));
 const details = JSON.parse(readFileSync(new URL('./fixtures/national-details.json', import.meta.url), 'utf8'));
@@ -34,4 +34,15 @@ ok(!JSON.stringify(p).includes('\u00b7'), '가운뎃점 없음');
 const y = normalizeNational(row('WLF00001175'), { detail: details.WLF00001175, aud: '청년', life: ['청소년', '청년'], today });
 ok(y.aud === '청년' && y.amount.includes('50만원') && y.source.startsWith('https://www.bokjiro.go.kr/'), '청년 서비스: ' + y.amount);
 ok(normalizeNational({ servId: 'x', servNm: '' }, {}) === null, '이상한 자료는 null');
+
+// 대전 시민이 신청하는 정책이 아닌 것
+ok(notForResidents({ tgtrDtlCn: '60세 이상인 근로자의 수가 증가하는 사업주를 지원합니다' }) === '기관, 사업주, 단체 대상', '사업주 지원');
+ok(notForResidents({ tgtrDtlCn: '보건복지부로부터 운영을 위탁받은 법인을 지원합니다' }) === '기관, 사업주, 단체 대상', '법인 지원');
+ok(notForResidents({ tgtrDtlCn: '비영리민간단체 등 등록 단체를 대상으로합니다' }) === '기관, 사업주, 단체 대상', '단체 대상');
+ok(notForResidents({ tgtrDtlCn: '도서벽지 등에 거주하는 55세 이상 배뇨장애 의심자' }) === '섬, 벽지 주민 대상', '섬, 벽지');
+ok(notForResidents(details.WLF00001164) === null && notForResidents(details.WLF00001175) === null, '개인 대상은 남김 (시설 보호종료 청년 포함)');
+// HTML 문자 표기
+ok(decodeEntities('&#9312;수급자 &rsquo;확인서&lsquo; &divide; 12 &amp;#9313;') === '①수급자 ’확인서‘ ÷ 12 ②', '문자 표기 풀기');
+const e = normalizeNational({ servId: 'WLF00000001', servNm: '시험 &middot; 서비스' }, { detail: { tgtrDtlCn: '65세 이상 &#9312;수급자, &#9313;차상위' }, aud: '어르신', today });
+ok(e.condition.includes('①수급자, ②차상위') && !e.name.includes('&') && !JSON.stringify(e).includes('＆#'), '변환 뒤 문자 표기 없음: ' + e.condition);
 console.log(`중앙부처 변환 규칙 시험 ${n}개 통과`);

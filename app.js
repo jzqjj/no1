@@ -1041,7 +1041,9 @@ function ontongPolicies(sources,seed){
  const ids=new Set(seed.map(p=>p.id)),out=[],seen=[],GU=['동구','중구','서구','유성구','대덕구'];
  // 구 이름이 서로 다른 사업(예: 동구 사업과 서구 사업)은 이름이 비슷해도 다른 사업으로 봄
  const guOf=(n,d)=>GU.includes(d)?d:((String(n??'').match(/(동구|중구|서구|유성구|대덕구)/)||[])[1]||'');
- const seedInfo=seed.map(p=>({k:ontongKey(p.name),aud:p.aud,gu:guOf(p.name,p.district),closed:Boolean((p.deadline&&remaining(p.deadline)<0)||/종료|마감/.test(p.status||''))})).filter(s=>s.k.length>=4);
+ // 대전, 구 이름으로 시작하는 원작자 정책은 대전 사업이라서, 전국 공통 사업(중앙부처 등)과 이름이 같아도 다른 사업으로 봄 (예: 대전 청년 월세 지원과 정부 청년월세 지원)
+ const LOCAL=/^\s*(대전광역시|대전시|대전|동구|중구|서구|유성구|대덕구)/;
+ const seedInfo=seed.map(p=>({k:ontongKey(p.name),aud:p.aud,gu:guOf(p.name,p.district),local:LOCAL.test(p.name),closed:Boolean((p.deadline&&remaining(p.deadline)<0)||/종료|마감/.test(p.status||''))})).filter(s=>s.k.length>=4);
  const day=v=>/^\d{4}-\d{2}-\d{2}$/.test(v??'')?v:null,age=v=>Number.isInteger(v)&&v>0&&v<120?v:null;
  for(const s of sources)for(const r of s.feed.policies){
   if(!r||typeof r!=='object'||!new RegExp('^'+s.key+'-[0-9A-Za-z_-]{4,60}$').test(String(r.id))||ids.has(r.id)||seedLinked.has(String(r.id)))continue;
@@ -1049,13 +1051,13 @@ function ontongPolicies(sources,seed){
   const aud=s.aud||(['청년','어르신'].includes(r.aud)?r.aud:'');   // 복지로처럼 청년, 어르신이 섞인 자료는 정책마다 대상이 있음
   if(!name||!type||!aud)continue;
   const key=ontongKey(name),scope=['local','nearby','national'].includes(a.scope)?a.scope:'',gu=guOf(name,r.district);
-  const same=x=>x.aud===aud&&!(x.gu&&gu&&x.gu!==gu)&&(scope==='national'?x.k===key:ontongSame(key,x.k));
+  const same=x=>x.aud===aud&&!(x.gu&&gu&&x.gu!==gu)&&(scope==='national'?x.k===key&&!x.local:ontongSame(key,x.k));
   const dup=seedInfo.find(same);
   // 새 공고로 보려면: 온통청년은 마감 전이면 되고, 접수 기간 정보가 없는 정부24, 복지로는 실제 마감일이 있어야 함
   const open=!(day(r.deadline)&&remaining(day(r.deadline))<0)&&!/마감/.test(r.status||'')&&(s.key==='ontong'||Boolean(day(r.deadline)));
   if(dup&&!(dup.closed&&open))continue;
   if(seen.some(same))continue;
-  ids.add(r.id);seen.push({k:key,aud,gu});
+  ids.add(r.id);seen.push({k:key,aud,gu,local:scope!=='national'});
   const p={id:r.id,name,type,aud,min:age(r.min),max:age(r.max),amount:ontongText(r.amount)||'공고문에서 지원 내용 확인',desc:ontongText(r.desc),condition:ontongText(r.condition)||'공고문에서 신청 자격 확인',extra:ontongText(r.extra),docs:(Array.isArray(r.docs)?r.docs:[]).map(ontongText).filter(Boolean).slice(0,8),start:day(r.start),deadline:day(r.deadline),period:ontongText(r.period)||'신청 일정 확인',method:ontongText(r.method)||'공고문에서 신청 방법 확인',status:ontongText(r.status),source:ontongUrl(r.source)||s.home,sourceLabel:s.label,official:true,verifiedOn:ontongText(r.verifiedOn||s.feed.updatedOn),deadlineTime:'',sourceNote:ontongText(r.sourceNote),
    api:{source:s.key,scope,nationwide:a.nationwide===true,zip:ontongCodes(a.zip,/^\d{5}$/),job:ontongCodes(a.job,/^\d{7}$/),school:ontongCodes(a.school,/^\d{7}$/),major:ontongCodes(a.major,/^\d{7}$/),sbiz:ontongCodes(a.sbiz,/^\d{7}$/),mrg:/^\d{7}$/.test(a.mrg??'')?a.mrg:'',earn:/^\d{7}$/.test(a.earn??'')?a.earn:''}};
   if(!p.docs.length)p.docs=['공고문에서 제출서류 확인'];
