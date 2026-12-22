@@ -152,6 +152,7 @@ async function nationalList(key) {
     console.log(`중앙부처 복지서비스 목록 ${page}쪽: ${list.length}건 (전체 ${total}건)`);
     if (!list.length) break;
   }
+  if (rows.length < total) throw new Error(`전체 ${total}건 중 ${rows.length}건만 받았어요`);
   return rows;
 }
 
@@ -188,18 +189,28 @@ export function decide(seed, links, lists, prev, day) {
   const order = { ontong: 0, gov24: 1, national: 2, local: 3 };
   const best = present.map(c => c.ref).sort((a, b) => (a.end ? 0 : 1) - (b.end ? 0 : 1) || order[a.src] - order[b.src])[0];
   const label = LABEL[best.src];
-  const note = `${label} 자동 확인 ${dotted(day)}${best.periodText ? ', 신청 기간: ' + best.periodText : ''}.`;
+  const pt = String(best.periodText || '').replace(/\s+/g, ' ').trim();
+  // 원작자가 적은 마감일과 API 기간이 다르면 (다른 기수의 기간일 수 있음) 헷갈리지 않게 기간은 적지 않음
+  const conflict = Boolean(seed.deadline && best.end && best.end !== seed.deadline);
+  const note = `${label} 자동 확인 ${dotted(day)}, ${pt && !conflict ? '신청 기간: ' + (pt.length > 60 ? pt.slice(0, 59) + '…' : pt) : '공고 게시 중'}.`;
   const res = { ...out, result: 'present', source: best.src, sourceId: best.id, sourceUrl: best.url, lastMod: best.lastMod, goneSince: null, note };
   const closedNow = seedClosed(seed, day);
   // 1) 원작자 정책은 끝났는데 API에 앞으로의 새 접수 기간이 있음: 새 기간으로 바꿈
-  if (closedNow && best.start && best.end && best.end >= day && (!seed.deadline || best.start > seed.deadline)) {
+  //    (연도가 이름에 붙은 정책처럼 새 기간으로 바꾸면 안 되는 것은 짝 목록에 renew: false 로 적음)
+  const noRenew = links.some(l => l.renew === false);
+  if (!noRenew && closedNow && best.start && best.end && best.end >= day && (!seed.deadline || best.start > seed.deadline)) {
     return { ...res, result: 'renewed', patch: { start: best.start, deadline: best.end, period: `${short(best.start, best.end)} (${label} 자동 확인)`, status: '' },
       note: `${label} 자동 확인 ${dotted(day)}, 새 접수 기간 반영.` };
   }
   // 2) 마감일이 없는 정책: API가 마감이라고 하면 닫고, 앞으로의 접수 기간이 있으면 날짜를 넣음
+  //    닫는 것은 오늘 모든 목록을 받았고, 목록에 있는 짝이 모두 마감을 가리킬 때만 (복지로처럼 기간이 없는 짝이 남아 있으면 닫지 않음)
   if (!seed.deadline && !closedNow) {
-    if (best.kind === 'closed' || (best.end && best.end < day)) return { ...res, result: 'closed', patch: { status: '접수 마감' } };
-    if (best.start && best.end && best.end >= day) return { ...res, result: 'dated', patch: { start: best.start, deadline: best.end } };
+    const ended = r => r.kind === 'closed' || Boolean(r.end && r.end < day);
+    if (known.length === checks.length && present.every(c => ended(c.ref))) return { ...res, result: 'closed', patch: { status: '접수 마감' } };
+    if (best.start && best.end && best.end >= day)
+      return { ...res, result: 'dated', patch: { start: best.start, deadline: best.end, period: `${short(best.start, best.end)} (${label} 자동 확인)${seed.period ? ', ' + seed.period : ''}`,
+        // '일정 확인'처럼 날짜를 몰라서 붙인 상태 글은 날짜가 생기면 지워서 마감까지 남은 날(D-n)이 보이게 함
+        ...(/^(일정 확인|접수 일정 확인|모집 일정 확인|일정 문의)$/.test(String(seed.status || '').trim()) ? { status: '' } : {}) } };
   }
   return res;
 }

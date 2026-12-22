@@ -1043,7 +1043,7 @@ function ontongPolicies(sources,seed){
  const seedInfo=seed.map(p=>({k:ontongKey(p.name),aud:p.aud,gu:guOf(p.name,p.district),closed:Boolean((p.deadline&&remaining(p.deadline)<0)||/종료|마감/.test(p.status||''))})).filter(s=>s.k.length>=4);
  const day=v=>/^\d{4}-\d{2}-\d{2}$/.test(v??'')?v:null,age=v=>Number.isInteger(v)&&v>0&&v<120?v:null;
  for(const s of sources)for(const r of s.feed.policies){
-  if(!r||typeof r!=='object'||!new RegExp('^'+s.key+'-[0-9A-Za-z_-]{4,60}$').test(String(r.id))||ids.has(r.id))continue;
+  if(!r||typeof r!=='object'||!new RegExp('^'+s.key+'-[0-9A-Za-z_-]{4,60}$').test(String(r.id))||ids.has(r.id)||seedLinked.has(String(r.id)))continue;
   const name=ontongText(r.name),type=categories.includes(r.type)&&r.type!=='전체'?r.type:'',a=r.api&&typeof r.api==='object'?r.api:{};
   const aud=s.aud||(['청년','어르신'].includes(r.aud)?r.aud:'');   // 복지로처럼 청년, 어르신이 섞인 자료는 정책마다 대상이 있음
   if(!name||!type||!aud)continue;
@@ -1102,6 +1102,27 @@ function ontongGuide(){
 }
 // 화면 글자의 가운뎃점을 쉼표로 바꾸면서, 예전에 이 브라우저에 저장된 답변도 같은 모양으로 맞춥니다.
 const undot=v=>typeof v==='string'?v.replace(/[ \t]*\u00b7[ \t]*/g,', '):Array.isArray(v)?v.map(undot):v&&typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[undot(k),undot(x)])):v;
+// 원작자 정책 자동 확인: data/seed-status.js(scripts/check-seeds.mjs가 매일 만듦)에 따라 원작자 정책의 날짜와 상태를 고치고,
+// 상세 화면 안내 앞에 '○○ 자동 확인' 문구를 붙입니다. 예산 소진 파일(data/policy-status.js)이 이것보다 우선합니다.
+const seedCheck=(()=>{try{const f=window.DAEJEONFIT_SEEDCHECK;return f&&typeof f==='object'&&f.items&&typeof f.items==='object'?f.items:{}}catch(e){return {}}})();
+// 원작자 정책과 짝지은 연동 정책 번호 (같은 사업이 두 번 보이지 않게 연동 목록에서 뺌)
+const seedLinked=new Set(Object.values(seedCheck).flatMap(c=>c&&Array.isArray(c.links)?c.links.map(String):[]));
+function applySeedChecks(list){
+ const day=v=>/^\d{4}-\d{2}-\d{2}$/.test(v??'')?v:null,names={ontong:'온통청년',gov24:'정부24',local:'복지로',national:'복지로'};
+ for(const p of list){
+  const c=seedCheck[p.id];if(!c||typeof c!=='object'||p.api)continue;
+  const x=c.patch&&typeof c.patch==='object'?c.patch:null;
+  if(x){
+   if('start' in x)p.start=day(x.start);
+   if('deadline' in x){p.deadline=day(x.deadline);p.deadlineTime=''}
+   if(typeof x.period==='string'&&x.period)p.period=ontongText(x.period);
+   if(typeof x.status==='string')p.status=ontongText(x.status);
+  }
+  const note=ontongText(c.note);if(note)p.sourceNote=note+(p.sourceNote?' '+p.sourceNote:'');
+  const u=ontongUrl(c.sourceUrl);if(u&&!p.source3&&u!==p.source&&u!==p.source2){p.source3=u;p.source3Label=(names[c.source]||'공공 API')+'에서 보기'}
+ }
+ return list;
+}
 // 예산 소진, 조기 마감 표시: data/policy-status.js(운영자가 직접 적는 파일)에 적힌 사업은 상태를 바꾸고 soldOut 표시를 붙입니다.
 // soldOut 사업은 마감으로 보고 정책 탐색의 '지난 정책' 탭으로 옮겨지며, 현재 정책, 홈 추천, AI 찾기 결과에서는 빠집니다.
 // until 날짜가 지나면 표시를 풉니다(새해 예산으로 다시 여는 사업용).
@@ -1124,7 +1145,7 @@ function applyPolicyStatus(list){
 const NO_DOC=/^(공고문?(에서|을|를)?\s*(제출\s*)?서류\s*확인|공고문?\s*(확인|참고|참조)|해당\s*(사항\s*)?없음|없음|별도\s*(제출\s*)?서류\s*없음|제출\s*서류\s*없음|추후\s*공고)$/;
 const realDocs=p=>(Array.isArray(p.docs)?p.docs:[]).filter(d=>!NO_DOC.test(String(d).trim()));
 // ===== 공공 API 자동 연동 끝 =====
-const policies=applyPolicyStatus([...policySeed.map(p=>({...p,verifiedOn:p.verifiedOn||'2026.12.22'})),...ontongPolicies(apiSources,policySeed)]), find=id=>policies.find(p=>p.id===id);
+const policies=applyPolicyStatus(applySeedChecks([...policySeed.map(p=>({...p,verifiedOn:p.verifiedOn||'2026.12.22'})),...ontongPolicies(apiSources,policySeed)])), find=id=>policies.find(p=>p.id===id);
 const defaults={saved:[],compared:[],statuses:{},checks:{},fieldReports:{},profile:{group:'',completed:false,age:'',district:'',dong:'',residence:'',registration:'',duration:'',job:[],student:'',marital:'',household:'',size:'',housing:'',ownership:'',incomeBand:'',scholarshipBand:'',benefits:'',care:'',mobility:'',seniorJob:'',parentSeparate:'',familyReg:'',lifeFlags:[],interests:[],companionMode:''},large:false,largeAutoVersion:0,audience:'전체',quickElderMode:true,aiKey:{provider:'gemini',key:''},analyticsSeedVersion:3};
 let st;try{st={...defaults,...undot(JSON.parse(localStorage.getItem('daejeonfitV1')||'{}'))};st.profile={...defaults.profile,...st.profile};st.profile.job=jobsOf(st.profile);if(st.profile.household==='부모님, 가족과 살아요')st.profile.household='부모님, 형제자매와 살아요';st.fieldReports=st.fieldReports||{};st.aiKey={provider:'gemini',key:''};if(!st.profile.completed&&st.profile.marital==='미혼')st.profile.marital=''}catch(e){st=structuredClone(defaults)}
 st.saved=st.saved.filter(id=>find(id));st.compared=st.compared.filter(id=>find(id));for(const key of ['statuses','checks'])for(const id of Object.keys(st[key]))if(!find(id))delete st[key][id];

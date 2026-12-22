@@ -86,6 +86,7 @@ async function listDaejeon(key) {
     await sleep(300);
   }
   if (out.length < total) console.warn(`주의: 대전 서비스 ${total}건 중 ${out.length}건만 받았어요.`);
+  out.complete = out.length >= total;
   return out;
 }
 
@@ -106,7 +107,7 @@ async function main() {
       return;
     }
     list = await listDaejeon(key);
-    if (list.length) saveCache('bokjiro-local.json', list);   // 원작자 정책 자동 확인이 같은 목록을 씀
+    if (list.length && list.complete) saveCache('bokjiro-local.json', list);   // 원작자 정책 자동 확인이 같은 목록을 씀 (목록이 다 왔을 때만)
     if (!list.length) {
       console.error('복지로에서 대전 서비스를 하나도 받지 못했어요. 활용신청 승인이나 공공데이터포털 점검을 확인해 주세요. 기존 데이터는 그대로 둡니다.');
       process.exit(2);

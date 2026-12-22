@@ -15,6 +15,8 @@
  4. 예산 소진: data/policy-status.js 에 적힌 사업은 마감으로 보고 '지난 정책' 탭으로 옮김 (HTML이 이 파일도 읽음).
  5. 제출서류가 안내되지 않은 정책은 상세 화면의 신청 준비 체크리스트를 숨기고, 비교표, 서류 모아보기, 가족 안내 문구에서 뺌.
  6. 화면 글자의 가운뎃점을 쉼표로 바꿈 (목록 앞의 점은 '- '). 예전에 브라우저에 저장된 답변도 같은 모양으로 맞춤.
+ 7. 원작자 정책 자동 확인: data/seed-status.js(scripts/check-seeds.mjs가 매일 만듦)에 따라 원작자 정책의 날짜와 상태를 고치고,
+    상세 화면 안내 앞에 '○○ 자동 확인' 문구를 붙임. 원작자 정책과 짝지은 연동 정책은 따로 보이지 않게 함.
 원본 글자가 예상과 다르면 아무것도 쓰지 않고 멈춥니다.
 """
 import re
@@ -71,7 +73,7 @@ function ontongPolicies(sources,seed){
  const seedInfo=seed.map(p=>({k:ontongKey(p.name),aud:p.aud,gu:guOf(p.name,p.district),closed:Boolean((p.deadline&&remaining(p.deadline)<0)||/종료|마감/.test(p.status||''))})).filter(s=>s.k.length>=4);
  const day=v=>/^\d{4}-\d{2}-\d{2}$/.test(v??'')?v:null,age=v=>Number.isInteger(v)&&v>0&&v<120?v:null;
  for(const s of sources)for(const r of s.feed.policies){
-  if(!r||typeof r!=='object'||!new RegExp('^'+s.key+'-[0-9A-Za-z_-]{4,60}$').test(String(r.id))||ids.has(r.id))continue;
+  if(!r||typeof r!=='object'||!new RegExp('^'+s.key+'-[0-9A-Za-z_-]{4,60}$').test(String(r.id))||ids.has(r.id)||seedLinked.has(String(r.id)))continue;
   const name=ontongText(r.name),type=categories.includes(r.type)&&r.type!=='전체'?r.type:'',a=r.api&&typeof r.api==='object'?r.api:{};
   const aud=s.aud||(['청년','어르신'].includes(r.aud)?r.aud:'');   // 복지로처럼 청년, 어르신이 섞인 자료는 정책마다 대상이 있음
   if(!name||!type||!aud)continue;
@@ -114,6 +116,27 @@ function ontongGuide(){
 
 FEATURES = r"""// 화면 글자의 가운뎃점을 쉼표로 바꾸면서, 예전에 이 브라우저에 저장된 답변도 같은 모양으로 맞춥니다.
 const undot=v=>typeof v==='string'?v.replace(/[ \t]*\u00b7[ \t]*/g,', '):Array.isArray(v)?v.map(undot):v&&typeof v==='object'?Object.fromEntries(Object.entries(v).map(([k,x])=>[undot(k),undot(x)])):v;
+// 원작자 정책 자동 확인: data/seed-status.js(scripts/check-seeds.mjs가 매일 만듦)에 따라 원작자 정책의 날짜와 상태를 고치고,
+// 상세 화면 안내 앞에 '○○ 자동 확인' 문구를 붙입니다. 예산 소진 파일(data/policy-status.js)이 이것보다 우선합니다.
+const seedCheck=(()=>{try{const f=window.DAEJEONFIT_SEEDCHECK;return f&&typeof f==='object'&&f.items&&typeof f.items==='object'?f.items:{}}catch(e){return {}}})();
+// 원작자 정책과 짝지은 연동 정책 번호 (같은 사업이 두 번 보이지 않게 연동 목록에서 뺌)
+const seedLinked=new Set(Object.values(seedCheck).flatMap(c=>c&&Array.isArray(c.links)?c.links.map(String):[]));
+function applySeedChecks(list){
+ const day=v=>/^\d{4}-\d{2}-\d{2}$/.test(v??'')?v:null,names={ontong:'온통청년',gov24:'정부24',local:'복지로',national:'복지로'};
+ for(const p of list){
+  const c=seedCheck[p.id];if(!c||typeof c!=='object'||p.api)continue;
+  const x=c.patch&&typeof c.patch==='object'?c.patch:null;
+  if(x){
+   if('start' in x)p.start=day(x.start);
+   if('deadline' in x){p.deadline=day(x.deadline);p.deadlineTime=''}
+   if(typeof x.period==='string'&&x.period)p.period=ontongText(x.period);
+   if(typeof x.status==='string')p.status=ontongText(x.status);
+  }
+  const note=ontongText(c.note);if(note)p.sourceNote=note+(p.sourceNote?' '+p.sourceNote:'');
+  const u=ontongUrl(c.sourceUrl);if(u&&!p.source3&&u!==p.source&&u!==p.source2){p.source3=u;p.source3Label=(names[c.source]||'공공 API')+'에서 보기'}
+ }
+ return list;
+}
 // 예산 소진, 조기 마감 표시: data/policy-status.js(운영자가 직접 적는 파일)에 적힌 사업은 상태를 바꾸고 soldOut 표시를 붙입니다.
 // soldOut 사업은 마감으로 보고 정책 탐색의 '지난 정책' 탭으로 옮겨지며, 현재 정책, 홈 추천, AI 찾기 결과에서는 빠집니다.
 // until 날짜가 지나면 표시를 풉니다(새해 예산으로 다시 여는 사업용).
@@ -143,7 +166,7 @@ def patch_features(t):
     # 외부 자료 글자에 가운뎃점이 오면 쉼표로
     t = once(t, "replace(/\"/g,'”').replace(/'/g,'’').trim();", "replace(/\"/g,'”').replace(/'/g,'’').replace(/[ \\t]*[\\u00b7\\u318d][ \\t]*/g,', ').trim();", '연동 글자 정리')
     t = once(t, "const policies=[...policySeed.map(p=>({...p,verifiedOn:p.verifiedOn||'2026.12.22'})),...ontongPolicies(apiSources,policySeed)], find=",
-             "const policies=applyPolicyStatus([...policySeed.map(p=>({...p,verifiedOn:p.verifiedOn||'2026.12.22'})),...ontongPolicies(apiSources,policySeed)]), find=", '예산 소진 표시 붙이기')
+             "const policies=applyPolicyStatus(applySeedChecks([...policySeed.map(p=>({...p,verifiedOn:p.verifiedOn||'2026.12.22'})),...ontongPolicies(apiSources,policySeed)])), find=", '예산 소진 표시와 자동 확인 붙이기')
     t = once(t, "const isClosed=p=>Boolean((p.deadline&&remaining(p.deadline)<0)||", "const isClosed=p=>Boolean(p.soldOut||(p.deadline&&remaining(p.deadline)<0)||", '마감 판단에 예산 소진 더하기')
     t = once(t, "JSON.parse(localStorage.getItem('daejeonfitV1')||'{}')", "undot(JSON.parse(localStorage.getItem('daejeonfitV1')||'{}'))", '저장된 답변 불러오기')
     # 제출서류가 없으면 체크리스트와 서류 개수 문구를 숨김
@@ -187,7 +210,7 @@ def patch_app(t):
 def patch_html(t, name):
     t = once(t, f'<script src="data/ontong-policies.js"></script><script src="app.js?v={OLD_VER}"></script>',
              f'<script src="data/policy-status.js"></script><script src="data/ontong-policies.js"></script><script src="data/gov24-policies.js"></script>'
-             f'<script src="data/bokjiro-policies.js"></script><script src="app.js?v={NEW_VER}"></script>',
+             f'<script src="data/bokjiro-policies.js"></script><script src="data/seed-status.js"></script><script src="app.js?v={NEW_VER}"></script>',
              name + ' 데이터 파일 읽기')
     t, _, _ = undot_source(t)
     if DOT in t:

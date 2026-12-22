@@ -74,6 +74,7 @@ async function all(key, path, params = {}) {
     await sleep(300);
   }
   if (out.length < total) console.warn(`주의: ${path} 전체 ${total}건 중 ${out.length}건만 받았어요. GOV24_MAX_PAGES를 늘려 주세요.`);
+  out.complete = out.length >= total;
   return out;
 }
 
@@ -98,8 +99,9 @@ async function main() {
       process.exit(2);
     }
     console.log(`소관기관유형: ${count(list, '소관기관유형')}`);
-    // 원작자 정책 자동 확인이 같은 전국 목록을 쓰도록 남김
-    saveCache('gov24.json', list.map(r => ({ 서비스ID: r.서비스ID, 서비스명: r.서비스명, 소관기관명: r.소관기관명, 소관기관유형: r.소관기관유형, 부서명: r.부서명,
+    // 원작자 정책 자동 확인이 같은 전국 목록을 쓰도록 남김 (목록이 다 왔을 때만. 일부만 오면 빠진 사업을 '사라짐'으로 잘못 볼 수 있음)
+    if (!list.complete) console.warn('정부24 목록이 다 오지 않아 오늘은 원작자 정책 확인에 쓰지 않아요.');
+    else saveCache('gov24.json', list.map(r => ({ 서비스ID: r.서비스ID, 서비스명: r.서비스명, 소관기관명: r.소관기관명, 소관기관유형: r.소관기관유형, 부서명: r.부서명,
       신청기한: r.신청기한, 수정일시: r.수정일시, 등록일시: r.등록일시, 상세조회URL: r.상세조회URL, 서비스분야: r.서비스분야, 사용자구분: r.사용자구분 })));
   }
 
