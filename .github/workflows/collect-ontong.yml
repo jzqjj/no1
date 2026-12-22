@@ -1,13 +1,14 @@
-# 매일 아침 온통청년(대전 청년정책), 정부24(대전 어르신 정책), 복지로(대전 청년, 어르신 복지서비스)에서 새 정책을 가져와 data 폴더의 파일을 갱신합니다.
-# 이어서 원작자가 손으로 넣은 정책을 같은 목록(과 복지로 중앙부처 복지서비스)에서 찾아 날짜와 종료 여부를 확인합니다 (data/seed-status.js).
+# 매일 아침 온통청년(대전 청년정책), 정부24(대전 어르신 정책), 복지로(대전 청년, 어르신 복지서비스), 복지로 중앙부처(전국 공통 청년, 어르신 복지서비스)에서
+# 새 정책을 가져와 data 폴더의 파일을 갱신합니다.
+# 이어서 원작자가 손으로 넣은 정책을 같은 목록에서 찾아 날짜와 종료 여부를 확인합니다 (data/seed-status.js).
 # 바뀐 내용이 있으면 저장소에 올리고, Vercel이 그걸 보고 사이트를 자동으로 다시 배포합니다.
 # 인증키는 저장소 Settings > Secrets and variables > Actions 에 넣어 둡니다.
 #   ONTONG_KEY_PLCY  온통청년 청년정책API 인증키
-#   DATA_GO_KR_KEY   공공데이터포털 일반 인증키(Decoding). 정부24, 복지로 수집에 같이 씀. 없으면 둘 다 건너뜀
+#   DATA_GO_KR_KEY   공공데이터포털 일반 인증키(Decoding). 정부24, 복지로, 복지로 중앙부처 수집에 같이 씀. 없으면 모두 건너뜀
 # 한쪽 수집이 실패해도 다른 쪽은 계속 갱신하고, 마지막에 실패로 표시해서 알 수 있게 합니다.
 # Actions 탭에서 "Run workflow" 버튼을 누르면 바로 한 번 실행할 수도 있습니다.
 
-name: 정책 자동 수집 (온통청년, 정부24, 복지로)
+name: 정책 자동 수집 (온통청년, 정부24, 복지로, 중앙부처)
 
 on:
   schedule:
@@ -17,7 +18,7 @@ on:
       debug:
         description: '원자료를 실행 기록에 남길 수집 (고르는 규칙 점검용)'
         type: choice
-        options: ['없음', '정부24', '복지로', '연결점검', '짝찾기']
+        options: ['없음', '정부24', '복지로', '중앙부처', '연결점검', '짝찾기']
         default: '없음'
 
 permissions:
@@ -73,7 +74,17 @@ jobs:
           BOKJIRO_DEBUG: ${{ inputs.debug == '복지로' && '1' || '' }}
         run: node scripts/collect-bokjiro.mjs
 
-      # 원작자 정책 자동 확인: 위 세 수집이 남긴 목록(.cache)과 복지로 중앙부처 복지서비스 목록에서 data/seed-links.json 의 짝을 찾아 확인
+      # 중앙부처 복지서비스는 하루 호출 한도(100회)가 있어서 상세를 저장해 두고 나눠 받음 (scripts/collect-national.mjs 맨 위 설명 참고)
+      - name: 복지로 중앙부처에서 전국 청년, 어르신 복지서비스 가져오기
+        id: national
+        if: inputs.debug != '연결점검'
+        continue-on-error: true
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          NATIONAL_DEBUG: ${{ inputs.debug == '중앙부처' && '1' || '' }}
+        run: node scripts/collect-national.mjs
+
+      # 원작자 정책 자동 확인: 위 네 수집이 남긴 목록(.cache)에서 data/seed-links.json 의 짝을 찾아 확인
       # debug에서 '짝찾기'를 고르면 정책마다 짝 후보를 실행 기록에 남기기만 함
       - name: 원작자 정책 자동 확인
         id: seeds
@@ -88,7 +99,7 @@ jobs:
         run: |
           git config user.name "daejeonfit-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for f in data/ontong-policies.js data/ontong-policies.json data/gov24-policies.js data/gov24-policies.json data/bokjiro-policies.js data/bokjiro-policies.json data/seed-status.js data/seed-status.json; do
+          for f in data/ontong-policies.js data/ontong-policies.json data/gov24-policies.js data/gov24-policies.json data/bokjiro-policies.js data/bokjiro-policies.json data/national-policies.js data/national-policies.json data/national-details.json data/seed-status.js data/seed-status.json; do
             if [ -f "$f" ]; then git add "$f"; fi
           done
           if git diff --cached --quiet; then
@@ -99,8 +110,8 @@ jobs:
           fi
 
       - name: 실패한 수집이 있으면 알리기
-        if: steps.ontong.outcome == 'failure' || steps.gov24.outcome == 'failure' || steps.bokjiro.outcome == 'failure' || steps.seeds.outcome == 'failure'
+        if: steps.ontong.outcome == 'failure' || steps.gov24.outcome == 'failure' || steps.bokjiro.outcome == 'failure' || steps.national.outcome == 'failure' || steps.seeds.outcome == 'failure'
         run: |
-          echo "온통청년 수집: ${{ steps.ontong.outcome }}, 정부24 수집: ${{ steps.gov24.outcome }}, 복지로 수집: ${{ steps.bokjiro.outcome }}, 원작자 정책 확인: ${{ steps.seeds.outcome }}"
+          echo "온통청년 수집: ${{ steps.ontong.outcome }}, 정부24 수집: ${{ steps.gov24.outcome }}, 복지로 수집: ${{ steps.bokjiro.outcome }}, 중앙부처 수집: ${{ steps.national.outcome }}, 원작자 정책 확인: ${{ steps.seeds.outcome }}"
           echo "실패한 쪽은 기존 데이터를 그대로 두었어요. 위의 단계 기록에서 이유를 확인해 주세요."
           exit 1

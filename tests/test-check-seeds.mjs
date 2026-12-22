@@ -58,6 +58,8 @@ ok(r.result === 'unknown' && !r.patch && r.note === '', '모두 못 받음');
 // 12. 짝 번호를 앱의 연동 정책 번호로 (중복 숨기기용)
 r = m.decide({ id: 'k', deadline: null, status: '' }, [{ src: 'gov24', id: 'G1' }, { src: 'local', id: 'W3' }], lists({ gov24: [gov('G1', '상시신청')], local: [{ servId: 'W3', servNm: '복지', lastModYmd: '20261201' }] }), null, day);
 ok(JSON.stringify(r.links) === '["gov24-G1","bokjiro-W3"]' && r.result === 'present' && /신청 기간: 상시신청/.test(r.note), '연동 번호: ' + JSON.stringify(r.links));
+r = m.decide({ id: 'k2', deadline: null, status: '' }, [{ src: 'national', id: 'W6' }], lists({ national: [{ servId: 'W6', servNm: '중앙 복지', sprtCycNm: '월' }] }), null, day);
+ok(JSON.stringify(r.links) === '["national-W6"]' && r.result === 'present', '중앙부처 연동 번호: ' + JSON.stringify(r.links));
 // 14. 원작자 마감일과 API 기간이 다르면 기간을 적지 않음 (다른 기수일 수 있음)
 r = m.decide({ id: 'l', deadline: '2026-12-27', status: '' }, [{ src: 'ontong', id: 'O3' }], lists({ ontong: [ont('O3', '0057001', '20261101 ~ 20261130')] }), null, day);
 ok(r.result === 'present' && !r.patch && r.note === '온통청년 자동 확인 2026.12.23, 공고 게시 중.', '기간 다름: ' + r.note);

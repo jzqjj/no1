@@ -173,7 +173,8 @@ export function decide(seed, links, lists, prev, day) {
   const checks = links.map(l => ({ link: l, ...lookup(l, lists) }));
   const present = checks.filter(c => c.state === 'present');
   const known = checks.filter(c => c.state !== 'unknown');
-  const out = { links: links.map(l => (l.src === 'national' || l.src === 'local' ? 'bokjiro' : l.src) + '-' + l.id), checkedOn: dotted(day) };
+  // 앱 안의 연동 정책 번호: 온통청년 ontong-, 정부24 gov24-, 복지로 지자체 bokjiro-, 복지로 중앙부처 national-
+  const out = { links: links.map(l => (l.src === 'local' ? 'bokjiro' : l.src) + '-' + l.id), checkedOn: dotted(day) };
   // 짝을 하나도 못 찾았는데 오늘 못 받은 목록이 있으면 판단하지 않음
   if (!present.length && known.length < checks.length) return { ...out, result: 'unknown', note: '', goneSince: prev?.goneSince || null };
   // 짝이 모두 목록에서 사라짐: 전날에도 없었으면 공고 종료
@@ -220,7 +221,8 @@ async function main() {
   const fromCache = n => (CACHE_DIR ? (existsSync(join(CACHE_DIR, n)) ? JSON.parse(readFileSync(join(CACHE_DIR, n), 'utf8')).rows : null) : loadCache(n));
   const raw = { ontong: fromCache('ontong.json'), gov24: fromCache('gov24.json'), local: fromCache('bokjiro-local.json'), national: fromCache('bokjiro-national.json') };
   const key = keyFromEnv();
-  if (!CACHE_DIR && key) {
+  // 중앙부처 목록은 보통 중앙부처 수집(collect-national.mjs)이 남긴 것을 씀. 없을 때만 직접 받음 (하루 호출 한도 때문)
+  if (!CACHE_DIR && key && !raw.national) {
     try { raw.national = await nationalList(key); }
     catch (e) { console.warn(`중앙부처 복지서비스 목록을 받지 못해 오늘은 그 짝을 확인하지 않아요: ${String(e.message || e).slice(0, 160)}`); }
   }

@@ -6,8 +6,8 @@ import { tidy, text, blank, cut, lines, url } from './ontong-normalize.mjs';
 import { amountText, methodText, GU } from './gov24-normalize.mjs';
 import { asList } from './xml-lite.mjs';
 
-const names = s => tidy(s).split(/\s*,\s*/).map(x => x.trim()).filter(Boolean);
-const VETERAN = /유공자|보훈|참전|애국지사|무공수훈|상이군경/;
+export const names = s => tidy(s).split(/\s*,\s*/).map(x => x.trim()).filter(Boolean);
+export const VETERAN = /유공자|보훈|참전|애국지사|무공수훈|상이군경/;
 
 // 청년, 어르신 중 누구 서비스인지. 둘 다 아니면 null
 // 생애주기가 청년(청소년과 함께인 것까지)뿐이거나 노년(중장년과 함께인 것까지)뿐인 서비스를 고름.
@@ -47,7 +47,7 @@ export function category(r) {
 }
 
 // 한 줄에 '❍ (신청방법) …  ❍ (선정 방법) …'처럼 이어 쓴 글을 글머리표마다 줄로 나누고 '(신청방법)' 같은 이름표를 뗌
-const split = s => String(s ?? '').replace(/\s*[❍○●◦■□◆◇▶]\s*/g, '\n').replace(/(^|\n)\s*\((신청\s*방법|선정\s*(기준|방법|절차)|대상자?|서비스\s*(제공|비용)|지원\s*(내용|대상))\)\s*/g, '$1');
+export const split = s => String(s ?? '').replace(/\s*[❍○●◦■□◆◇▶]\s*/g, '\n').replace(/(^|\n)\s*\((신청\s*방법|선정\s*(기준|방법|절차)|대상자?|서비스\s*(제공|비용)|지원\s*(내용|대상))\)\s*/g, '$1');
 const ymd = s => { const m = String(s ?? '').match(/^(\d{4})(\d{2})(\d{2})$/); return m ? `${m[1]}-${m[2]}-${m[3]}` : null; };
 const dotted = k => k.replace(/-/g, '.');
 const comma = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
@@ -67,7 +67,7 @@ export function linkNote(s, applyLink) {
   if ((out.match(/\(/g) || []).length > (out.match(/\)/g) || []).length) out += ')';
   return out;
 }
-const CYCLE = { '월': '매월', '년': '매년', '주': '매주', '분기': '분기마다', '반기': '반기마다', '1회성': '1회', '수시': '수시', '상시': '상시' };
+export const CYCLE = { '월': '매월', '년': '매년', '주': '매주', '분기': '분기마다', '반기': '반기마다', '1회성': '1회', '수시': '수시', '상시': '상시' };
 
 // 서비스 1건 변환. 서비스 ID나 이름이 이상하면 null
 export function normalizeService(r, { detail = null, aud = '어르신', today = new Date(), verifiedOn } = {}) {
