@@ -1,6 +1,6 @@
 {
  "설명": "중앙부처 복지서비스 상세 응답을 저장해 둔 것입니다. 하루 호출 한도 때문에 scripts/collect-national.mjs 가 다시 쓰고, 오래된 것부터 새로 받습니다.",
- "updatedAt": "2026-12-22T14:36:41.414Z",
+ "updatedAt": "2026-12-22T14:42:59.074Z",
  "items": {
   "WLF00000033": {
    "fetchedOn": "2026-12-22",
@@ -65,6 +65,21 @@
       "servSeDetailNm": "노인복지법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00000033",
+    "servNm": "노인복지민간단체지원",
+    "servDgst": "노인단체 활동을 육성, 지원하여 노인들의 사회참여 및 권익향상을 도모합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000033&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "노인지원과",
+    "lifeArray": "노년",
+    "intrsThemaArray": "신체건강,정신건강,생활지원,일자리,문화·여가,보호·돌봄",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00000052": {
@@ -137,6 +152,21 @@
       "servSeDetailNm": "교육기본법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00000052",
+    "servNm": "인문100년장학금",
+    "servDgst": "인문사회계열 우수학생에게 학자금을 지원하여 인문학 소양을 갖춘 인재를 양성할 수 있도록 장학금을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000052&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "교육부",
+    "jurOrgNm": "청년장학지원과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "생활지원,교육",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1599-2290",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00000060": {
@@ -230,6 +260,22 @@
       "servSeDetailNm": "국민기초생활 보장법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00000060",
+    "servNm": "청년내일저축계좌",
+    "servDgst": "근로빈곤층 청년의 생계수급자 등으로의 하락을 사전에 예방하고, 일하는 중간계층 청년이 사회에 안착할 수 있도록 자산형성을 지원합니다. (2026년 모집기간: '26.5.4.(월) ~ '26.5.20.(수))",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000060&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "자활정책과",
+    "lifeArray": "청년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "서민금융",
+    "onapPsbltYn": "Y",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00000063": {
@@ -322,6 +368,22 @@
       "servSeDetailNm": "북한이탈주민의 보호 및 정착지원에 관한 법률 시행령"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00000063",
+    "servNm": "(북한이탈주민)교육비 지원",
+    "servDgst": "북한이탈주민이 안정적인 정착기반을 마련하고 교육적 어려움을 해소할 수 있도록 교육비를 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000063&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "통일부",
+    "jurOrgNm": "자립지원과",
+    "lifeArray": "청소년,청년",
+    "trgterIndvdlArray": "다문화·탈북민",
+    "intrsThemaArray": "교육",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1577-6635",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00000090": {
@@ -385,6 +447,22 @@
       "servSeDetailNm": "장애인 등에 대한 특수교육법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00000090",
+    "servNm": "대학의 장애학생지원센터 운영 지원",
+    "servDgst": "장애대학생의 고등교육 활동에 필요한 각종 편의를 지원하여 학습효과를 증대하고 고등교육 기회를 확대합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000090&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "교육부",
+    "jurOrgNm": "평생학습정책과",
+    "lifeArray": "청년",
+    "trgterIndvdlArray": "장애인",
+    "intrsThemaArray": "생활지원,교육",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "기타",
+    "rprsCtadr": "044-203-6379",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00000103": {
@@ -465,6 +543,21 @@
       "servSeDetailNm": "노인장기요양보험법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00000103",
+    "servNm": "노인장기요양보험 복지용구 급여",
+    "servDgst": "장기요양 수급자에게 일상생활 또는 신체활동 지원 및 인지 기능의 유지 향상에 필요한 용구를 제공합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00000103&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "요양보험제도과",
+    "lifeArray": "노년",
+    "intrsThemaArray": "신체건강,생활지원",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현물지급,기타",
+    "rprsCtadr": "1577-1000",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001071": {
@@ -546,6 +639,21 @@
       "servSeDetailNm": "국가과학기술 경쟁력 강화를 위한 이공계지원 특별법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001071",
+    "servNm": "우수학생 국가장학금 지원",
+    "servDgst": "이공계 우수 학생을 조기 발굴, 학비를 지원하여 이공계 진학 유도 및 미래의 핵심인재로 육성을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001071&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "과학기술정보통신부",
+    "jurOrgNm": "미래인재양성과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "생활지원,교육",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1599-2000",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001076": {
@@ -646,6 +754,21 @@
       "servSeDetailNm": "서민의 금융생활 지원에 관한 법률"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001076",
+    "servNm": "서민금융 활성화 지원(햇살론youth 보증사업)",
+    "servDgst": "금융취약계층인 대학생, 청년의 금융애로를 해소하여 학업 및 취업에 전념, 향후 제도권 금융으로 안착할 수 있도록 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001076&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "금융위원회",
+    "jurOrgNm": "서민금융과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "생활지원,서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금대여(융자)",
+    "rprsCtadr": "1397",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001086": {
@@ -728,6 +851,21 @@
       "servSeDetailNm": "가족요양비 지급 도서·벽지지역"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001086",
+    "servNm": "특별현금급여(가족요양비)",
+    "servDgst": "가족등으로부터 방문요양에 상당한 장기요양급여를 받은 때 수급자에게 특별현금급여를 지급합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001086&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "요양보험제도과",
+    "lifeArray": "노년",
+    "intrsThemaArray": "생활지원,보호·돌봄",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1577-1000",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001093": {
@@ -829,6 +967,22 @@
       "servSeDetailNm": "장애인복지법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001093",
+    "servNm": "독거노인·장애인 응급안전안심서비스",
+    "servDgst": "안전의 사각지대에 있는 노인과 장애인이 응급상황을 인지하고 응급상황에 대처할 수 있도록 안전대책을 마련하여 지역사회 예방적 돌봄을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001093&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "노인정책과",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "장애인,저소득,한부모·조손",
+    "intrsThemaArray": "생활지원,안전·위기",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현물지급",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001100": {
@@ -894,6 +1048,21 @@
       "servSeDetailNm": "도서관법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001100",
+    "servNm": "큰글자책 보급 지원",
+    "servDgst": "공공도서관에 큰글자책을 보급하여 노년층, 저시력자 등 독서 취약계층의 도서 접근성을 강화하고 장서개발을 확대합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001100&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "문화체육관광부",
+    "jurOrgNm": "도서관정책기획단",
+    "lifeArray": "중장년,노년",
+    "intrsThemaArray": "문화·여가",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "기타",
+    "rprsCtadr": "044-203-2628",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001108": {
@@ -975,6 +1144,21 @@
       "servSeDetailNm": "한국주택금융공사법 시행령"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001108",
+    "servNm": "주택담보노후연금보증",
+    "servDgst": "노후생활에 어려움을 겪는 노인에 대해 보유하고 있는 주택을 담보로 매월 일정금액의 대출금을 연금형식으로 지급하여 안정적인 노후 생활을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001108&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "금융위원회",
+    "jurOrgNm": "금융정책과",
+    "lifeArray": "중장년,노년",
+    "intrsThemaArray": "생활지원,서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1688-8114",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001111": {
@@ -1039,6 +1223,21 @@
       "servSeDetailNm": "문화예술진흥법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001111",
+    "servNm": "취약지역 어르신 문화누림",
+    "servDgst": "취약지역 노인의 문화예술 접근성 및 향유기회 확대를 위한 맞춤형 문화활동 지원을 통해 연령, 지역간 문화격차를 해소합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001111&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "문화체육관광부",
+    "jurOrgNm": "지역문화정책과",
+    "lifeArray": "중장년,노년",
+    "intrsThemaArray": "문화·여가",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "rprsCtadr": "02-704-4332",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001115": {
@@ -1131,6 +1330,22 @@
       "servSeDetailNm": "노인복지법 시행령"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001115",
+    "servNm": "노인 개안수술비 지원",
+    "servDgst": "노인 개안수술비 지원을 통해 노인 및 가족의 의료비 부담을 경감합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001115&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "노인건강과",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "신체건강",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현물지급",
+    "rprsCtadr": "02- 718-1102",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001146": {
@@ -1213,6 +1428,21 @@
       "servSeDetailNm": "청소년복지 지원법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001146",
+    "servNm": "시설 퇴소청소년 자립지원수당 지급",
+    "servDgst": "청소년쉼터 퇴소 및 청소년자립지원관 사례관리 중 또는 사례관리가 종료된 청소년에게 자립지원수당을 지급하여 안정적인 자립기반 마련을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001146&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "성평등가족부",
+    "jurOrgNm": "청소년자립지원과",
+    "lifeArray": "청소년,청년",
+    "intrsThemaArray": "생활지원,보호·돌봄",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1388",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001152": {
@@ -1284,6 +1514,21 @@
       "servSeDetailNm": "노숙인 등의 복지 및 자립지원에 관한 법률 시행령"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001152",
+    "servNm": "노숙인등 복지지원",
+    "servDgst": "노숙인 등의 권익을 보호하고, 사회복귀 및 자립을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001152&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "자활정책과",
+    "lifeArray": "중장년,노년",
+    "intrsThemaArray": "생활지원,안전·위기",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "시설입소",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001155": {
@@ -1372,6 +1617,22 @@
       "servSeDetailNm": "노인 일자리 및 사회활동 지원에 관한 법률"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001155",
+    "servNm": "노인일자리 및 사회활동 지원사업",
+    "servDgst": "활기차고 건강한 노후생활을 영위할 수 있도록 다양한 일자리를 제공하고 사회활동을 지원하여 노인 복지 향상에 기여합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001155&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "노인지원과",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "일자리",
+    "onapPsbltYn": "Y",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1544-3388",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001156": {
@@ -1442,6 +1703,21 @@
       "servSeDetailNm": "고용상 연령차별금지 및 고령자고용촉진에 관한 법률"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001156",
+    "servNm": "재취업지원서비스 시행지원",
+    "servDgst": "재취업지원서비스 제도가 현장에 안착할 수 있도록 사업주에게 제도설계 컨설팅, 인사 담당자 교육 등의 서비스를 제공합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001156&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "고용노동부",
+    "jurOrgNm": "고령사회인력정책과",
+    "lifeArray": "중장년,노년",
+    "intrsThemaArray": "일자리",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "기타",
+    "rprsCtadr": "044-202-7461",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001164": {
@@ -1555,6 +1831,22 @@
       "servSeDetailNm": "기초연금법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001164",
+    "servNm": "기초연금",
+    "servDgst": "노인에게 기초연금을 지급하여 안정적인 소득기반을 제공함으로써 노인의 생활안정을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001164&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "기초연금과",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "생활지원,서민금융",
+    "onapPsbltYn": "Y",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1355",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001169": {
@@ -1656,6 +1948,22 @@
       "servSeDetailNm": "의료급여수가의 기준 및 일반기준"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001169",
+    "servNm": "의료급여 틀니·치과임플란트",
+    "servDgst": "틀니 및 치과임플란트에 대하여 의료급여를 실시하여 65세 이상 노인 수급권자의 경제적 부담을 완화하고 구강건강 향상을 도모합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001169&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "기초의료보장과",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "신체건강",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현물지급",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001175": {
@@ -1726,6 +2034,21 @@
       "servSeDetailNm": "아동복지법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001175",
+    "servNm": "자립준비청년 자립수당 지급",
+    "servDgst": "자립준비청년(보호종료아동)에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지향상을 통해 안정적 사회정착 및 성공적 자립을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001175&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "청년정책팀",
+    "lifeArray": "청소년,청년",
+    "intrsThemaArray": "생활지원",
+    "onapPsbltYn": "Y",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001177": {
@@ -1807,6 +2130,21 @@
       "servSeDetailNm": "노인장기요양보험법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001177",
+    "servNm": "장기요양 본인부담금 감경",
+    "servDgst": "노인장기요양보험 장기요양급여 이용자 중 건강보험료순위 50%이하자 및 기타의료급여 수급권자 등에게 본인부담금을 감경하여 서비스 이용부담을 완화합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001177&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "요양보험제도과",
+    "lifeArray": "노년",
+    "intrsThemaArray": "신체건강,생활지원,보호·돌봄",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "기타",
+    "rprsCtadr": "1577-1000",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001179": {
@@ -1889,6 +2227,22 @@
       "servSeDetailNm": "노인복지법 시행령"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001179",
+    "servNm": "노인 무릎인공관절 수술 지원 사업",
+    "servDgst": "무릎관절수술 지원을 통해 노인 건강을 보장하고 의료비 부담을 경감합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001179&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "노인건강과",
+    "lifeArray": "중장년,노년",
+    "trgterIndvdlArray": "저소득,한부모·조손",
+    "intrsThemaArray": "신체건강",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현물지급",
+    "rprsCtadr": "02-711-6599",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00001181": {
@@ -1949,6 +2303,21 @@
       "servSeDetailNm": "노인복지법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00001181",
+    "servNm": "중앙노인돌봄지원기관 운영지원",
+    "servDgst": "중앙노인돌봄지원기관 수탁운영 법인을 지원하여 노인맞춤돌봄서비스 등의 원활한 추진을 도모합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00001181&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "노인정책과",
+    "lifeArray": "노년",
+    "intrsThemaArray": "생활지원,보호·돌봄",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1661-2129",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00003191": {
@@ -2027,6 +2396,22 @@
       "servSeDetailNm": "노인복지법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00003191",
+    "servNm": "노인맞춤돌봄서비스",
+    "servDgst": "일상생활 영위가 어려운 취약노인에게 적절한 돌봄서비스를 제공하여 안정적인 노후생활 보장, 노인의 기능·건강 유지 및 악화 예방을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003191&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "노인정책과",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "생활지원,안전·위기,보호·돌봄",
+    "onapPsbltYn": "Y",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현물지급,프로그램/서비스(서비스)",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00003194": {
@@ -2104,6 +2489,21 @@
       "servSeDetailNm": "노인장기요양보험법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00003194",
+    "servNm": "시설급여",
+    "servDgst": "독립적인 일상 생활이 어려운 노인이나 노인질병이 있는 중등 수급자에게 장기요양기관 등 시설 입소를 통해 신체 활동 및 교육 훈련을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003194&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "요양보험제도과",
+    "lifeArray": "노년",
+    "intrsThemaArray": "생활지원,보호·돌봄",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "시설입소",
+    "rprsCtadr": "1577-1000",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00003205": {
@@ -2181,6 +2581,21 @@
       "servSeDetailNm": "중소기업창업 지원법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00003205",
+    "servNm": "중장년 기술창업센터 지원사업",
+    "servDgst": "경력, 네트워크, 전문성을 보유한 중장년 (예비)창업자의 기술창업 활성화를 위해 창업교육과 창업거점 등을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003205&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "중소벤처기업부",
+    "jurOrgNm": "창업생태계과",
+    "lifeArray": "중장년,노년",
+    "intrsThemaArray": "일자리,교육",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "시설입소",
+    "rprsCtadr": "1357(내선번호 3번)",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00003215": {
@@ -2266,6 +2681,21 @@
       "servSeDetailNm": "한센인피해사건의 진상규명 및 피해자생활지원 등에 관한 법률"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00003215",
+    "servNm": "한센인 피해자지원",
+    "servDgst": "한센인 피해사건에 대한 진상을 파악하고, 피해자에게 의료지원과 위로지원금을 지원하여 생활 안정을 도모합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003215&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "질병정책과",
+    "lifeArray": "노년",
+    "intrsThemaArray": "신체건강,생활지원",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00003230": {
@@ -2379,6 +2809,22 @@
       "servSeDetailNm": "사할린동포 지원에 관한 특별법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00003230",
+    "servNm": "영주귀국 사할린한인 정착비 및 시설운영 지원",
+    "servDgst": "일제강점기 강제징용당한 사할린한인을 대상으로 영주귀국 대상자를 선정하여 귀국 및 정착생활에 필요한 비용을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003230&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "노인정책과",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "장애인,저소득",
+    "intrsThemaArray": "생활지원,주거",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급,시설입소,기타",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00003241": {
@@ -2451,6 +2897,21 @@
       "servSeDetailNm": "국민연금법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00003241",
+    "servNm": "노후긴급자금 대부사업",
+    "servDgst": "만 60세 이상의 국민연금 연금수급자에게 전월세보증금, 의료비(배우자 포함),배우자 장제비 및 재해복구비 용도의 긴급한 생활안정자금을 저리로 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003241&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "연금급여팀",
+    "lifeArray": "중장년,노년",
+    "intrsThemaArray": "생활지원,서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1355",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00003248": {
@@ -2528,6 +2989,21 @@
       "servSeDetailNm": "노인장기요양보험법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00003248",
+    "servNm": "재가급여",
+    "servDgst": "독립적인 일상 생활이 어려운 노인과, 노인부양가정에 필요한 각종 서비스를 제공하여 건강하고 안정된 생활을 돕고 부양에 대한 부담을 줄여줍니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003248&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "요양보험제도과",
+    "lifeArray": "노년",
+    "intrsThemaArray": "생활지원,보호·돌봄",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현물지급",
+    "rprsCtadr": "1577-1000",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00003252": {
@@ -2593,6 +3069,21 @@
       "servSeDetailNm": "노인복지법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00003252",
+    "servNm": "노인보호전문기관",
+    "servDgst": "학대피해 노인에게 일시보호, 법률지원, 전문 상담 등의 서비스를 제공합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003252&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "노인정책과",
+    "lifeArray": "노년",
+    "intrsThemaArray": "안전·위기,보호·돌봄,법률",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "프로그램/서비스(서비스),시설입소",
+    "rprsCtadr": "1577-1389",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00003280": {
@@ -2667,6 +3158,21 @@
       "servSeDetailNm": "노인복지법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00003280",
+    "servNm": "전립선등 노인성질환 예방관리",
+    "servDgst": "고령화와 함께 급증하고 있는 전립선 질환 등을 조기에 진단하고, 예방과 관리를 위한 교육 및 홍보를 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00003280&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "건강정책과",
+    "lifeArray": "중장년,노년",
+    "intrsThemaArray": "신체건강",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현물지급,프로그램/서비스(서비스)",
+    "rprsCtadr": "02-534-2214",
+    "svcfrstRegTs": "20210903"
    }
   },
   "WLF00004647": {
@@ -2741,6 +3247,21 @@
       "servSeDetailNm": "국민연금법 시행령"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00004647",
+    "servNm": "국민연금 출산크레딧",
+    "servDgst": "출산에 대해 연금 가입기간을 추가로 인정하여 출산 친화 환경을 조성하고 여성의 연금 수급 기회를 확대합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004647&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "연금급여팀",
+    "lifeArray": "노년",
+    "intrsThemaArray": "생활지원",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1355",
+    "svcfrstRegTs": "20210904"
    }
   },
   "WLF00004648": {
@@ -2811,6 +3332,21 @@
       "servSeDetailNm": "산업재해보상보험법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00004648",
+    "servNm": "(산재근로자)케어센터지원",
+    "servDgst": "고령·중증의 산재장해인 대상 전문적 간병서비스 제공으로 안정된 생활 유지와 가족 간병부담 완화를 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004648&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "고용노동부",
+    "jurOrgNm": "산재보상정책과",
+    "lifeArray": "중장년,노년",
+    "intrsThemaArray": "신체건강,안전·위기,보호·돌봄",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "시설입소",
+    "rprsCtadr": "031-359-0515",
+    "svcfrstRegTs": "20210904"
    }
   },
   "WLF00004660": {
@@ -2888,6 +3424,21 @@
       "servSeDetailNm": "고용보험법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00004660",
+    "servNm": "고령자 고용지원금",
+    "servDgst": "60세 이상인 근로자수가 증가하는 사업주를 지원하여 고령자의 고용 안정을 도모합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004660&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "고용노동부",
+    "jurOrgNm": "고령사회인력정책과",
+    "lifeArray": "중장년,노년",
+    "intrsThemaArray": "일자리",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1350",
+    "svcfrstRegTs": "20220329"
    }
   },
   "WLF00004661": {
@@ -2985,6 +3536,22 @@
       "servSeDetailNm": "청년기본법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00004661",
+    "servNm": "청년월세 지원사업",
+    "servDgst": "고금리·고물가 등으로 경제적 어려움을 겪는 청년층의 주거비 부담 경감을 위해 월 최대20만원씩 최장 24개월간 월세를 지원합니다(생애1회).\n  ※ '26년 신규 신청기간: 3.30(월) 09:00 ~ 5.29(금) 16:00까지",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00004661&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "국토교통부",
+    "jurOrgNm": "청년주거정책과",
+    "lifeArray": "청년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "주거",
+    "onapPsbltYn": "Y",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1599-0001",
+    "svcfrstRegTs": "20220413"
    }
   },
   "WLF00005004": {
@@ -3077,6 +3644,22 @@
       "servSeDetailNm": "치매관리법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00005004",
+    "servNm": "치매검사비 지원",
+    "servDgst": "치매조기검진을 통해 치매를 예방하고 진행을 완화하며, 이에 대한 검사비 부담을 경감합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005004&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "노인건강과",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "정신건강",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1899-9988",
+    "svcfrstRegTs": "20230113"
    }
   },
   "WLF00005026": {
@@ -3161,6 +3744,21 @@
       "servSeDetailNm": "여성농어업인 육성법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00005026",
+    "servNm": "여성어업인 특화건강검진사업",
+    "servDgst": "여성어업인에게 주로 발생하는 직업질환 유발요인에 대한 특수건강검진을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005026&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "해양수산부",
+    "jurOrgNm": "소득복지과",
+    "lifeArray": "중장년,노년",
+    "intrsThemaArray": "신체건강",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "기타",
+    "rprsCtadr": "110",
+    "svcfrstRegTs": "20230316"
    }
   },
   "WLF00005031": {
@@ -3274,6 +3872,22 @@
       "servSeDetailNm": "발달장애인 권리보장 및 지원에 관한 법률"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00005031",
+    "servNm": "발달장애인 긴급돌봄사업",
+    "servDgst": "보호자의 긴급한 상황(입원, 경조사, 심리적 소진 등)으로 긴급돌봄이 필요한 발달장애인에게 일시적 돌봄을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005031&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "장애인서비스과",
+    "lifeArray": "청소년,청년",
+    "trgterIndvdlArray": "장애인",
+    "intrsThemaArray": "생활지원,보호·돌봄",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20230329"
    }
   },
   "WLF00005445": {
@@ -3365,6 +3979,21 @@
       "servSeDetailNm": "아동복지법 시행령"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00005445",
+    "servNm": "자립준비청년(보호종료아동) 자립정착금 지원",
+    "servDgst": "아동복지시설 및 가정위탁보호아동이 퇴소 또는 위탁종료 시 경제적 지원을 통해 안정적인 사회정착을 도모합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00005445&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "청년정책팀",
+    "lifeArray": "청소년,청년",
+    "intrsThemaArray": "생활지원,입양·위탁,보호·돌봄",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20240521"
    }
   },
   "WLF00006215": {
@@ -3452,6 +4081,21 @@
       "servSeDetailNm": "고용보험법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006215",
+    "servNm": "청년내일채움공제",
+    "servDgst": "청년-기업-정부 3자 적립을 통해 제조·건설업 중소기업 등에 취업한 청년의 장기근속을 유도합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006215&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "고용노동부",
+    "jurOrgNm": "청년취업지원과",
+    "lifeArray": "청소년,청년",
+    "intrsThemaArray": "서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1350",
+    "svcfrstRegTs": "20260316"
    }
   },
   "WLF00006236": {
@@ -3507,6 +4151,21 @@
       "servSeDetailNm": "교육기본법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006236",
+    "servNm": "고교 취업연계 장려금",
+    "servDgst": "고졸 기술·기능인재가 사회초기 안정적으로 정착할 수 있도록 취업연계 장려금 지원",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006236&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "교육부",
+    "jurOrgNm": "직업교육정책과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "일자리,서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1599-2000",
+    "svcfrstRegTs": "20260401"
    }
   },
   "WLF00006238": {
@@ -3577,6 +4236,21 @@
       "servSeDetailNm": "고용상 연령차별금지 및 고령자고용촉진에 관한 법률"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006238",
+    "servNm": "고령자 계속고용장려금",
+    "servDgst": "정년에 도달한 근로자를 정년 이후에도 계속 고용하는 제도를 운영하는 사업주에게 비용의 일부를 지원하여 고령자가 주된 일자리에서 계속 근로할 수 있도록 하는 사업입니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006238&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "고용노동부",
+    "jurOrgNm": "고령사회인력정책과",
+    "lifeArray": "중장년,노년",
+    "intrsThemaArray": "서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1350",
+    "svcfrstRegTs": "20260402"
    }
   },
   "WLF00006246": {
@@ -3643,6 +4317,22 @@
       "servSeDetailNm": "교육기본법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006246",
+    "servNm": "우수고등학교 해외유학 장학금(드림장학금)",
+    "servDgst": "학업에 대한 의지와 열정이 있는 저소득층 우수 고등학생에게 해외유학 기회를 제공하여 글로벌 인재로의 성장을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006246&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "교육부",
+    "jurOrgNm": "청년장학지원과",
+    "lifeArray": "청소년,청년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1599-2000",
+    "svcfrstRegTs": "20260410"
    }
   },
   "WLF00006249": {
@@ -3712,6 +4402,21 @@
       "servSeDetailNm": "청년고용촉진 특별법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006249",
+    "servNm": "해외취업 지원",
+    "servDgst": "해외 취업을 희망하는 청년을 대상으로 구인기업 맞춤 교육 제공 및 양질의 해외 취업 일자리 연계를 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006249&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "고용노동부",
+    "jurOrgNm": "청년고용기획과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "일자리,서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현금지급,프로그램/서비스(서비스)",
+    "rprsCtadr": "1644-8000",
+    "svcfrstRegTs": "20260413"
    }
   },
   "WLF00006254": {
@@ -3777,6 +4482,21 @@
       "servSeDetailNm": "교육기본법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006254",
+    "servNm": "예술체육 비전장학금",
+    "servDgst": "전공분야별로 재능과 소질을 개발하여 예술 및 체육분야를 선도할 수 있는 인재로 육성을 도모합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006254&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "교육부",
+    "jurOrgNm": "청년장학지원과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1599-2290",
+    "svcfrstRegTs": "20260413"
    }
   },
   "WLF00006255": {
@@ -3847,6 +4567,21 @@
       "servSeDetailNm": "병역법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006255",
+    "servNm": "생계유지곤란자 병역감면",
+    "servDgst": "본인이 아니면 가족의 생계를 유지할 수 없는 사람에 대하여 가족의 부양비, 재산액, 월수입액이 법령에서 규정된 기준에 모두 해당되는 경우 병역감면하는 제도입니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006255&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "병무청",
+    "jurOrgNm": "병역공개과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "감면",
+    "rprsCtadr": "1588-9090",
+    "svcfrstRegTs": "20260413"
    }
   },
   "WLF00006266": {
@@ -3917,6 +4652,21 @@
       "servSeDetailNm": "조세특례제한법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006266",
+    "servNm": "청년미래적금",
+    "servDgst": "청년의 중장기 자산형성 지원을 위한 정책형 금융상품으로, 만기 3년 동안 매월 50만원 한도 내에서 자유롭게 납입 가능한 정부지원형 적금 상품입니다. 2026년 6월 예정",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006266&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "금융위원회",
+    "jurOrgNm": "청년정책과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "생활지원,서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "기타",
+    "rprsCtadr": "1397",
+    "svcfrstRegTs": "20260506"
    }
   },
   "WLF00006270": {
@@ -3987,6 +4737,21 @@
       "servSeDetailNm": "교육기본법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006270",
+    "servNm": "중소기업 취업연계 장학사업 (희망사다리 I유형)",
+    "servDgst": "중소․중견기업 취업 및 창업을 희망하는 대학생에게 장학금을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006270&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "교육부",
+    "jurOrgNm": "청년장학지원과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "일자리,교육",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "기타",
+    "rprsCtadr": "1800-0499",
+    "svcfrstRegTs": "20260506"
    }
   },
   "WLF00006286": {
@@ -4057,6 +4822,21 @@
       "servSeDetailNm": "교육기본법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006286",
+    "servNm": "고졸 후학습자 장학사업(희망사다리Ⅱ유형)",
+    "servDgst": "고졸 졸업 후 대학 진학 일변도로 인한 과잉 학력 및 청년 일자리의 구조적 문제 해소를 위한 선취업 후학습 활성화를 도모합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006286&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "교육부",
+    "jurOrgNm": "청년장학지원과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "교육",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "기타",
+    "rprsCtadr": "1599-2000",
+    "svcfrstRegTs": "20260601"
    }
   },
   "WLF00006291": {
@@ -4135,6 +4915,22 @@
       "servSeDetailNm": "노인복지법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006291",
+    "servNm": "요실금 치료지원 사업",
+    "servDgst": "요실금 진단을 받은 저소득 노인 등을 대상으로 요실금 치료에 필요한 비용 지원을 통해 노인의 삶의 질을 개선하고자 합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006291&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "노인건강과",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득,한부모·조손",
+    "intrsThemaArray": "신체건강,서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20260601"
    }
   },
   "WLF00006301": {
@@ -4278,6 +5074,20 @@
       "servSeDetailNm": "가족돌봄 등 위기아동ㆍ청년 지원에 관한 법률"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006301",
+    "servNm": "위기청년(가족돌봄, 고립은둔) 전담 지원사업",
+    "servDgst": "청년들에게 공정한 출발 기회 제공하고, 위기청년 조기 발굴 및 회복과 자립을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006301&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "청년정책팀",
+    "lifeArray": "청소년,청년",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "기타",
+    "rprsCtadr": "129",
+    "svcfrstRegTs": "20260605"
    }
   },
   "WLF00006303": {
@@ -4361,6 +5171,22 @@
       "servSeDetailNm": "사회보장급여의 이용ㆍ제공 및 수급권자 발굴에 관한 법률"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006303",
+    "servNm": "치매안심재산관리서비스 시범사업",
+    "servDgst": "치매환자를 사기, 갈취 등 경제적 피해로부터 예방하고, 욕구필요에 맞는 재정배분을 통해 안전한 노후를 보장합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006303&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "보건복지부",
+    "jurOrgNm": "노인건강과",
+    "lifeArray": "중장년,노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "신체건강,서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1355",
+    "svcfrstRegTs": "20260605"
    }
   },
   "WLF00006305": {
@@ -4433,6 +5259,21 @@
       "servSeDetailNm": "청년고용촉진 특별법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006305",
+    "servNm": "고졸자 후속관리 지원모델 개발사업",
+    "servDgst": "미취업 또는 군 전역후 취업을 희망하는 직업계고 졸업생을 대상으로 거점학교에서 취업지원 서비스를 제공할 수 있도록 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006305&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "교육부",
+    "jurOrgNm": "직업교육정책과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "일자리,교육",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "기타",
+    "rprsCtadr": "1599-2000",
+    "svcfrstRegTs": "20260608"
    }
   },
   "WLF00006316": {
@@ -4505,6 +5346,21 @@
       "servSeDetailNm": "교육기본법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006316",
+    "servNm": "전문기술인재장학금",
+    "servDgst": "취업역량 개발노력이 우수한 전문대 학생이 안정적으로 학업 및 자기개발에 정진할 수 있도록 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006316&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "교육부",
+    "jurOrgNm": "전문대학지원과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "교육,서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1599-2000",
+    "svcfrstRegTs": "20260610"
    }
   },
   "WLF00006318": {
@@ -4599,6 +5455,21 @@
       "servSeDetailNm": "고용정책 기본법"
      }
     ]
+   },
+   "row": {
+    "servId": "WLF00006318",
+    "servNm": "경계선지능청년지원 사업",
+    "servDgst": "경계선 지능인 청년의 특성·욕구를 고려한 맞춤형 취업 프로그램 제공하여 직업역량 강화 및 노동을 통한 자립을 지원합니다.",
+    "servDtlLink": "https://www.bokjiro.go.kr/ssis-tbu/twataa/wlfareInfo/moveTWAT52011M.do?wlfareInfoId=WLF00006318&wlfareInfoReldBztpCd=01",
+    "jurMnofNm": "고용노동부",
+    "jurOrgNm": "장애인고용과",
+    "lifeArray": "청년",
+    "intrsThemaArray": "서민금융",
+    "onapPsbltYn": "N",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "rprsCtadr": "1350",
+    "svcfrstRegTs": "20260610"
    }
   }
  }
