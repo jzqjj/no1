@@ -218,7 +218,7 @@ export function normalize(r, { today = new Date(), planTasks = null, verifiedOn 
     verifiedOn: verifiedOn || dot(today.toISOString().slice(0, 10)),
     deadlineTime: '',
     agencyRole: org ? '주관: ' + org + (dept && area ? ' (' + area + ')' : '') + (oper && oper !== org ? ', 운영: ' + oper : '') : '신청 기관은 온통청년 원문에서 확인',
-    sourceNote: '온통청년 OPEN API에서 자동으로 가져온 정책입니다.' + (task ? ' 국가 청년정책 과제: ' + task + '.' : ''),
+    sourceNote: '온통청년에서 자동으로 가져온 정책입니다.' + (task ? ' 국가 청년정책 과제: ' + task + '.' : ''),
     api: {
       plcyNo: no, scope, group: CODE.group[String(r.pvsnInstGroupCd ?? '').trim()] || '',
       // 전국 대상 정책은 지역 코드가 수백 개라서, 대전 코드와 전체 개수만 남김

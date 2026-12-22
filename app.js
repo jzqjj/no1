@@ -46,7 +46,7 @@ const policySeed=[
    "참여 신청서 및 자기소개서(대전일자리시스템 양식)",
    "주민등록등본 또는 초본(대전 거주 확인)",
    "고용보험 피보험자격 이력내역서(미취업 확인)",
-   "최종학력 졸업, 수료증명서(해당 시)"
+   "최종학력 졸업증명서 또는 수료증명서(해당 시)"
   ],
   "start": null,
   "deadline": null,
@@ -168,10 +168,10 @@ const policySeed=[
   "max": 39,
   "amount": "청년 대출이자 2.5% 지원, 청년부부 최대 3.75%",
   "desc": "전세 보증금 대출 추천 및 이자 지원",
-  "condition": "대전 주소 또는 대전 소재 대학, 직장 재적, 재직 무주택 청년, 부부",
-  "extra": "청년 연소득 4,500만원 이하(대학생, 취업준비생 부모 합산 7,000만원 이하), 부부 합산 1억원 이하. 주거급여, 기참여, 월세지원 중복 제한. 신규 계약 필요. 2026년 신규 마감, 연장 상시.",
+  "condition": "대전 주소 또는 대전 소재 대학 재적, 직장 재직 무주택 청년, 청년부부",
+  "extra": "청년 연소득 4,500만원 이하(대학생, 취업준비생 부모 합산 7,000만원 이하), 부부 합산 1억원 이하. 주거급여, 기존 참여, 월세 지원 중복 제한. 신규 계약 필요. 2026년 신규 마감, 연장 상시.",
   "docs": [
-   "신분증 및 주민등록등, 초본",
+   "신분증 및 주민등록등본, 초본",
    "소득금액증명원 또는 원천징수영수증(부모, 배우자 포함 가능)",
    "지방세 세목별 과세증명서(무주택 확인)",
    "주택 임대차계약서 사본 및 확정일자"
@@ -245,10 +245,10 @@ const policySeed=[
   "aud": "청년",
   "min": 18,
   "max": 39,
-  "amount": "월 15만 원 저축 + 시 15만 원 (2년 만기 720만 원+이자)",
+  "amount": "월 15만 원 저축 + 대전시 15만 원 (2년 만기 720만 원과 이자)",
   "desc": "근로 청년 자산형성 지원",
   "condition": "2026.09.22 공고 기준 18~39세 대전 주민등록, 대전 사업장 3개월 이상 근로(근로자는 주 30시간 이상) 또는 사업 운영, 본인 건강보험료 중위소득 120% 이하",
-  "extra": "고용, 건강보험 가입 요건 유형별 확인. 청년도약계좌, 청년미래적금 중복 신청 가능, 다른 자산형성사업은 제한. 차기 일정 미확정.",
+  "extra": "고용보험, 건강보험 가입 요건 유형별 확인. 청년도약계좌, 청년미래적금 중복 신청 가능, 다른 자산형성사업은 제한. 차기 일정 미확정.",
   "docs": [
    "온라인 신청서 및 개인정보 동의서",
    "재직증명서, 근로계약서 또는 사업자등록증명원",
@@ -274,8 +274,8 @@ const policySeed=[
   "min": null,
   "max": null,
   "amount": "재가 돌봄, 가사, 병원 동행, 식사 등 지역별 서비스",
-  "desc": "돌봄이 필요한 청, 중장년 및 가족돌봄청년의 일상 지원",
-  "condition": "돌봄 필요 청, 중장년(13~64세), 가족돌봄청년(9~39세). 돌봄 필요 및 가족돌봄 상태 확인",
+  "desc": "돌봄이 필요한 청년, 중장년 및 가족돌봄청년의 일상 지원",
+  "condition": "돌봄 필요 청년, 중장년(13~64세), 가족돌봄청년(9~39세). 돌봄 필요 및 가족돌봄 상태 확인",
   "extra": "서비스 종류와 시간은 지역, 대상별 상이. 소득에 따라 본인부담금 차등. 예산 및 접수 여부 주소지 동 확인.",
   "docs": [
    "신분증(대리 신청 시 위임장 및 대리인 신분증)",
@@ -306,7 +306,7 @@ const policySeed=[
   "amount": "공익활동 월 29만 원(30시간), 역량활용 월 64만 2천 원(60시간, 수당 별도; 대한노인회 유성구지회 공고 기준)",
   "desc": "사회참여 및 노인 일자리 지원",
   "condition": "유성구 거주. 공익활동 65세 이상 기초연금, 직역연금 수급자(배우자 포함), 역량활용 65세 이상(일부 60세), 민간형 60세 이상",
-  "extra": "수행기관별 마감이 다름. 대한노인회 유성구지회는 12.16 종료, 생계급여, 직장가입, 장기요양 등 제외(인지지원등급은 전문의 진단서 예외 가능), 복수 일자리 제한. 추가모집 여부 미확인. 결원, 대기는 기관 문의 042-826-4610.",
+  "extra": "수행기관별 마감이 다름. 대한노인회 유성구지회는 12.16 종료, 생계급여 수급자, 건강보험 직장가입자, 장기요양 등급자 등 제외(인지지원등급은 전문의 진단서 예외 가능), 복수 일자리 제한. 추가모집 여부 미확인. 결원, 대기는 기관 문의 042-826-4610.",
   "docs": [
    "신분증",
    "3개월 이내 주민등록등본(상세)",
@@ -338,7 +338,7 @@ const policySeed=[
   "min": 65,
   "max": null,
   "amount": "안부, 안전 확인, 사회참여, 생활교육, 일상생활 지원",
-  "desc": "독거 등 돌봄이 필요한 어르신을 위한 맞춤 서비스",
+  "desc": "독거노인 등 돌봄이 필요한 어르신을 위한 맞춤 서비스",
   "condition": "65세 이상 기초생활수급자, 차상위계층, 기초연금수급자 중 돌봄 필요 어르신",
   "extra": "장기요양 등급자, 가사, 간병 방문지원, 보훈재가복지, 장애인 활동지원 등 유사 서비스 이용자 제외. 대상자 조사 후 지원 수준 결정.",
   "docs": [
@@ -365,7 +365,7 @@ const policySeed=[
   "max": null,
   "amount": "월 최대 3만 원(연 36만 원) 본인부담금 실비",
   "desc": "치매 치료약 및 진료비 보험급여 본인부담금 지원",
-  "condition": "만 60세 이상 치매 진단(F00~F03, G30) 및 치료약 복용, 기준 중위소득 120% 이하(대전시 안내 기준)",
+  "condition": "만 60세 이상 치매 진단(질병 코드 F00~F03, G30) 및 치료약 복용, 기준 중위소득 120% 이하(대전시 안내 기준)",
   "extra": "소득 산정 방식, 지원 대상 및 최신 서류는 관할 치매안심센터 확인. 유성구 042-611-5018. 앱은 진단하지 않습니다.",
   "docs": [
    "신분증",
@@ -478,7 +478,7 @@ const policySeed=[
   "docs": [
    "장기요양인정 신청서",
    "신분증",
-   "의사소견서 등 공단 안내 확인"
+   "의사소견서 등 국민건강보험공단 안내 확인"
   ],
   "period": "연중 신청",
   "method": "국민건강보험공단에 장기요양인정 신청",
@@ -500,12 +500,12 @@ const policySeed=[
   "max": null,
   "amount": "방문 건강상담, 만성질환 관리 및 보건복지 연계",
   "desc": "건강관리에 어려움이 있는 주민 대상 보건소 방문관리",
-  "condition": "유성구 건강 취약계층(기초수급, 차상위, 독거 등 우선 대상)",
+  "condition": "유성구 건강 취약계층(기초생활수급자, 차상위계층, 독거노인 등 우선 대상)",
   "extra": "장기요양등급자 등 제외 기준과 방문 대상 평가 확인. 방문건강관리 문의 042-611-5109.",
   "docs": [
    "신분증(유성구 주소 확인)",
    "복용 중인 약 처방전 또는 약봉투(간호사 상담용)",
-   "기초생활수급, 차상위 증명서(우선대상 해당 시)"
+   "기초생활수급자 또는 차상위계층 증명서(우선 대상 해당 시)"
   ],
   "period": "연중 상담, 대상 확인",
   "method": "유성구보건소 방문건강관리 상담",
@@ -589,7 +589,7 @@ const policySeed=[
   "name": "노인 경로식당 급식 지원",
   "min": 60,
   "max": null,
-  "amount": "기초생활수급, 차상위 어르신 무료 식사(대전시 안내)",
+  "amount": "기초생활수급자, 차상위계층 어르신 무료 식사(대전시 안내)",
   "desc": "식사를 거를 우려가 있는 어르신에게 식사 제공",
   "condition": "60세 이상 식사 어려움이 있는 어르신. 무료 대상 조건 및 시설별 자격 확인",
   "extra": "2024년 일반 이용자 반값 급식(2천 원) 안내는 확인되나 2026년 현재 해당 확대 요금, 정원은 미확인. 무료 식사 대상 및 운영시간은 해당 경로식당 문의.",
@@ -628,12 +628,12 @@ const policySeed=[
    "본인 명의 온통대전(대전사랑카드) 앱, 계정"
   ],
   "period": "2027년 사업 공고 게시, 접수 일정 확인",
-  "method": "대전청년포털 공고 및 FAQ 확인",
+  "method": "대전청년포털 공고 및 자주 묻는 질문 확인",
   "status": "접수 일정 확인",
   "source": "https://www.daejeon.go.kr/drh/drhGosiView.do?sno=57912&menuSeq=1908",
   "sourceLabel": "대전시 공고 제2026-2163호",
   "source2": "https://www.daejeonyouthportal.kr/board/BBSMSTR_000000000239/articleView.do?commonMenuNo=8_30_31&searchSeq=17824",
-  "source2Label": "대전청년포털 공고 및 FAQ",
+  "source2Label": "대전청년포털 공고 및 자주 묻는 질문",
   "source3": "https://nwww.newsis.com/view/NISX20261221_0003917131",
   "source3Label": "12.21 보도 (금액, 지급 방식 참고)",
   "sourceNote": "공식 사업 공고 확인, 금액 등 세부 내용은 보도 기준으로 표시."
@@ -704,21 +704,22 @@ const policySeed=[
   "min": 19,
   "max": 39,
   "amount": "월 24만 원 상당 운동, 영양 바우처 (본인부담 월 24,000원)",
-  "desc": "BMI 23 이상 또는 18.5 미만 청년 맞춤 운동, 체형교정",
-  "condition": "대전 거주 만 19~39세, BMI 23 이상 또는 18.5 미만(소득 제한 없음)",
-  "extra": "자치구별 회차 모집(예산 소진 시 마감). 최근 1개월 내 인바디 검사지 필수. 최대 6개월.",
+  "desc": "체질량지수(BMI) 23 이상 또는 18.5 미만 청년 맞춤 운동, 체형교정",
+  "condition": "대전 거주 만 19~39세, 체질량지수(BMI) 23 이상 또는 18.5 미만(소득 제한 없음)",
+  "extra": "자치구별 회차 모집(예산 소진 시 마감). 최근 1개월 내 인바디(체성분) 검사지 필수. 최대 6개월.",
   "docs": [
    "신분증",
    "최근 1개월 이내 발급 인바디(체성분) 검사지",
    "거주지 동 행정복지센터 방문 신청"
   ],
-  "period": "자치구별 상, 하반기 및 회차 모집 (행정복지센터 확인)",
+  "period": "자치구별 상반기, 하반기 및 회차 모집 (행정복지센터 확인)",
   "method": "주민등록 주소지 동 행정복지센터 방문 신청",
   "status": "구별 회차 확인",
   "selectionRule": "자치구별 모집 회차 기준 접수 (예산 소진 시 마감)",
-  "exclusionRule": "BMI 기준(23 이상 또는 18.5 미만) 미충족자 및 유사 바우처 중복 제외",
+  "exclusionRule": "체질량지수(BMI) 기준(23 이상 또는 18.5 미만) 미충족자 및 유사 바우처 중복 제외",
   "agencyRole": "신청 접수: 동 행정복지센터 (복지관, 보건소 아님)",
   "source": "https://www.ssdj.or.kr",
+  "sourceHome": "대전지역사회서비스지원단",
   "sourceLabel": "대전사회서비스원"
  },
  {
@@ -735,20 +736,21 @@ const policySeed=[
   "max": 39,
   "amount": "1:1 전문 심리상담 총 8회기(120일) 바우처",
   "desc": "2026년 통합 개편, 우울, 불안 심리상담 지원 (전 연령 가능)",
-  "condition": "의뢰서(대학상담, 정신건강복지센터), 진단서, 소견서 또는 국가검진 PHQ-9 10점+",
+  "condition": "의뢰서(대학 상담센터, 정신건강복지센터), 진단서, 소견서 또는 국가건강검진 우울증 선별검사(PHQ-9) 10점 이상",
   "extra": "과거 청년마음건강지원사업(10회)은 폐지 후 본 사업으로 통합, 명칭 개편. 소득별 본인부담 0~50%. 중증 정신질환 우선 진료 대상 제외.",
   "docs": [
-   "의뢰서(대학상담, 정신건강센터) OR 소견서 OR PHQ-9 10점+ 결과지",
+   "의뢰서(대학 상담센터, 정신건강복지센터), 소견서, 우울증 선별검사(PHQ-9) 10점 이상 결과지 중 하나",
    "신분증",
-   "복지로 온라인(19세+) 또는 동 행정복지센터 방문"
+   "복지로 온라인(19세 이상) 또는 동 행정복지센터 방문"
   ],
   "period": "연중 상시 신청 (바우처 생성 후 120일)",
   "method": "복지로 온라인 또는 동 행정복지센터 방문",
   "status": "",
-  "selectionRule": "자격 요건(의뢰서, 소견서, PHQ-9) 확인 후 상시 지원",
+  "selectionRule": "자격 요건(의뢰서, 소견서, 우울증 선별검사 결과) 확인 후 상시 지원",
   "exclusionRule": "유사 심리바우처 중복 불가, 중증 정신질환 진료 우선 대상 제외",
   "agencyRole": "의뢰서: 대학상담센터, 유성구정신건강복지센터 / 신청: 동 행정복지센터, 복지로",
   "source": "https://www.bokjiro.go.kr/ssis-tbu/",
+  "sourceHome": "복지로",
   "sourceLabel": "복지로 공식 안내"
  },
  {
@@ -779,6 +781,7 @@ const policySeed=[
   "exclusionRule": "타 유사 자기돌봄 지원 중복 여부 확인 필요",
   "agencyRole": "전담: 대전청년미래센터 / 일상돌봄 연계: 동 행정복지센터",
   "source": "https://www.daejeonyouthportal.kr/index.do",
+  "sourceHome": "대전청년포털",
   "sourceLabel": "대전청년포털"
  },
  {
@@ -809,6 +812,7 @@ const policySeed=[
   "exclusionRule": "신청일 기준 취업자 및 미전입자 제외",
   "agencyRole": "온라인 전담: 대전청년포털",
   "source": "https://www.daejeonyouthportal.kr/index.do",
+  "sourceHome": "대전청년포털",
   "sourceLabel": "대전청년포털"
  },
  {
@@ -839,6 +843,7 @@ const policySeed=[
   "exclusionRule": "실제 면접 목적이 아니거나 연간 3회 초과 시 제한",
   "agencyRole": "예약: 대전청년포털 / 대여: 지정 업체",
   "source": "https://www.daejeonyouthportal.kr/index.do",
+  "sourceHome": "대전청년포털",
   "sourceLabel": "대전청년포털"
  },
  {
@@ -855,7 +860,7 @@ const policySeed=[
   "max": 39,
   "amount": "1인 1실 청년근로자 기숙사 제공 (공고별 임대료)",
   "desc": "대전 소재 기업 근로 청년 주거 안정 지원",
-  "condition": "만 18~39세 대전 소재 사업장 근무 청년근로자 (프리랜서, 특고 포함)",
+  "condition": "만 18~39세 대전 소재 사업장 근무 청년근로자 (프리랜서, 특수형태근로종사자 포함)",
   "extra": "보증금 100만 원 수준(공고 기수별 임대료, 관리비 별도 확인). 공고별 모집 일정 상이.",
   "docs": [
    "입주 신청서",
@@ -869,6 +874,7 @@ const policySeed=[
   "exclusionRule": "대전 소재 사업장 미근로자, 타 공공임대 중복 제한 확인",
   "agencyRole": "공고, 안내: 대전청년포털",
   "source": "https://www.daejeonyouthportal.kr/index.do",
+  "sourceHome": "대전청년포털",
   "sourceLabel": "대전청년포털"
  },
  {
@@ -885,7 +891,7 @@ const policySeed=[
   "max": 34,
   "amount": "월 최대 50만 원(3년), 정부기여금 6~12% + 비과세",
   "desc": "청년 목돈 마련 적금, 대전 미래두배 청년통장과 중복 가능",
-  "condition": "만 19~34세(병역 시 최대 40세), 가구 중위소득 200%, 총급여 7,500만 이하",
+  "condition": "만 19~34세(병역 시 최대 40세), 가구 중위소득 200% 이하, 총급여 7,500만 원 이하",
   "extra": "대전시 미래두배 청년통장과 중복 가입 허용! 기존 청년도약계좌 갈아타기 연계.",
   "docs": [
    "국세청 연계 소득 확인",
@@ -898,6 +904,7 @@ const policySeed=[
   "exclusionRule": "소득 초과자 제외, 대전 미래두배 청년통장과는 중복 가능",
   "agencyRole": "가입: 시중은행 앱 (지자체 방문 불필요)",
   "source": "https://www.fsc.go.kr",
+  "sourceHome": "금융위원회",
   "sourceLabel": "금융위원회"
  },
  {
@@ -915,7 +922,7 @@ const policySeed=[
   "amount": "대전 시내버스 무제한 무료 이용 (전용카드 발급)",
   "desc": "한도 제한 없이 대전 시내버스 무료 탑승 지원",
   "condition": "대전광역시에 주민등록을 둔 만 70세 이상 어르신(소득 무관)",
-  "extra": "도시철도 무료(65세+)와 별개이며 버스는 만 70세 이상 기준. 전용 무임교통카드 발급 후 이용.",
+  "extra": "도시철도 무료(65세 이상)와 별개이며 버스는 만 70세 이상 기준. 전용 무임교통카드 발급 후 이용.",
   "docs": [
    "신분증(대전 주소, 만 70세 이상 확인)",
    "무임교통카드 발급 신청서(은행, 행정복지센터 비치)",
@@ -924,10 +931,11 @@ const policySeed=[
   "period": "연중 상시 발급 및 이용",
   "method": "지정 은행, 행정복지센터 안내처 방문 신청",
   "status": "",
-  "selectionRule": "연령(만 70세+), 대전 주민등록 충족 시 전원 지원 (소득 무관)",
+  "selectionRule": "연령(만 70세 이상), 대전 주민등록 충족 시 전원 지원 (소득 무관)",
   "exclusionRule": "타지역 주민등록자 및 만 70세 미만 제외",
   "agencyRole": "안내, 신청: 동 행정복지센터 및 지정 발급처 (노인복지관 아님)",
   "source": "https://www.daejeon.go.kr/drh/life/elderIndex.do?menuSeq=1765",
+  "sourceHome": "대전시 어르신 복지",
   "sourceLabel": "대전시 어르신 복지"
  },
  {
@@ -943,21 +951,22 @@ const policySeed=[
   "min": 65,
   "max": null,
   "amount": "임플란트 평생 2개, 틀니 7년 1회 건강보험 적용",
-  "desc": "본인부담 30% (의료급여 1종 10%, 2종/차상위 20%)",
+  "desc": "본인부담 30% (의료급여 1종 10%, 의료급여 2종과 차상위계층 20%)",
   "condition": "만 65세 이상 건강보험 가입자 또는 의료급여 수급권자",
   "extra": "부분 무치악(치아 일부 잔존) 기준 임플란트 적용. 치과 방문 시 사전 등록 신청.",
   "docs": [
    "신분증",
-   "치과 병, 의원 방문 후 건보공단 대상자 등록"
+   "치과 병원, 의원 방문 후 국민건강보험공단 대상자 등록"
   ],
   "period": "연중 상시",
-  "method": "치과 병, 의원 방문 상담 및 등록",
+  "method": "치과 병원, 의원 방문 상담 및 등록",
   "status": "",
-  "selectionRule": "만 65세+ 및 치과 의학적 요건 충족 시 상시 적용",
+  "selectionRule": "만 65세 이상 및 치과 의학적 요건 충족 시 상시 적용",
   "exclusionRule": "완전 무치악은 임플란트 제외(틀니 적용), 평생 2개 한도",
-  "agencyRole": "등록, 진료: 치과 병, 의원 (기초수급 감면 문의: 동 행정복지센터)",
+  "agencyRole": "등록, 진료: 치과 병원, 의원 (기초생활수급자 감면 문의: 동 행정복지센터)",
   "source": "https://www.bokjiro.go.kr/ssis-tbu/",
-  "sourceLabel": "복지로, 건보공단"
+  "sourceHome": "복지로",
+  "sourceLabel": "복지로, 국민건강보험공단"
  },
  {
   "official": true,
@@ -971,23 +980,24 @@ const policySeed=[
   "aud": "어르신",
   "min": 65,
   "max": null,
-  "amount": "건보 90%(최대 117.9만), 기초/차상위 100%(최대 131만)",
+  "amount": "건강보험 가입자 90%(최대 117만 9천 원), 기초생활수급자, 차상위계층 100%(최대 131만 원)",
   "desc": "청각장애 등록 기준 5년에 1회 보청기 급여 지원",
   "condition": "이비인후과 검사 후 청각장애 등록 완료자 (연령만으로 자동 지급 아님)",
-  "extra": "처방전 발급 → 주민센터 장애 등록 → 지정업체 구입 → 검수확인 후 청구 순서 필수.",
+  "extra": "처방전 발급 → 동 행정복지센터 장애 등록 → 지정업체 구입 → 검수확인 후 청구 순서 필수.",
   "docs": [
    "이비인후과 보조기기 처방전",
    "장애 등록 서류",
    "보청기 검수확인서 및 영수증"
   ],
   "period": "연중 상시 (5년 주기)",
-  "method": "이비인후과 진단 후 동 행정복지센터, 건보공단 청구",
+  "method": "이비인후과 진단 후 동 행정복지센터에서 장애 등록, 국민건강보험공단에 급여 청구",
   "status": "",
   "selectionRule": "청각장애 등급 등록 및 이비인후과 처방 필수",
   "exclusionRule": "청각장애 미등록 단순 난청은 제외, 5년 내 재지원 제한",
-  "agencyRole": "처방: 이비인후과 / 장애등록: 동 행정복지센터 / 청구: 건보공단",
+  "agencyRole": "처방: 이비인후과 / 장애 등록: 동 행정복지센터 / 청구: 국민건강보험공단",
   "source": "https://www.bokjiro.go.kr/ssis-tbu/",
-  "sourceLabel": "복지로, 건보공단"
+  "sourceHome": "복지로",
+  "sourceLabel": "복지로, 국민건강보험공단"
  },
  {
   "official": true,
@@ -1001,14 +1011,14 @@ const policySeed=[
   "aud": "어르신",
   "min": 65,
   "max": null,
-  "amount": "의사, 간호, 복지 다학제팀 가정 방문 평가, 의료, 돌봄 연계",
+  "amount": "의사, 간호, 복지 분야 전문가가 함께하는 다학제팀의 가정 방문 평가, 의료, 돌봄 연계",
   "desc": "대전 최초, 거동 불편 어르신 통합돌봄 전담 창구",
   "condition": "유성구 거주 거동 불편, 의료, 요양, 돌봄 복합 지원이 필요한 어르신",
   "extra": "보건소 내 통합돌봄 전담 창구에서 가정 방문 평가 후 방문진료, 재가돌봄 맞춤형 연계.",
   "docs": [
    "어르신 신분증(대리 시 가족관계증명서, 대리인 신분증)",
    "퇴원요약지 또는 복용약 처방전(방문평가 참고용)",
-   "장기요양인정서 또는 수급, 차상위 증명서(해당 시)"
+   "장기요양인정서 또는 기초생활수급자, 차상위계층 증명서(해당 시)"
   ],
   "period": "연중 상시 상담, 연계",
   "method": "유성구보건소 통합돌봄 창구 또는 거주지 동 행정복지센터",
@@ -1018,6 +1028,7 @@ const policySeed=[
   "exclusionRule": "유성구 외 거주자 및 타 통합돌봄 중복 여부 평가",
   "agencyRole": "통합 창구: 유성구보건소(042-611-5000), 동 행정복지센터",
   "source": "https://www.yuseong.go.kr",
+  "sourceHome": "유성구청",
   "sourceLabel": "유성구보건소"
  }
 ];
@@ -1027,6 +1038,10 @@ const policySeed=[
 // q: '연동 정책 보기' 버튼을 눌렀을 때 넣을 검색어 (없으면 출처 이름)
 const apiSources=(()=>{const out=[];try{for(const [key,label,kind,aud,home,ownLink,feed,q] of [['ontong','온통청년','청년정책','청년','https://www.youthcenter.go.kr/',true,window.DAEJEONFIT_API],['gov24','정부24','어르신 정책','어르신','https://www.gov.kr/',true,window.DAEJEONFIT_GOV24],['bokjiro','복지로','청년, 어르신 복지서비스','','https://www.bokjiro.go.kr/',false,window.DAEJEONFIT_BOKJIRO],['national','복지로 중앙부처','전국 공통 청년, 어르신 복지서비스','','https://www.bokjiro.go.kr/',false,window.DAEJEONFIT_NATIONAL,'중앙부처']])if(feed&&typeof feed==='object'&&Array.isArray(feed.policies))out.push({key,label,kind,aud,home,ownLink,feed,q:q||label})}catch(e){}return out})();
 const ontongText=v=>String(v??'').replace(/&/g,'＆').replace(/</g,'〈').replace(/>/g,'〉').replace(/"/g,'”').replace(/'/g,'’').replace(/[ \t]*[\u00b7\u318d][ \t]*/g,', ').trim();
+// 줄임말 풀어 쓰기: 공공 API 글에 섞인 줄임말을 누구나 읽기 쉽게 바꿉니다 (예: 건보공단 → 국민건강보험공단, 농식품부 → 농림축산식품부).
+// 앞뒤가 다른 글자와 붙어 있으면 바꾸지 않습니다 (예: '보건복지부'의 '복지부', '고용부담금'의 '고용부'는 그대로).
+const plainRules=[['건보공단','국민건강보험공단'],['건보료','건강보험료'],['건보','건강보험'],['농식품부','농림축산식품부'],['복지부','보건복지부'],['고용부','고용노동부'],['국토부','국토교통부'],['여가부','여성가족부'],['행안부','행정안전부'],['중기부','중소벤처기업부'],['문체부','문화체육관광부'],['LH공사','한국토지주택공사'],['시비','시 예산(시비)']].map(([a,b])=>[new RegExp('(^|[^가-힣])'+a+'(?=$|[^가-힣]|[은는이가을를의에와과로도만])','g'),'$1'+b]).concat([[/(^|[^가-힣])기초수급/g,'$1기초생활수급']]);
+const ontongPlain=v=>plainRules.reduce((s,[re,b])=>s.replace(re,b),ontongText(v));
 const ontongUrl=v=>{const u=String(v??'').trim();return /^https?:\/\/[^\s"'<>`\\]+$/i.test(u)?u:''};
 // 비교용 이름: 괄호, 연도, 기호를 지우고, 앞의 지역 이름(대전, 구 이름)과 '노인, 어르신, 무료', 끝의 '지원, 사업, 지급, 서비스' 같은 말을 뗌
 // (예: '대전시 장수축하금'과 '장수축하금 지급'이 같은 이름이 됨)
@@ -1058,11 +1073,11 @@ function ontongPolicies(sources,seed){
   if(dup&&!(dup.closed&&open))continue;
   if(seen.some(same))continue;
   ids.add(r.id);seen.push({k:key,aud,gu,local:scope!=='national'});
-  const p={id:r.id,name,type,aud,min:age(r.min),max:age(r.max),amount:ontongText(r.amount)||'공고문에서 지원 내용 확인',desc:ontongText(r.desc),condition:ontongText(r.condition)||'공고문에서 신청 자격 확인',extra:ontongText(r.extra),docs:(Array.isArray(r.docs)?r.docs:[]).map(ontongText).filter(Boolean).slice(0,8),start:day(r.start),deadline:day(r.deadline),period:ontongText(r.period)||'신청 일정 확인',method:ontongText(r.method)||'공고문에서 신청 방법 확인',status:ontongText(r.status),source:ontongUrl(r.source)||s.home,sourceLabel:s.label,official:true,verifiedOn:ontongText(r.verifiedOn||s.feed.updatedOn),deadlineTime:'',sourceNote:ontongText(r.sourceNote),
+  const p={id:r.id,name,type,aud,min:age(r.min),max:age(r.max),amount:ontongPlain(r.amount)||'공고문에서 지원 내용 확인',desc:ontongPlain(r.desc),condition:ontongPlain(r.condition)||'공고문에서 신청 자격 확인',extra:ontongPlain(r.extra),docs:(Array.isArray(r.docs)?r.docs:[]).map(ontongPlain).filter(Boolean).slice(0,8),start:day(r.start),deadline:day(r.deadline),period:ontongPlain(r.period)||'신청 일정 확인',method:ontongPlain(r.method)||'공고문에서 신청 방법 확인',status:ontongText(r.status),source:ontongUrl(r.source)||s.home,sourceLabel:s.label,official:true,verifiedOn:ontongText(r.verifiedOn||s.feed.updatedOn),deadlineTime:'',sourceNote:ontongPlain(r.sourceNote),
    api:{source:s.key,scope,nationwide:a.nationwide===true,zip:ontongCodes(a.zip,/^\d{5}$/),job:ontongCodes(a.job,/^\d{7}$/),school:ontongCodes(a.school,/^\d{7}$/),major:ontongCodes(a.major,/^\d{7}$/),sbiz:ontongCodes(a.sbiz,/^\d{7}$/),mrg:/^\d{7}$/.test(a.mrg??'')?a.mrg:'',earn:/^\d{7}$/.test(a.earn??'')?a.earn:''}};
   if(!p.docs.length)p.docs=['공고문에서 제출서류 확인'];
   if(p.start&&p.deadline&&p.deadline<p.start){p.start=p.deadline=null;p.status=p.status||'일정 확인'}
-  for(const k of ['selectionRule','exclusionRule','agencyRole']){const t=ontongText(r[k]);if(t)p[k]=t}
+  for(const k of ['selectionRule','exclusionRule','agencyRole']){const t=ontongPlain(r[k]);if(t)p[k]=t}
   const s2=ontongUrl(r.source2),s3=ontongUrl(r.source3);
   if(s2){p.source2=s2;p.source2Label=ontongText(r.source2Label)||'신청 페이지'}
   if(s3){p.source3=s3;p.source3Label=ontongText(r.source3Label)||'참고 사이트'}
@@ -1159,6 +1174,12 @@ let page='home',cat='전체',query='',month=new Date(today.getFullYear(),today.g
 const routes=[['home','⌂','홈'],['explore','⌕','정책 탐색'],['saved','♡','찜한 정책'],['calendar','▦','캘린더'],['compare','⊞','정책 비교'],['profile','♙','내 정보'],['health','+','1분 건강 확인']];
 const statusOptions=['신청 예정','신청 준비 중','신청 완료'];
 const sourceName=p=>p.sourceLabel||'대전청년포털';
+// 원문 링크가 상세 공고가 아니라 사이트 첫 화면(홈)으로 가면 '원문 보기' 대신 '○○ 홈페이지로 가기'라고 적습니다.
+// 원작자 정책은 sourceHome에 그 사이트 이름을 적어 두고, 공공 API 정책은 주소 모양(주소 뒤에 경로가 없거나 index.do, main.do 등)으로 판단합니다.
+const isHomeUrl=u=>{try{const x=new URL(u);return !x.search&&/^\/?((index|main)\.(do|html?|jsp|php|asp))?$/i.test(x.pathname)}catch(e){return false}};
+const sourceIsHome=p=>Boolean(p.sourceHome)||isHomeUrl(p.source);
+const sourceLinkText=p=>sourceIsHome(p)?(p.sourceHome||sourceName(p))+' 홈페이지로 가기':sourceName(p)+' 원문 보기';
+const extraLinkText=(label,url)=>label==='신청 페이지'&&isHomeUrl(url)?'신청 사이트 홈페이지로 가기':label;
 function policyExtras(p){
  const selectionRule=p.selectionRule||(p.id==='official-s1'?'선착순 아님, 기준표 고득점순 선발':p.id==='official-y9'||p.id==='official-y10'?'소득, 임차료/근로 기준 점수 심사':'공고 자격 요건 심사 후 지원');
  const exclusionRule=p.exclusionRule||(p.id==='official-y9'?'정부 청년월세와 중복 불가, 세대원 주택소유 제외':p.id==='official-y10'?'타 지자체 유사 통장 중복 불가 (정부 청년미래적금은 중복 가능)':'유사 정부, 지자체 사업 중복 참여 확인 필요');
@@ -1205,8 +1226,8 @@ function match(p,profileOverride){
   if(p.id==='official-y9'){condition(x.registration,v=>v==='대전 주민등록 완료','대전 주민등록');condition(x.ownership,v=>v==='무주택','무주택');condition(x.housing,v=>v==='월세','월세 거주');if(flags.includes('본인 명의 월세 계약'))known.push('본인 명의 계약');unknown.push('세대주 및 모든 세대원 무주택, 보증금/월세, 건강보험료, 중복 지원, 공고일 기준 나이')}
   if(p.id==='official-y10'){condition(x.registration,v=>v==='대전 주민등록 완료','대전 주민등록');if(flags.includes('대전 사업장 근로 3개월 이상'))known.push('대전 3개월 근로');unknown.push('공고일 기준 근로 유형 및 주 30시간, 본인 건강보험료, 중복 지원')}
   if(p.id==='official-y11'){if(flags.includes('병원 이동 지원 필요')||flags.includes('1인 가구, 독립 생활'))known.push('1인가구, 돌봄 필요');unknown.push('돌봄 필요도, 가족돌봄 및 대상 연령, 지역 서비스 이용 여부');}
-  if(p.id==='official-y13'){condition(x.residence,v=>v==='네','대전 거주');if(flags.includes('체력, 건강관리 관심'))known.push('체력, BMI 관리 관심');unknown.push('BMI 23 이상/18.5 미만(1개월 내 인바디) 및 자치구 회차 모집');}
-  if(p.id==='official-y14'){if(x.student==='재학')known.push('교내 상담센터 의뢰서 연계 가능');if(flags.includes('심리상담 필요'))known.push('심리상담 필요');unknown.push('의뢰서, 소견서 또는 PHQ-9 10점+ 여부');}
+  if(p.id==='official-y13'){condition(x.residence,v=>v==='네','대전 거주');if(flags.includes('체력, 건강관리 관심'))known.push('체력, 체질량지수(BMI) 관리 관심');unknown.push('체질량지수(BMI) 23 이상 또는 18.5 미만(1개월 내 인바디 검사) 및 자치구 회차 모집');}
+  if(p.id==='official-y14'){if(x.student==='재학')known.push('교내 상담센터 의뢰서 연계 가능');if(flags.includes('심리상담 필요'))known.push('심리상담 필요');unknown.push('의뢰서, 소견서 또는 우울증 선별검사(PHQ-9) 10점 이상 여부');}
   if(p.id==='official-y15'){condition(x.residence,v=>v==='네','대전 거주');if(flags.includes('가족 돌봄 중'))known.push('가족 돌봄');unknown.push('질병, 장애 가족 돌봄 사실 및 소득 기준');}
   if(['official-y16','official-y17'].includes(p.id)){condition(x.registration,v=>v==='대전 주민등록 완료','대전 주민등록');if(jobHas(x,'구직 중','현재 근로하지 않음')&&!paidJob(x))known.push('미취업, 구직 상태');unknown.push('실제 응시/면접 증빙 및 미취업 확인');}
   if(p.id==='official-y18'){if(jobHas(x,'직장인','아르바이트, 단기근로'))known.push('근로 상태');else unknown.push('대전 소재 사업장 근로 여부');unknown.push('입주 기수 모집 및 배점');}
@@ -1297,7 +1318,7 @@ function policyPhone(p){
  return ['대전시 정책, 복지 안내','042-120'];
 }
 function policyCall(p){const [agency,phone]=policyPhone(p);return '<a class="primary elder-call" href="tel:'+esc(phone)+'" aria-label="'+esc(agency+' '+phone+' 전화하기')+'">전화 문의 '+esc(phone)+'</a>';}
-function elderPolicyCard(p){const m=hasMatch()?match(p):null,[label,kind]=elderEligibility(p,m),saved=st.saved.includes(p.id),[agency]=policyPhone(p);return '<article class="policy elder-policy"><div class="card-top"><span class="category '+categoryClass(p)+'">'+esc(p.type)+'</span><button class="heart '+(saved?'saved':'')+'" data-save="'+p.id+'" aria-label="'+(saved?'찜 해제':'찜하기')+'" aria-pressed="'+saved+'">'+(saved?'♥':'♡')+'</button></div><h3>'+esc(p.name)+'</h3>'+(label?'<div class="elder-verdict '+kind+'">'+esc(label)+'</div>':'')+(m&&m.conflict.length&&!isClosed(p)?'<p class="elder-reason">'+esc(m.conflict.join(', '))+'</p>':'')+'<div class="benefit">'+esc(p.amount)+'</div><div class="elder-period">'+esc(p.period)+'</div><div class="elder-contact-name">'+esc(agency)+'</div>'+policyCall(p)+(page==='saved'?'<div class="elder-period">신청 상태: '+esc(st.statuses[p.id]||'신청 예정')+' <button class="textbtn" data-detail="'+p.id+'">신청 준비</button></div>':'')+'<div class="elder-source-row"><a class="elder-source" href="'+esc(p.source)+'" target="_blank" rel="noopener">공식 안내</a></div></article>';}
+function elderPolicyCard(p){const m=hasMatch()?match(p):null,[label,kind]=elderEligibility(p,m),saved=st.saved.includes(p.id),[agency]=policyPhone(p);return '<article class="policy elder-policy"><div class="card-top"><span class="category '+categoryClass(p)+'">'+esc(p.type)+'</span><button class="heart '+(saved?'saved':'')+'" data-save="'+p.id+'" aria-label="'+(saved?'찜 해제':'찜하기')+'" aria-pressed="'+saved+'">'+(saved?'♥':'♡')+'</button></div><h3>'+esc(p.name)+'</h3>'+(label?'<div class="elder-verdict '+kind+'">'+esc(label)+'</div>':'')+(m&&m.conflict.length&&!isClosed(p)?'<p class="elder-reason">'+esc(m.conflict.join(', '))+'</p>':'')+'<div class="benefit">'+esc(p.amount)+'</div><div class="elder-period">'+esc(p.period)+'</div><div class="elder-contact-name">'+esc(agency)+'</div>'+policyCall(p)+(page==='saved'?'<div class="elder-period">신청 상태: '+esc(st.statuses[p.id]||'신청 예정')+' <button class="textbtn" data-detail="'+p.id+'">신청 준비</button></div>':'')+'<div class="elder-source-row"><a class="elder-source" href="'+esc(p.source)+'" target="_blank" rel="noopener">'+(sourceIsHome(p)?'홈페이지로 가기':'공식 안내')+'</a></div></article>';}
 function elderHealthLink(){return isElderMode()?'<button class="elder-health-entry" data-nav="health"><span><strong>1분 건강, 돌봄 확인</strong><span>건강 증상과 필요한 도움 확인</span></span></button>':'';}
 function policyCard(p){if(isElderMode()&&p.aud==='어르신')return elderPolicyCard(p);const m=hasMatch()?match(p):null,saved=st.saved.includes(p.id),comp=st.compared.includes(p.id),rep=st.fieldReports&&st.fieldReports[p.id],miss=m&&m.level==='no'?simulateMiss(p):null;return '<article class="policy"><div class="card-top"><span class="category '+categoryClass(p)+'">'+p.type+', '+p.aud+', '+(p.api?p.sourceLabel:'공식 안내')+'</span><button class="heart '+(saved?'saved':'')+'" data-save="'+p.id+'" aria-label="'+(saved?'찜 해제':'찜하기')+' '+esc(p.name)+'" aria-pressed="'+saved+'">'+(saved?'♥':'♡')+'</button></div>'+(rep?'<div class="field-badge">현장 제보 ('+esc(rep.kind)+'), 확인 필요</div>':'')+'<h3>'+p.name+'</h3><div class="benefit">'+p.amount+'</div><div class="details">'+p.desc+'</div><div class="meta">'+deadline(p)+'<span>'+esc(p.period)+'</span></div>'+(m&&m.txt?'<div class="eligibility '+m.level+'">'+esc(m.txt)+(miss?'<div class="miss-sim"><b>사유 및 대안:</b> '+esc(miss.tip)+(miss.alts.length?'<div class="miss-alts">'+miss.alts.map(a=>'<button type="button" class="textbtn" data-detail="'+a.id+'">대안: '+esc(a.name)+'</button>').join('')+'</div>':'')+'</div>':'')+'</div>':'')+(page==='saved'?'<div class="meta">신청 상태: <b>'+esc(st.statuses[p.id]||'신청 예정')+'</b></div>':'')+'<div class="card-actions"><button class="secondary '+(comp?'checked':'')+'" data-compare="'+p.id+'" aria-pressed="'+comp+'">'+(comp?'✓ 비교 해제':'+ 비교 담기')+'</button><button class="primary" data-detail="'+p.id+'">상세보기</button></div><div class="card-report-row"><button type="button" class="textbtn report-inline-btn" data-report-policy="'+p.id+'">정보 변동, 마감 제보</button></div></article>'}
 function policyGrid(ps,full=false){return ps.length?'<div class="policy-grid '+(full?'full-grid':'')+'">'+ps.map(policyCard).join('')+'</div>':'<div class="empty"><p>조건에 맞는 정책이 없습니다.</p><button class="secondary" data-reset>필터 초기화</button></div>'}
@@ -1376,12 +1397,12 @@ function profile(){
  return '<h1 class="page-title">내 정보, 맞춤 설정</h1><section class="panel profile-form"><div class="panel-head"><h2>'+(p.group?esc(p.group)+' 맞춤 프로필':'맞춤 프로필')+'</h2><button class="secondary" data-edit-profile>수정하기</button></div>'+(display.length?'<div class="profile-summary">'+display.map(f=>'<div class="summary-item"><small>'+esc(f.label)+'</small><b>'+esc(Array.isArray(p[f.key])?p[f.key].join(', '):p[f.key])+(f.key==='age'&&/^\d+$/.test(String(p[f.key]))?'세':'')+'</b></div>').join('')+'</div>':'<p>아직 입력한 조건이 없습니다.</p>')+'<div class="privacy-note">생활, 경제 상황: '+esc((p.lifeFlags||[]).join(', ')||'선택하지 않음')+'<br>관심 분야: '+(p.interests.length?esc(p.interests.join(', ')):'선택하지 않음')+'<br>입력한 내용은 이 브라우저에만 저장되며 정부기관이나 서버에 전송되지 않습니다.</div><div class="modal-actions"><button class="primary" data-edit-profile>맞춤 조건 다시 입력</button><button class="secondary" data-nav="explore">정책 찾아보기</button></div></section><section class="panel profile-form"><h2>접근성 설정</h2><button class="secondary" id="largeProfile" aria-pressed="'+st.large+'">가　큰 글씨 모드 '+(st.large?'끄기':'켜기')+'</button></section><section class="panel profile-form"><h2>내 정보 관리</h2><p class="sub">내 조건과 이용 기록을 직접 삭제할 수 있습니다.</p><div class="modal-actions"><button class="secondary" data-delete-profile>입력 조건 삭제</button><button class="secondary danger-text" data-delete-all>모든 이용 기록 삭제</button></div><p class="feature-note">모든 기록 삭제는 찜, 비교, 신청 기록, 제보도 삭제합니다. 다운로드하거나 복사한 자료는 직접 삭제해야 합니다.</p></section>';
 }
 function render(){const root=document.documentElement;root.classList.toggle('large',st.large);document.body.classList.toggle('elder-mode',isElderMode());if(page==='synergy')page=isElderMode()?'home':'compare';if(page==='report'||(!isElderMode()&&page==='health')||(isElderMode()&&page==='compare'))page='home';document.body.classList.toggle('has-compare',Boolean(!isElderMode()&&st.compared.length&&page!=='compare'));$('#large').setAttribute('aria-pressed',String(st.large));$('#crumb').textContent=routes.find(r=>r[0]===page)?.[2]||'홈';$('#profileName').textContent=st.profile.age!==''?'내 조건':'내 정보';$('#nav').innerHTML=routes.filter(r=>!(isElderMode()?r[0]==='compare':r[0]==='health')).map(([id,icon,name])=>'<button data-nav="'+id+'" class="nav-button '+(page===id?'active':'')+'" '+(page===id?'aria-current="page"':'')+'><span class="nav-icon" aria-hidden="true">'+icon+'</span><span>'+name+'</span>'+(id==='saved'&&st.saved.length?'<span class="nav-count">'+st.saved.length+'</span>':'')+'</button>').join('');$('#main').innerHTML=({home,explore,saved:savedPage,calendar,compare:comparison,profile,health:healthPage}[page]||home)();$('#supportFooter').innerHTML=supportContacts(healthDistrict||st.profile.district);$('#compareBar').innerHTML=!isElderMode()&&st.compared.length&&page!=='compare'?'<div class="comparebar"><b>'+st.compared.length+'개 정책 선택</b><button class="secondary" data-clear-compare>해제</button><button class="primary" data-nav="compare">비교하기</button></div>':''}
-function details(id){stopVoice();const p=find(id);if(!p)return;const ex=policyExtras(p),checks=st.checks[id]||[],saved=st.saved.includes(id),m=match(p),miss=m.level==='no'?simulateMiss(p):null,rep=st.fieldReports&&st.fieldReports[id],prep=getPrepSchedule(p);let html='<div class="modal-heading"><div><span class="category '+categoryClass(p)+'">'+p.type+', '+p.aud+', '+'공식 안내'+'</span><h2>'+p.name+'</h2></div><button type="button" class="voice-btn" data-voice aria-pressed="false">음성 읽기</button><button class="close" data-close aria-label="닫기">×</button></div>'+(rep?'<div class="field-badge modal-badge">현장 제보 ('+esc(rep.kind)+', '+esc(rep.date)+'): '+esc(rep.note||'담당자, 공고 재확인 필요')+'</div>':'')+'<div class="notice">'+('공식 정책 안내, '+esc(p.verifiedOn)+' 확인. 최종 자격 및 최신 모집은 원문 확인. '+esc(p.sourceNote||''))+'</div>'+(prep?'<div class="notice"><div><b>★ 서류 준비, 알림 권장 기간:</b> '+fmt(prep.startKey)+' ~ '+fmt(prep.endKey)+' ('+(realDocs(p).length?'서류 '+realDocs(p).length+'건 기준 ':'')+'최소 '+prep.prepDays+'일 전부터 준비 필요, 찜하면 캘린더에 자동 등록)</div></div>':'')+'<div class="fairness-box"><b>정확성, 공정성 기준</b><div><span>- 선발 방식:</span> '+esc(ex.selectionRule)+'</div><div><span>- 제외/중복:</span> '+esc(ex.exclusionRule)+'</div><div><span>- 기관 구분:</span> '+esc(ex.agencyRole)+'</div></div><div class="detail-table"><label>지원 내용</label><strong>'+p.amount+'</strong><label>대상</label><span>'+p.condition+'</span><label>모집 기간</label><span>'+periodText(p)+' '+deadline(p)+'</span><label>신청 방식</label><span>'+p.method+'</span><label>추가 확인</label><span>'+p.extra+'</span></div><h3>나와 정책의 조건 비교</h3><div class="notice"><div><b>'+esc(m.txt)+'</b><br>'+(m.known.length?'일치한 항목: '+esc(m.known.join(', '))+'<br>':'')+(m.unknown.length?'확인 필요: '+esc(m.unknown.join(', '))+'<br>':'')+(m.conflict.length?'조건 불일치: '+esc(m.conflict.join(', '))+'<br>':'')+(miss?'<div class="miss-sim"><b>사유 및 대안:</b> '+esc(miss.tip)+(miss.alts.length?'<div class="miss-alts">'+miss.alts.map(a=>'<button type="button" class="secondary" data-detail="'+a.id+'">대안: '+esc(a.name)+'</button>').join('')+'</div>':'')+'</div>':'')+'최종 신청 자격은 실제 공고를 확인해야 합니다.</div></div>'+(p.id==='official-y14'?'<div class="mind-inline-cta"><button type="button" class="secondary" data-open-mind>마음체크, 의뢰서 발급처 필터 &amp; 전화 멘트</button></div>':'')+(realDocs(p).length?'<h3>신청 준비 체크리스트, 발급 직행</h3><p class="sub">서류 옆 발급 링크로 바로 이동해 출력, 조회할 수 있습니다.</p><div class="checklist">'+p.docs.map((d,i)=>{const lk=docIssueLink(d);return '<label><input type="checkbox" data-check="'+id+'" data-index="'+i+'" '+(checks.includes(i)?'checked':'')+'><span style="flex:1">'+esc(d)+'</span>'+(lk?'<a class="doc-go-link" href="'+esc(lk.url)+'" target="_blank" rel="noopener">'+esc(lk.label)+' ↗</a>':'')+'</label>';}).join('')+'</div><p class="sub" id="progressText">준비 완료 '+checks.length+' / '+p.docs.length+'</p>':'')+'<h3>공식 정보 확인</h3><a href="'+p.source+'" target="_blank" rel="noopener" class="source-link">'+esc(sourceName(p))+' 원문 보기</a>'+(p.source2?'<p><a class="source-link" href="'+esc(p.source2)+'" target="_blank" rel="noopener">'+esc(p.source2Label)+'</a></p>':'')+(p.source3?'<p><a class="source-link" href="'+esc(p.source3)+'" target="_blank" rel="noopener">'+esc(p.source3Label)+'</a></p>':'')+'<p class="sub">최신 신청 공고와 준비 서류를 확인하세요.</p><div class="modal-actions"><button class="secondary" data-modal-save="'+id+'">'+(saved?'찜 해제':'찜하고 준비일정 등록')+'</button>'+(isElderMode()?'':'<button class="primary" data-modal-compare="'+id+'">'+(st.compared.includes(id)?'✓ 비교 해제':'+ 비교 담기')+'</button>')+'<button type="button" class="secondary" data-report-policy="'+id+'">정보 변동, 마감 제보</button></div>'+(saved?'<label class="field" style="margin-top:16px"><b>신청 진행 상태</b><select class="status-select" data-status="'+id+'">'+statusOptions.map(s=>'<option '+((st.statuses[id]||'신청 예정')===s?'selected':'')+'>'+s+'</option>').join('')+'</select></label>':'');const dlg=$('#modal');dlg.setAttribute('role','dialog');dlg.setAttribute('aria-modal','true');dlg.innerHTML=html;if(!dlg.open)dlg.showModal();}
+function details(id){stopVoice();const p=find(id);if(!p)return;const ex=policyExtras(p),checks=st.checks[id]||[],saved=st.saved.includes(id),m=match(p),miss=m.level==='no'?simulateMiss(p):null,rep=st.fieldReports&&st.fieldReports[id],prep=getPrepSchedule(p);let html='<div class="modal-heading"><div><span class="category '+categoryClass(p)+'">'+p.type+', '+p.aud+', '+'공식 안내'+'</span><h2>'+p.name+'</h2></div><button type="button" class="voice-btn" data-voice aria-pressed="false">음성 읽기</button><button class="close" data-close aria-label="닫기">×</button></div>'+(rep?'<div class="field-badge modal-badge">현장 제보 ('+esc(rep.kind)+', '+esc(rep.date)+'): '+esc(rep.note||'담당자, 공고 재확인 필요')+'</div>':'')+'<div class="notice">'+('공식 정책 안내, '+esc(p.verifiedOn)+' 확인. 최종 자격 및 최신 모집은 '+(sourceIsHome(p)?'공식 기관에서':'원문')+' 확인. '+esc(p.sourceNote||''))+'</div>'+(prep?'<div class="notice"><div><b>★ 서류 준비, 알림 권장 기간:</b> '+fmt(prep.startKey)+' ~ '+fmt(prep.endKey)+' ('+(realDocs(p).length?'서류 '+realDocs(p).length+'건 기준 ':'')+'최소 '+prep.prepDays+'일 전부터 준비 필요, 찜하면 캘린더에 자동 등록)</div></div>':'')+'<div class="fairness-box"><b>정확성, 공정성 기준</b><div><span>- 선발 방식:</span> '+esc(ex.selectionRule)+'</div><div><span>- 제외/중복:</span> '+esc(ex.exclusionRule)+'</div><div><span>- 기관 구분:</span> '+esc(ex.agencyRole)+'</div></div><div class="detail-table"><label>지원 내용</label><strong>'+p.amount+'</strong><label>대상</label><span>'+p.condition+'</span><label>모집 기간</label><span>'+periodText(p)+' '+deadline(p)+'</span><label>신청 방식</label><span>'+p.method+'</span><label>추가 확인</label><span>'+p.extra+'</span></div><h3>나와 정책의 조건 비교</h3><div class="notice"><div><b>'+esc(m.txt)+'</b><br>'+(m.known.length?'일치한 항목: '+esc(m.known.join(', '))+'<br>':'')+(m.unknown.length?'확인 필요: '+esc(m.unknown.join(', '))+'<br>':'')+(m.conflict.length?'조건 불일치: '+esc(m.conflict.join(', '))+'<br>':'')+(miss?'<div class="miss-sim"><b>사유 및 대안:</b> '+esc(miss.tip)+(miss.alts.length?'<div class="miss-alts">'+miss.alts.map(a=>'<button type="button" class="secondary" data-detail="'+a.id+'">대안: '+esc(a.name)+'</button>').join('')+'</div>':'')+'</div>':'')+'최종 신청 자격은 실제 공고를 확인해야 합니다.</div></div>'+(p.id==='official-y14'?'<div class="mind-inline-cta"><button type="button" class="secondary" data-open-mind>마음체크, 의뢰서 발급처 필터 &amp; 전화 멘트</button></div>':'')+(realDocs(p).length?'<h3>신청 준비 체크리스트, 발급 직행</h3><p class="sub">서류 옆 발급 링크로 바로 이동해 출력, 조회할 수 있습니다.</p><div class="checklist">'+p.docs.map((d,i)=>{const lk=docIssueLink(d);return '<label><input type="checkbox" data-check="'+id+'" data-index="'+i+'" '+(checks.includes(i)?'checked':'')+'><span style="flex:1">'+esc(d)+'</span>'+(lk?'<a class="doc-go-link" href="'+esc(lk.url)+'" target="_blank" rel="noopener">'+esc(lk.label)+' ↗</a>':'')+'</label>';}).join('')+'</div><p class="sub" id="progressText">준비 완료 '+checks.length+' / '+p.docs.length+'</p>':'')+'<h3>공식 정보 확인</h3><a href="'+p.source+'" target="_blank" rel="noopener" class="source-link">'+esc(sourceLinkText(p))+'</a>'+(p.source2?'<p><a class="source-link" href="'+esc(p.source2)+'" target="_blank" rel="noopener">'+esc(extraLinkText(p.source2Label,p.source2))+'</a></p>':'')+(p.source3?'<p><a class="source-link" href="'+esc(p.source3)+'" target="_blank" rel="noopener">'+esc(extraLinkText(p.source3Label,p.source3))+'</a></p>':'')+'<p class="sub">최신 신청 공고와 준비 서류를 확인하세요.</p><div class="modal-actions"><button class="secondary" data-modal-save="'+id+'">'+(saved?'찜 해제':'찜하고 준비일정 등록')+'</button>'+(isElderMode()?'':'<button class="primary" data-modal-compare="'+id+'">'+(st.compared.includes(id)?'✓ 비교 해제':'+ 비교 담기')+'</button>')+'<button type="button" class="secondary" data-report-policy="'+id+'">정보 변동, 마감 제보</button></div>'+(saved?'<label class="field" style="margin-top:16px"><b>신청 진행 상태</b><select class="status-select" data-status="'+id+'">'+statusOptions.map(s=>'<option '+((st.statuses[id]||'신청 예정')===s?'selected':'')+'>'+s+'</option>').join('')+'</select></label>':'');const dlg=$('#modal');dlg.setAttribute('role','dialog');dlg.setAttribute('aria-modal','true');dlg.innerHTML=html;if(!dlg.open)dlg.showModal();}
 function exportCalendar(){
  const rows=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//DaejeonFit//Policy//KO','CALSCALE:GREGORIAN'];
  st.saved.map(find).filter(p=>p&&p.deadline&&!isClosed(p)).forEach(p=>{
   const r=getPrepSchedule(p),d=p.deadline.replaceAll('-',''),sd=(r?r.startKey:p.deadline).replaceAll('-','');
-  rows.push('BEGIN:VEVENT','UID:'+p.id+'-'+d+'@daejeonfit.app','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}Z/,'Z'),'DTSTART;VALUE=DATE:'+sd,(p.deadlineTime?'DTEND;TZID=Asia/Seoul:'+d+'T'+p.deadlineTime.replace(':','')+'00':'DTEND;VALUE=DATE:'+d),'SUMMARY:[준비시작~마감] '+p.name,'DESCRIPTION:'+('서류 준비 시작('+fmt(r?r.startKey:p.deadline)+') ~ 마감('+fmt(p.deadline)+'). 원문: '+p.source),'BEGIN:VALARM','TRIGGER:PT9H','ACTION:DISPLAY','DESCRIPTION:'+p.name+' 서류 준비 시작일입니다.','END:VALARM','BEGIN:VALARM','TRIGGER:-P3D','ACTION:DISPLAY','DESCRIPTION:'+p.name+' 마감 3일 전입니다.','END:VALARM','BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:'+p.name+' 마감 1일 전입니다.','END:VALARM','END:VEVENT');
+  rows.push('BEGIN:VEVENT','UID:'+p.id+'-'+d+'@daejeonfit.app','DTSTAMP:'+new Date().toISOString().replace(/[-:]/g,'').replace(/\.\d{3}Z/,'Z'),'DTSTART;VALUE=DATE:'+sd,(p.deadlineTime?'DTEND;TZID=Asia/Seoul:'+d+'T'+p.deadlineTime.replace(':','')+'00':'DTEND;VALUE=DATE:'+d),'SUMMARY:[준비시작~마감] '+p.name,'DESCRIPTION:'+('서류 준비 시작('+fmt(r?r.startKey:p.deadline)+') ~ 마감('+fmt(p.deadline)+'). '+(sourceIsHome(p)?'홈페이지: ':'원문: ')+p.source),'BEGIN:VALARM','TRIGGER:PT9H','ACTION:DISPLAY','DESCRIPTION:'+p.name+' 서류 준비 시작일입니다.','END:VALARM','BEGIN:VALARM','TRIGGER:-P3D','ACTION:DISPLAY','DESCRIPTION:'+p.name+' 마감 3일 전입니다.','END:VALARM','BEGIN:VALARM','TRIGGER:-P1D','ACTION:DISPLAY','DESCRIPTION:'+p.name+' 마감 1일 전입니다.','END:VALARM','END:VEVENT');
  });
  rows.push('END:VCALENDAR');
  const url=URL.createObjectURL(new Blob([rows.join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'}));
@@ -1857,7 +1878,7 @@ document.addEventListener('click',e=>{
 const conflictPairs=[
  {ids:['official-y9','official-y7'],msg:'주거 중복 확인: 대전 청년 월세와 주택임차보증금 이자는 동일 주택, 유사 주거급여 지원 시 중복 제한을 공고에서 확인하세요.'},
  {ids:['official-s2','official-s7'],msg:'돌봄 중복 제한: 노인장기요양등급 판정 시 일반 노인맞춤돌봄은 원칙적으로 제외되며 장기요양 재가급여로 전환됩니다.'},
- {ids:['official-s12','official-s13'],msg:'연령 구분: 취약계층 인플루엔자(14~64세)와 어르신 국가예방접종(65세+)은 나이에 따라 1가지만 적용됩니다.'},
+ {ids:['official-s12','official-s13'],msg:'연령 구분: 취약계층 인플루엔자(14~64세)와 어르신 국가예방접종(65세 이상)은 나이에 따라 1가지만 적용됩니다.'},
  {ids:['official-y4','official-y12'],msg:'연도 중복 제한: 청년부부 결혼장려금은 동일 부부 생애 1회만 신청 가능합니다.'}
 ];
 const synergyPairs=[
@@ -1947,7 +1968,7 @@ const annualValueKRW={
  'official-s6':{krw:419,label:'월 34만 9,700원 × 12개월'},
  'official-s1':{krw:348,label:'공익활동 월 29만 원 × 12개월'},
  'official-s3':{krw:36,label:'월 3만 원 × 12개월'},
- 'official-s14':{krw:60,label:'70세+ 시내버스 무임교통(연 추정)'},
+ 'official-s14':{krw:60,label:'70세 이상 시내버스 무임교통(연 추정)'},
  'official-s15':{krw:80,label:'임플란트, 틀니 건강보험 절감 추정'},
  'official-s16':{krw:117,label:'보청기 건강보험 급여 최대 지원'},
  'official-s10':{krw:100,label:'만 100세 장수축하금'}
@@ -1965,7 +1986,7 @@ function renderReceiptCard(){
 
 // 5. 서류 통합 체크리스트 + 발급 링크 직행
 const docIssueLinks=[
- {re:/주민등록(등본|초본|등, 초본|관련)/,label:'정부24 등, 초본 발급',url:'https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01010&CappBizCD=13100000015'},
+ {re:/주민등록(등본|초본|등, 초본|관련)/,label:'정부24 등본, 초본 발급',url:'https://www.gov.kr/mw/AA020InfoCappView.do?HighCtgCD=A01010&CappBizCD=13100000015'},
  {re:/가족관계|혼인관계/,label:'전자가족관계등록',url:'https://efamily.scourt.go.kr/'},
  {re:/소득금액|원천징수|국세청/,label:'국세청 홈택스',url:'https://www.hometax.go.kr/'},
  {re:/건강보험|자격득실/,label:'건강보험공단',url:'https://www.nhis.or.kr/'},
