@@ -1,0 +1,4605 @@
+{
+ "설명": "중앙부처 복지서비스 상세 응답을 저장해 둔 것입니다. 하루 호출 한도 때문에 scripts/collect-national.mjs 가 다시 쓰고, 오래된 것부터 새로 받습니다.",
+ "updatedAt": "2026-12-22T14:36:41.414Z",
+ "items": {
+  "WLF00000033": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00000033",
+    "servNm": "노인복지민간단체지원",
+    "jurMnofNm": "보건복지부 노인지원과",
+    "tgtrDtlCn": "「민법」등 법률에 따라 설립된 비영리법인, 비영리민간단체, 사회적협동조합 등 행정기관 허가 및 등록 단체로서 전국적인 사업수행이 가능한 단체를 대상으로합니다.",
+    "slctCritCn": "노인복지관련 전문가로 사업심사위원회를 구성하여 1, 2차 심사를 거쳐 선정합니다.",
+    "alwServCn": "노인복지 단체 수행사업에 대하여 국고보조금을 지원합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "노인단체 활동을 육성, 지원하여 노인들의 사회참여 및 권익향상을 도모합니다.",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "노년",
+    "intrsThemaArray": "신체건강, 정신건강, 생활지원, 일자리, 문화·여가, 보호·돌봄",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 노인복지관련 민간단체(비영리법인, 비영리민간단체 등)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건복지부(노인지원과)에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 노인복지관련 민간단체(비영리법인, 비영리민간단체 등)에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 노인복지관련 민간단체(비영리법인, 비영리민간단체 등)에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 노인복지관련 민간단체(비영리법인, 비영리민간단체 등)에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.mohw.go.kr",
+      "servSeDetailNm": "보건복지부"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인복지법"
+     }
+    ]
+   }
+  },
+  "WLF00000052": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00000052",
+    "servNm": "인문100년장학금",
+    "jurMnofNm": "교육부 청년장학지원과",
+    "tgtrDtlCn": "국내 4년제 대학의 인문사회계열 학과(부) 재학생 중, 선발·지원 기준을 충족하는 우수 학생(1학년, 3학년)을 대상으로 합니다.",
+    "slctCritCn": "학업성적 및 학생역량을 고려하여 대학이 자체 선발하되, 경제적 수준이 낮을수록 가점을 부여합니다.\r전공 탐색 유형(대학생 1학년): 경제적 수준, 학업성적, 전공분야 우수성, 성장가능성 등을 평가할 수 있도록 대학 자체선발기준 수립\r전공 확립 유형(대학생 3학년): 학업성적(60%) + 경제적 수준 및 학생역량(40%) 비중으로 대학 자체선발기준을 수립하되, 기본자격 요건*(성적 및 이수학점 기준) 충족 필요* 기본자격 요건 : 직전학기까지의 총 평균성적이 백분위 90점 이상 또는 평점 3.6이상/4.5만점(3.4이상/4.3만점), 취득 이수학점이 소속대학 졸업이수학점의 40% 이상",
+    "alwServCn": "(전공 탐색 유형)\r- 지원대상 : 사업 참여 대학의 인문사회계열 학과(부) 1학년 재학생\r- 지원금액 : I 유형 : 등록금(전액), 생활비 학기당 250만 원 / II 유형 : 등록금(전액)\r* 기초생활보장 수급자는 생활비 학기당 250만 원 추가 지원- 지원기간 : 최대 4년(정규 8학기)\r(전공 확립 유형)\r- 지원대상 : 사업 참여 대학의 인문사회계열 학과(부) 3학년 재학생\r- 지원금액 : I 유형: 등록금(전액), 생활비 학기당 250만 원 / II 유형: 등록금(전액)\r* 기초생활보장 수급자는 생활비 학기당 250만 원 추가 지원 - 지원 기간 : 최대 2년(정규 4학기)",
+    "crtrYr": "2026",
+    "rprsCtadr": "1599-2290",
+    "wlfareInfoOutlCn": "인문사회계열 우수학생에게 학자금을 지원하여 인문학 소양을 갖춘 인재를 양성할 수 있도록 장학금을 지원합니다.",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청년",
+    "intrsThemaArray": "생활지원, 교육",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 한국장학재단 홈페이지에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단 홈페이지에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단 홈페이지에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단 홈페이지에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단 홈페이지에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1599-2290",
+      "servSeDetailNm": "한국장학재단 상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.kosaf.go.kr/",
+      "servSeDetailNm": "한국장학재단"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260326UUWBM1430090182327931&atcflSn=1",
+      "servSeDetailNm": "붙임2-1. 2026년도 우수학생 국가장학사업(인문100년·예술체육비전) 시행계획(안).hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "교육기본법"
+     }
+    ]
+   }
+  },
+  "WLF00000060": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00000060",
+    "servNm": "청년내일저축계좌",
+    "jurMnofNm": "보건복지부 자활정책과",
+    "tgtrDtlCn": "가입연령 : 신청 당시 만 15세~ 39세 ※ 신청 월의 전월에 만 15세가 된 자 ~ 신청 월에 만 40세가 되는 자\r근로·사업소득 : 근로,사업소득이 월10만원 이상 발생\r가구소득 : 소득인정액 기준 중위소득 50% 이하",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "매월 본인 저축 납입자에 한하여 본인저축액 10만원 이상(매월 전월 23일~현월 22일 입금마감일 이전) 대비 정부지원금을 정액 매칭합니다.\r중위소득 50%초과~100%이하 : 10만원 정액 매칭\r중위소득 50%이하 : 30만원 정액 매칭(3년간 통장유지, 근로활동 지속, 교육이수, 자금사용계획서 제출시 적립금 전액 지급)\r정책대상별 추가지원금(근로소득공제금(생계급여 수급 청년), 탈수급장려금, 내일키움장려금, 내일키움수익금 등) 지급이 가능합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "근로빈곤층 청년의 생계수급자 등으로의 하락을 사전에 예방하고, 일하는 중간계층 청년이 사회에 안착할 수 있도록 자산형성을 지원합니다. (2026년 모집기간: '26.5.4.(월) ~ '26.5.20.(수))",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 주민센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 복지로(www.bokjiro.go.kr) 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 주민센터에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국자활복지개발원에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1522-3690",
+      "servSeDetailNm": "자산형성지원 콜센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.129.go.kr",
+      "servSeDetailNm": "보건복지상담센터"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://hope.welfareinfo.or.kr",
+      "servSeDetailNm": "자산형성포털"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230403UUWBM0950460028916387&atcflSn=1",
+      "servSeDetailNm": "청년내일저축계좌 신청 시 제출서류 안내문.hwpx"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260401UUWBM1336010183420929&atcflSn=1",
+      "servSeDetailNm": "(최종) 2026년 자활사업안내(II) 자산형성지원 통장사업 안내.pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "국민기초생활 보장법"
+     }
+    ]
+   }
+  },
+  "WLF00000063": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00000063",
+    "servNm": "(북한이탈주민)교육비 지원",
+    "jurMnofNm": "통일부 자립지원과",
+    "tgtrDtlCn": "북한이탈주민과 북한이탈주민의 자녀의 교육비를 지원합니다.",
+    "slctCritCn": "중·고등학교, 대학등의 지원기준은 다음과 같습니다.\r「초ㆍ중등교육법」 제2조 각 호의 학교의 수업료 등 : 면제 - 북한이탈주민 자녀의 경우 「초ㆍ중등교육법」 제10조의2제3항에 따른 사립학교는 제외\r대학등의 입학금, 수업료등 : 국공립은 면제, 사립은 반액 보조\r가. 대학등의 범위 - 「고등교육법」 제2조 각 호의 학교  -「평생교육법」에 따라 학력과 학위가 인정되는 평생교육시설  -「학점인정 등에 관한 법률」에 따라 평가인정을 받은 학습과정을 운영하는 교육훈련기관  -「국민 평생 직업능력 개발법」에 따라 학위과정을 운영하는 기능대학 포함\r나. 북한이탈주민 자녀의 경우 「고등교육법」 제2조 각 호의 학교만 해당\r지원제한(사립대학에 한함) 기준은 아래와 같습니다. \r국내에서 4년제 대학 이상을 졸업한 자\r직전 학기 평균성적이 100점 만점 중 연속 2회 70점(C학점) 미만인 사람은 당해학기 보조 제한\r※ 지원 제외 기간도 지원 기간(6년의 범위에서 8학기)에 포함 ※ 제적/자퇴 이후(동 대학에) 재입학하거나, 타 대학에 신입학 또는 편입학한 경우에도 이전 학교 학업성적을 기준으로 적용",
+    "alwServCn": "중·고등학교는 학교 자체에서 입학금, 수업료, 학교운영지원비 및 기숙사 사용료를 면제합니다.\r국·공립대 해당 대학에서 입학금, 수업료 및 기성회비를 면제합니다.\r사립대 해당 학교가 보조금지급신청서(입학금, 수업료 및 기성회비)를 남북하나재단에 제출하면, 하나재단에서 50% 지급 보조합니다.\r대학 등에서 최초(처음)로 입학 또는 편입학 날로부터 6년의 범위에서 8학기 지원합니다.\r * 의학, 약학, 치의학, 수의학, 한의학 계통은 8년의 범위에서 12학기 지원\r * 타 대학으로 신입학 또는 편입학한 경우, 이전 학교에서 지원받은 학기는 차감하므로 6년의 범위내에서 8학기를 초과한 학기에 대한 등록금은 본인이 부담\r \r ※ 중·고등학교, 국립·사립대학 등의 입학금은 1회에 한하여 면제·보조 ※ 학기제로 운영되지 않는 대학 등에 입학한 경우 20학점을 1학기로 산정",
+    "crtrYr": "2026",
+    "rprsCtadr": "1577-6635",
+    "wlfareInfoOutlCn": "북한이탈주민이 안정적인 정착기반을 마련하고 교육적 어려움을 해소할 수 있도록 교육비를 지원합니다.",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청소년, 청년",
+    "trgterIndvdlArray": "다문화·탈북민",
+    "intrsThemaArray": "교육",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 남북하나재단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 남북하나재단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 남북하나재단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 남북하나재단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 남북하나재단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1577-6635",
+      "servSeDetailNm": "북한이탈주민 종합상담 콜센터"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "02-3215-5793",
+      "servSeDetailNm": "남북하나재단"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://www.koreahana.or.kr",
+      "servSeDetailNm": "남북하나재단"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.unikorea.go.kr",
+      "servSeDetailNm": "통일부"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=5478GOWF15GOWF155478&atcflSn=1",
+      "servSeDetailNm": "[별지 제9호서식] 교육지원 신청서.hwp"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=5479GOWF15GOWF155479&atcflSn=1",
+      "servSeDetailNm": "[별지 제11호서식] 교육지원 보조금 지급신청서.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "북한이탈주민의 보호 및 정착지원에 관한 법률"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "북한이탈주민의 보호 및 정착지원에 관한 법률 시행령"
+     }
+    ]
+   }
+  },
+  "WLF00000090": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00000090",
+    "servNm": "대학의 장애학생지원센터 운영 지원",
+    "jurMnofNm": "교육부 평생학습정책과",
+    "tgtrDtlCn": "장애대학(원)생이 재학 중인 대학을 지원합니다.",
+    "slctCritCn": "대학에서 장애대학(원)생을 대상으로 수요조사하여 신청서를 사업전담기관(장애인고등교육지원센터)에 제출하면 신청내용의 적정성 여부를 검토하여 예산 범위 내 지원합니다.",
+    "alwServCn": "사업별 지원 기준에 따라 지원합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "044-203-6379",
+    "wlfareInfoOutlCn": "장애대학생의 고등교육 활동에 필요한 각종 편의를 지원하여 학습효과를 증대하고 고등교육 기회를 확대합니다.",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "기타",
+    "lifeArray": "청년",
+    "trgterIndvdlArray": "장애인",
+    "intrsThemaArray": "생활지원, 교육",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 한국대학교육협의회에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 대학에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국대학교육협의회에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국대학교육협의회에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국대학교육협의회에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "044-203-6379",
+      "servSeDetailNm": "교육부 평생학습정책과"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "장애인 등에 대한 특수교육법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "장애인 등에 대한 특수교육법"
+     }
+    ]
+   }
+  },
+  "WLF00000103": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00000103",
+    "servNm": "노인장기요양보험 복지용구 급여",
+    "jurMnofNm": "보건복지부 요양보험제도과",
+    "tgtrDtlCn": "노인장기요양보험 급여대상자(1~5등급, 인지지원등급)를 대상으로 합니다.",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "노인장기요양보험 급여대상자(1~5등급, 인지지원등급)는 복지용구 급여 신청이 가능합니다.※ 복지용구 급여는 구입방식과 대여방식이 있으며, 복지용구 급여제공으로 별도 등재된 제품에 한하여 지원 \r재가급여를 이용하는 수급자 1인당 연 160만원 한도로 지원합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "1577-1000",
+    "wlfareInfoOutlCn": "장기요양 수급자에게 일상생활 또는 신체활동 지원 및 인지 기능의 유지 향상에 필요한 용구를 제공합니다.",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "기타, 현물지급",
+    "lifeArray": "노년",
+    "intrsThemaArray": "신체건강, 생활지원",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 복지용구사업소에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 국민건강보험공단에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1577-1000",
+      "servSeDetailNm": "국민건강보험공단 상담센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260413TTWAT1810220010357763&atcflSn=1",
+      "servSeDetailNm": "2026_노인보건복지사업안내(1권).pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260413TTWAT1810310010357765&atcflSn=1",
+      "servSeDetailNm": "2026_노인보건복지사업안내(2권).pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=5582GOWF15GOWF155582&atcflSn=1",
+      "servSeDetailNm": "[별지 1] 복지용구 급여확인서.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인장기요양보험법"
+     }
+    ]
+   }
+  },
+  "WLF00001071": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001071",
+    "servNm": "우수학생 국가장학금 지원",
+    "jurMnofNm": "과학기술정보통신부 미래인재양성과",
+    "tgtrDtlCn": "(대통령과학장학금) 국내 및 해외 4년제 대학의 자연과학 및 공학계열 학과(부)에 입학예정 또는 확정인 신입생이거나 3학년 재학중인 자\r(이공계 국가우수장학금) 국내 4년제 대학의 자연과학 및 공학계열 학과(부)에 입학예정 또는 확정인 신입생이거나 3학년 재학중인 자\r(대학원 대통령과학장학금) 국내 자연과학 및 공학계열 일반대학원의 학과‧전공에 입학예정(확정) 또는 재학 중인 전일제(full-time) 과정생\r(석사우수장학금) 국내 일반 및 전문대학원의 자연과학 및 공학계열 전일제 석사과정생\r(박사우수장학금) 국내 일반·전문대학원의 자연과학·공학계열에 입학 또는 재학 중인 전일제 박사과정생",
+    "slctCritCn": "대통령과학장학금의 선정기준은 다음과 같습니다. \r(1학년 신규)' 23~'24년 국내고등학교 졸업(예정)자로서 국내 고등학교 재학 중 이수한 수학·과학 과목 수 또는 이수단위 합계가 다음 기준 이상인 자 또는 ｢초･중등교육법｣상 고교졸업자와 동등한 학력을 인정받은 자(이하 &lsquo;동등학력자&rsquo;)\r - 과학고: 석차 4등급 이내 과목, 10개 과목 이상 또는 24 단위 이상\r - 일반고: 석차 3등급 이내 과목, 10개 과목 이상 또는 24 단위 이상 - 영재학교: A- 학점 이상 과목, 10개 과목 이상 또는 24 단위 이상\r(3학년 신규) '24년 3월 3학년으로 학사정보가 등록된 자로서 대학교 재학중이며, 직전학기까지 총 평균성적이 백분위 점수 87점 이상인 자\r이공계 국가우수장학금의 선정기준은 다음과 같습니다.\r(성적 우수 유형) &rsquo;24년도 자연과학 및 공학계열 학과(부)에 입학한 신입생 중 다음의 고교 성적 기준 또는 &rsquo;24년도 수능 성적 기준 충족자\r - 과학고 : 석차 6등급 이내 과목 이수단위 합계 24단위 이상\r - 일반고 : 석차 3등급 이내 과목 이수단위 합계 24단위 이상 - 영재학교 : A- 학점 이상 과목 이수단위 합계 24단위 이상\r(2년 지원 유형) 국가우수장학생(이공계)으로 선발된 이력이 없는 자연과학 및 공학계열 학과(부) 3학년 학생 중 대학의 추천을 받은 자\r - 성적기준 : 백분위 87점 이상 또는 3.5이상/4.5만점 기준(3.3이상/4.3만점기준) - 이수 학점기준 : 졸업이수학점 기준의 40% 이상 충족\r(과학기술전문사관 지원 유형) 과학기술전문사관 후보생으로 선정된 자\r대학원 대통령과학장학금의 선정기준은 다음과 같습니다.\r(석사과정) 국내외 대학 학사학위 취득자 중, 학사 졸업 성적이 백분위 기준 평균 92점 이상 또는 4.0이상/4.5만점(3.7이상/4.3만점)\r(박사과정) 국내외 대학원 석사학위 취득자 중, 석사 졸업 성적이 백분위 기준 평균 92점 이상 또는 4.0이상/4.5만점(3.7이상/4.3만점)\r석사우수장학금의 선정기준은 다음과 같습니다.\r국내·외 대학 학사 졸업 성적이 백분위 기준 평균 87점 이상 또는 평점 3.5이상/4.5만점(3.3이상/4.3만점)\r박사우수장학금의 선정기준은 다음과 같습니다.\r국내·외 대학 석사 졸업 성적이 백분위 기준 평균 87점 이상 또는 평점 3.5이상/4.5만점(3.3이상/4.3만점)",
+    "alwServCn": "대통령과학장학금은 2026년 502명 내외(신규장학생 157명(국내 137명, 해외 20명), 계속장학생 345명)에게 장학금을 지원합니다. \r국내: 장학금(등록금 전액), 학업장려비(학기당 250만원), 생활비(기초생활수급자인 경우 학기당 250만원) 지원\r해외: 연 5만 달러 내에서 실비학비, 체재비 지원\r선정된 해당학기 및 정규학기 내에서 지원(단, 계속지원기준 충족필요) ※ 5년제 학과는 10학기까지 지원, 조기졸업은 졸업 시까지 지원\r이공계 국가우수장학금은 2026년 6,948명 내외(신입생신규 1학년 1,000명, 재학생신규 950명, 과학기술전문사관 25명, 계속장학생 4,973명)에게 장학금을 지원합니다. \r장학금(등록금 전액), 생활비(기초생활수급자 및 차상위계층인 경우 학기당 250만원) 지원 ※ 과학기술전문사관 후보생은 전문역량개발비(학기당 250만원) 지원\r신규장학생은 선정된 해당학기 및 정규학기 내(최대 8학기) 지원(5년제 학과는 최대 10학기)\r재학중 우수자(2년 지원 유형) 및 과학기술전문사관 후보생 지원 유형은 선발 해당학기를 포함하여 최대 2년(정규 4학기) 지원 ※ 단, 장학생 지원기간은 계속지원기준 충족 필요\r대학원 대통령과학장학금은 2026년 295명 내외(석사과정 120명, 계속 175명)에게 장학금을 지원합니다. \r석사과정 월 1.5백만원, 박사과정 월 2백만원 지원\r석사과정 최대 4학기, 박사과정 최대 8학기 지원\r석사우수장학금은 2026년 1,625명 내외(석사과정 1,025명, 계속 600명)에게 장학금을 지원합니다. \r학기당 2.5백만원(연5백만원) 지원\r최대 4학기까지 정규학기 이내 지원\r박사우수장학금은 2026년 1,000명 내외에게 장학금을 지원합니다. \r학기당 3.75백만원(연7.5백만원) 지원\r최대 8학기까지 정규학기 이내 지원",
+    "crtrYr": "2026",
+    "rprsCtadr": "1599-2000",
+    "wlfareInfoOutlCn": "이공계 우수 학생을 조기 발굴, 학비를 지원하여 이공계 진학 유도 및 미래의 핵심인재로 육성을 지원합니다.",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청년",
+    "intrsThemaArray": "생활지원, 교육",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 한국장학재단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 한국장학재단에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1599-2290",
+      "servSeDetailNm": "한국장학재단 상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.kosaf.go.kr/",
+      "servSeDetailNm": "한국장학재단 상담센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=5470GOWF15GOWF155470&atcflSn=1",
+      "servSeDetailNm": "대통령과학장학금_홈페이지 신청서 작성 매뉴얼_21년 버전.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "과학기술기본법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "국가과학기술 경쟁력 강화를 위한 이공계지원 특별법"
+     }
+    ]
+   }
+  },
+  "WLF00001076": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001076",
+    "servNm": "서민금융 활성화 지원(햇살론youth 보증사업)",
+    "jurMnofNm": "금융위원회 서민금융과",
+    "tgtrDtlCn": "만 19세 이상 ~ 34세 이하이면서 연소득 3,500만원 이하인 대학생, 청년에게 지원합니다. \r※ 개인회생, 개인워크아웃, 새출발기금, 서금원 자체 채무조정 성실상환자의 경우 6개월 이상 성실 상환 시 공공정보 등재 시에도 신청가능",
+    "slctCritCn": "만 34세 이하의 취업준비생(대학(원)생, 학점은행제, 미취업청년) 또는 사회초년생(중소기업 1년 이하 재직자) 또는 개인사업자(창업 1년 인내인 자)를 대상으로 지원합니다.",
+    "alwServCn": "1인당 최대 1,200만원 한도 내 보증을 지원합니다. \r용도별 한도\r- 일반생활자금 : 1회 300만원(연간 600만원) 한도로 보증- 특정용도자금(주거비, 의료비, 학업비, 사업운용자금) : 1회 및 연간 900만원 한도로 보증",
+    "crtrYr": "2026",
+    "rprsCtadr": "1397",
+    "wlfareInfoOutlCn": "금융취약계층인 대학생, 청년의 금융애로를 해소하여 학업 및 취업에 전념, 향후 제도권 금융으로 안착할 수 있도록 지원합니다.",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금대여(융자)",
+    "lifeArray": "청년",
+    "intrsThemaArray": "생활지원, 서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 신한은행, IBK기업은행, 전북은행, 광주은행, 토스뱅크, 하나은행, 제주은행에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1397",
+      "servSeDetailNm": "서민금융콜센터"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1588-4477",
+      "servSeDetailNm": "전북은행 고객 센터"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1588-0079",
+      "servSeDetailNm": "제주은행 고객 센터"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1599-8000",
+      "servSeDetailNm": "신한은행 고객센터"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1599-1111",
+      "servSeDetailNm": "하나은행 고객센터"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1566-2566",
+      "servSeDetailNm": "기업은행 고객센터"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1611-7654",
+      "servSeDetailNm": "토스뱅크"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1600-4000",
+      "servSeDetailNm": "광주은행 고객센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.kinfa.or.kr",
+      "servSeDetailNm": "서민금융콜센터"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "서민의 금융생활 지원에 관한 법률"
+     }
+    ]
+   }
+  },
+  "WLF00001086": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001086",
+    "servNm": "특별현금급여(가족요양비)",
+    "jurMnofNm": "보건복지부 요양보험제도과",
+    "tgtrDtlCn": "65세 이상 노인 및 노인성 질병*을 가진 65세 미만 국민으로서 장기요양 1~5등급을 받은 사람 중 아래에 해당하는 사람을 대상으로 합니다.* 노인성 질병 : 치매, 뇌혈관 질환, 파킨슨병 및 관련질환\r도서, 벽지 등 장기요양기관이 부족한 지역으로 장관이 정하여 고시하는 지역에 거주하고 있는 자\r천재지변 등의 사유로 장기요양기관이 제공하는 서비스를 이용하기 어렵다고 장관이 인정한 자\r대통령령에 따른 감염병 환자, 정신장애인, 신체적 변형 등으로 대인과의 접촉을 기피하는 자",
+    "slctCritCn": "대상자 유형별 제출서류 기준은 다음과 같습니다.\r섬, 벽지지역 고시에 따른 지역에 거주하는자 : 가족요양비 지급 및 의사소견서 제출 제외\r「감염병의 예방 및 관리에 관한 법률」에 따른 감염병환자로서 감염의 위험성이 있는 경우 : 진단서 등 이를 증명할 수 있는 서류 필요\r「장애인복지법」 제32조에 따라 등록한 장애인 중 같은 법 시행령 별표 1에 따른 정신장애인인경우 : 장애인등록증 필요\r신체적 변형 등의 사유로 대인과의 접촉을 기피하는 경우 : 진단서 등 이를 증명할 수 있는 서류 필요",
+    "alwServCn": "장기요양급여 수급자가 가족 등으로부터 방문요양에 상당한 장기요양급여를 받은때 당해 수급자에게 가족요양비 월 240,450원을 지급합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "1577-1000",
+    "wlfareInfoOutlCn": "가족등으로부터 방문요양에 상당한 장기요양급여를 받은 때 수급자에게 특별현금급여를 지급합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "노년",
+    "intrsThemaArray": "생활지원, 보호·돌봄",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 국민건강보험공단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1577-1000",
+      "servSeDetailNm": "국민건강보험공단 장기요양보험"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.longtermcare.or.kr",
+      "servSeDetailNm": "국민건강보험공단 장기요양보험"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.nhis.or.kr",
+      "servSeDetailNm": "국민건강보험공단"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인장기요양보험법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인장기요양보험법 시행령"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인장기요양보험법 시행규칙"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "가족요양비 지급 도서·벽지지역"
+     }
+    ]
+   }
+  },
+  "WLF00001093": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001093",
+    "servNm": "독거노인·장애인 응급안전안심서비스",
+    "jurMnofNm": "보건복지부 노인정책과",
+    "tgtrDtlCn": "상시 보호가 필요한 독거노인, 노인2인가구, 조손가구, 장애인 가구를 대상으로 지원합니다.",
+    "slctCritCn": "노인가구 선정기준은 다음과 같습니다.\r* 통합돌봄 연계 대상자 우선지원\r(독거노인) 주민등록상 거주지와 동거자 유무와 관계없이 실제로 혼자 살고있는 만 65세 이상의 노인\r(노인2인가구) 노인(65세이상) 2인으로 구성되며 기초생활수급자, 차상위 또는 기초연금수급자인 가구 중\r- 한 명이 질환을 앓고있거나 거동이 불편한 경우- 모두 75세 이상인 경우\r(조손가구) 노인(65세이상)과 손자녀(24세이하)로만 구성된 가구 중\r- 노인 1인 및 손자녀는 독거노인 기준과 동일 - 노인2인 및 손자녀는 노인2인 가구 기준과 동일\r장애인 가구 선정기준은 다음과 같습니다.(아래 사항 중 하나에 해당)\r장애인활동지원 수급자이면서 독거 또는 취약가구에 해당하는 장애인\r장애인 활동지원 수급자 외 장애인으로서 기초지자체장이 독거, 취약가구 등의 생활 여건을 고려해 상시 보호가 필요하다고 인정하는 장애인 ※ 취약가구 : 세대별 주민등록표에 등재된 대상자 외 가구 구성원 모두가 장애인이거나 만 18세 이하 또는 만65세 이상인 경우\r선정제외 대상 : 정부(지자체) 재정이 투입되어 24시간 활동지원을 받고 있는 장애인※ 응급안전안심서비스를 이용하던 중 &lsquo;24시간 활동지원&rsquo;을 받게 되는 경우 댁내장비는 반드시 철거",
+    "alwServCn": "독거노인·장애인 응급안전안심시스템을 활용하여 응급상황 모니터링/안전확인/생활교육/서비스 연계 등을 제공합니다.\r독거노인·장애인 댁내에 화재, 활동센서 및 응급호출기 등을 설치하여 응급상황에 상시 대응 및 안전확인을 필요로 하는 독거노인·장애인을 대상으로 비주기적으로 안적확인을 실시\r대상자의 안부 및 욕구파악/독거노인응급안전돌보미시스템의 점검 및 사용법 안내, 응급안전안심시스템 이용사례 교육\r실제 응급상황여부 확인 및 사후관리진행\r안전확인시 부재중 등으로 미 확인 시 이웃(이장 등)을 활용한 안전확인 조치",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "안전의 사각지대에 있는 노인과 장애인이 응급상황을 인지하고 응급상황에 대처할 수 있도록 안전대책을 마련하여 지역사회 예방적 돌봄을 지원합니다.",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현물지급",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "장애인, 저소득, 한부모·조손",
+    "intrsThemaArray": "생활지원, 안전·위기",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 시군구 수행기관에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 읍면동주민센터에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구 사업팀에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구 사업팀에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구 사업팀에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구 수행기관에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 읍면동주민센터에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1566-3232(단축번호 +7)",
+      "servSeDetailNm": "중앙모니터링센터"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.129.go.kr",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260309UUWBM1630430179438632&atcflSn=1",
+      "servSeDetailNm": "(최종)2026년 독거노인 장애인 응급안전안심서비스 사업안내.hwp"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260309UUWBM1641090179442753&atcflSn=1",
+      "servSeDetailNm": "(최종)2026년 독거노인 장애인 응급안전안심서비스 신청서.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "장애인활동 지원에 관한 법률"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인복지법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "장애인복지법"
+     }
+    ]
+   }
+  },
+  "WLF00001100": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001100",
+    "servNm": "큰글자책 보급 지원",
+    "jurMnofNm": "문화체육관광부 도서관정책기획단",
+    "tgtrDtlCn": "고령자와 저시력자 등 공공도서관 이용자를 지원합니다.",
+    "slctCritCn": "지원대상의 내용을 참고해 주시기 바랍니다.",
+    "alwServCn": "공공도서관에 큰 글자책을 보급하고, 연계 프로그램 등을 제공하여 이용자들이 활용할 수 있도록 지원합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "044-203-2628",
+    "wlfareInfoOutlCn": "공공도서관에 큰글자책을 보급하여 노년층, 저시력자 등 독서 취약계층의 도서 접근성을 강화하고 장서개발을 확대합니다.",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "기타",
+    "lifeArray": "중장년, 노년",
+    "intrsThemaArray": "문화·여가",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 해당없음에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 해당없음에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 해당없음에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 해당없음에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "02-535-4480",
+      "servSeDetailNm": "한국도서관협회"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "044-203-2619",
+      "servSeDetailNm": "문화체육관광부 도서관정책기획단"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.kla.kr",
+      "servSeDetailNm": "한국도서관협회"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "도서관법"
+     }
+    ]
+   }
+  },
+  "WLF00001108": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001108",
+    "servNm": "주택담보노후연금보증",
+    "jurMnofNm": "금융위원회 금융정책과",
+    "tgtrDtlCn": "일반 주택연금 가입요건은 다음과 같습니다.\r- 만 55세 이상(부부인 경우 연장자 기준)\r- 합산가격 공시가격 12억원 이하 주택 소유자\r- 부부기준 보유주택 합산가격\r · 공시가격 12억원 이하시 : 거주하는 1주택으로 주택연금 가입\r · 공시가격 12억원 초과시 : 2주택을 보유한 경우에 한하여 3년 이내에 담보주택외의 주택을 처분하는 조건으로 가입\r주택법상 주택 및 노인복지주택, 주택면적 1/2이상인 복합용도주택, 주거목적 오피스텔을 대상으로 합니다.",
+    "slctCritCn": "지원대상을 참고해주시기 바랍니다.",
+    "alwServCn": "주택연금을 매달 지급(월 지급금은 주택가격 및 연령에 따라 산정)하고, 종신거주를 보장합니다.\r주택연금을 일시 인출금(주택가격 및 연령에 따라 산정)으로 지급하여 선순위 채권(대출금, 임차보증금 등) 상환이 가능합니다.\r다음과 같은 세제혜택을 드립니다. \r근저당설정시 등록세 50% 감면(2027.12.31까지, 주택보유수 및 주택가격에 따라 차등감면 적용)·농특세 면제, 국민주택채권 매입 면제\r재산세 25% 감면(신탁방식도 포함, 2027.12.31.까지, 1가구 1주택인 경우로 한정, 시가표준액 5억원 한도)\r연금소득자의 경우에는 주택연금 대출이자비용 소득공제(연간 200만원 한도)",
+    "crtrYr": "2026",
+    "rprsCtadr": "1688-8114",
+    "wlfareInfoOutlCn": "노후생활에 어려움을 겪는 노인에 대해 보유하고 있는 주택을 담보로 매월 일정금액의 대출금을 연금형식으로 지급하여 안정적인 노후 생활을 지원합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "중장년, 노년",
+    "intrsThemaArray": "생활지원, 서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 한국주택금융공사에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국주택금융공사에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국주택금융공사에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국주택금융공사에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국주택금융공사에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1688-8114",
+      "servSeDetailNm": "한국주택금융공사"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.hf.go.kr/",
+      "servSeDetailNm": "한국주택금융공사"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=2590GOWF12GOWF122590&atcflSn=1",
+      "servSeDetailNm": "주택담보노후연금보증 업무처리기준.hwp"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230222UUWBM1605370022916077&atcflSn=1",
+      "servSeDetailNm": "서식58(주택연금 부동산신탁계약서)(개정 2022.12.12).pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "한국주택금융공사법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "한국주택금융공사법 시행령"
+     }
+    ]
+   }
+  },
+  "WLF00001111": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001111",
+    "servNm": "취약지역 어르신 문화누림",
+    "jurMnofNm": "문화체육관광부 지역문화정책과",
+    "tgtrDtlCn": "취약지역 거주 만60세 이상 국민을 대상으로 합니다.※ 취약지역: 소멸위험지역(130개) 및 문화환경 취약지역(69개)",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "취약 지역의 노인 대상 연령대별 맞춤형 문화프로그램을 기획, 운영 등을 지원합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "02-704-4332",
+    "wlfareInfoOutlCn": "취약지역 노인의 문화예술 접근성 및 향유기회 확대를 위한 맞춤형 문화활동 지원을 통해 연령, 지역간 문화격차를 해소합니다.",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "lifeArray": "중장년, 노년",
+    "intrsThemaArray": "문화·여가",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국문화원연합회에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국문화원연합회에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국문화원연합회에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국문화원연합회 지역문화사업팀에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "02-704-4338",
+      "servSeDetailNm": "한국문화원연합회 지역문화사업팀"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://senior.kccf.or.kr",
+      "servSeDetailNm": "한국문화원연합회 지역문화사업팀"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "저출산ㆍ고령사회기본법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "문화예술진흥법"
+     }
+    ]
+   }
+  },
+  "WLF00001115": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001115",
+    "servNm": "노인 개안수술비 지원",
+    "jurMnofNm": "보건복지부 노인건강과",
+    "tgtrDtlCn": "(노인 안검진) 만 60세 이상의 노인을 대상으로 하되, 저소득층을 우선 지원합니다.\r(노인 개안수술) 만 60세 이상 노인 중, 수술대상(백내장, 망막질환, 녹내장 등 기타 안질환) 안질환자를 지원합니다.",
+    "slctCritCn": "'노인 안검진' 대상자 우선순위는 다음과 같습니다. \r안과 전문의가 없는 읍/면/동 지역의 만 60세 이상 기초생활보장 수급권자\r시/도지사가 안과 병/의원 접근도가 특히 낮다고 인정한 지역의 만 60세 이상 기초생활보장 수급권자\r최근 2년 이내에 노인건강검진에서 안과 검진이 제외된 지역의 만 60세 이상 기초생활보장 수급권자\r기타 시/도지사가 선정한 지역의 만 60세 이상 기초생활보장 수급권자 및 차상위계층\r기타 자치단체장이나 보건소장이 노인안검진이 필요하다고 인정하는 만 60세이상의 노인\r단, 검진대상자가 계획인원보다 많을 경우 만 65세 이상의 저소득 노인을 우선으로 선정\r'노인 개안수술비' 지원대상은 다음과 같습니다.\r만 60세 이상 노인\r다음의 수술대상 질환자\r 가) (백내장) 안과전문의에 의한 백내장 진단을 받고 해당 눈 시력이 0.3이하인 환자\r 나) (망막질환) 안과전문의에 의한 당뇨성 망막병증, 망막박리, 기타 망막질환의 진단을 받고 수술이 필요하다고 인정받은 환자\r 다) (녹내장 등 기타 안질환) 안과전문의에 의한 진단을 받고 수술이 필요하다고 인정받은 환자 ※ 복시가 동반된 사시, 안검하수증 등 노인성 안질환에 대해 성형 목적 외 수술이 필요하다고 안과전문의가 인정하는 안질환은 지원 가능\r「국민기초생활 보장법」에 따른 수급자 또는 차상위계층, 「한부모가족지원법」에 따른 지원대상자",
+    "alwServCn": "'안검진 사업'의 검진항목은 다음과 같습니다. \r(1차 진단) 정밀 안저검사 1종\r(2차 진단) 정밀 안저검사, 안압검사, 굴절검사 및 조절검사(안경 처방전 교부 포함), 각막 곡률검사 등 총 4종\r'노인 개안수술비' 지원내용은 다음과 같습니다. \r(수술비 지원액) 1안당 본인 부담금 전액\r(지원범위) 수술비, 안구내주입술\r - 수술비 : 안과진료관련 초음파검사비 등 사전검사비 1회, 수술비, 수술관련 재료비(승인 후 2개월 이내)\r - 안구내주입술 : 1안당 2회, 사전검사비 2회 지원*(승인후 3개월 이내) * 다만, 2회차는 재단 별도 사업으로 지원 가능\r(지원제외)\r - 간병비, 상급병실료, 제증명료, 보호자 식대 등 비급여 항목\r - 지원 대상자로 선정되기 이전에 발생한 의료비\r - 통원진료비\r - 특수렌즈(난시교정·다초점·조절성 인공수정체)\r - 해당 질환과 관련 없는 검사, 치료 및 입원료 등\r - 심장초음파 등 안과 이외의 검사비 - 신청 시 첨부한 진단서 및 소견서에 기재되지 않은 의료비",
+    "crtrYr": "2026",
+    "rprsCtadr": "02- 718-1102",
+    "wlfareInfoOutlCn": "노인 개안수술비 지원을 통해 노인 및 가족의 의료비 부담을 경감합니다.",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현물지급",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "신체건강",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 보건소에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건소   에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국실명예방재단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국실명예방재단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건복지부에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "02- 718-1102",
+      "servSeDetailNm": "한국실명예방재단"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.kfpb.org",
+      "servSeDetailNm": "한국실명예방재단"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.129.go.kr",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260407TTWAT1902430010208691&atcflSn=1",
+      "servSeDetailNm": "2026_노인보건복지사업안내(1권).pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260407TTWAT1902340010208687&atcflSn=1",
+      "servSeDetailNm": "2026_노인보건복지사업안내(2권).pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인복지법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인복지법 시행령"
+     }
+    ]
+   }
+  },
+  "WLF00001146": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001146",
+    "servNm": "시설 퇴소청소년 자립지원수당 지급",
+    "jurMnofNm": "성평등가족부 청소년자립지원과",
+    "tgtrDtlCn": "청소년쉼터, 청소년자립지원관 퇴소일*로부터 5년 이내인 자로서 다음 모두에 해당하는 경우 지원합니다.\r* 청소년자립지원관 퇴소일은 사례관리 종료일을 의미함\r** 다만, 청소년자립지원관은 요건 충족 시 사례관리 중에도 신청 및 지급 가능 \r만 18세 이후 퇴소한 자('21년 1월 이후 퇴소자에 한함)* 청소년자립지원관의 경우 '24년 1월 이후 요건에 해당하게 된 자에 한함\r퇴소일(또는 사례관리일) 기준, 쉼터 입소기간 또는 청소년자립지원관 사례관리 기간을 합산하여 과거 3년 동안 2년 이상 보호받은자(직전 6개월은 연속하여 보호받았을 것)* 청소년자립지원관과 기간을 합산하는 경우, 쉼터(일시이동형 제외) 보호기간 필요",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "월 50만원, 최장 5년을 지원합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "1388",
+    "wlfareInfoOutlCn": "청소년쉼터 퇴소 및 청소년자립지원관 사례관리 중 또는 사례관리가 종료된 청소년에게 자립지원수당을 지급하여 안정적인 자립기반 마련을 지원합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청소년, 청년",
+    "intrsThemaArray": "생활지원, 보호·돌봄",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 신청자 주민등록상 주소지 관할 시군구에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 신청자 주민등록상 주소지 관할 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1388 (휴대전화 : 지역번호+1388)",
+      "servSeDetailNm": "청소년 상담전화"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://www.kyci.or.kr",
+      "servSeDetailNm": "한국청소년상담복지개발원"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260129UUWBM1312300173459504&atcflSn=1",
+      "servSeDetailNm": "★최종★ (2권) 2026년 청소년사업 안내(01.19).pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20250213UUWBM1401000123309589&atcflSn=1",
+      "servSeDetailNm": "(2권) 최종-2025년_청소년사업 안내.pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20240228UUWBM1315250072664155&atcflSn=1",
+      "servSeDetailNm": "(2권) 서식모음.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "청소년복지 지원법"
+     }
+    ]
+   }
+  },
+  "WLF00001152": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001152",
+    "servNm": "노숙인등 복지지원",
+    "jurMnofNm": "보건복지부 자활정책과",
+    "tgtrDtlCn": "「노숙인 등의 복지 및 자립지원에 관한 법률」제2조에 따른 노숙인을 대상으로 합니다.\r ※ '노숙인 등'이란 다음의 어느 하나에 해당하는 사람 중 18세 이상인 사람을 말함\r - 상당한 기간 동안 일정한 주거 없이 생활하는 사람\r - 노숙인시설을 이용하거나 상당한 기간 동안 노숙인시설에서 생활하는 사람 - 상당한 기간 동안 주거로서의 적절성이 현저히 낮은 곳에서 생활하는 사람",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "노숙인시설(재활, 요양)에 대한 기능 보강을 지원합니다.* 노숙인 시설 환경개선 및 관계법령 기준 충족을 위한 시설 신/증축, 개/보수, 장비구입 지원",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "노숙인 등의 권익을 보호하고, 사회복귀 및 자립을 지원합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "시설입소",
+    "lifeArray": "중장년, 노년",
+    "intrsThemaArray": "생활지원, 안전·위기",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 노숙인시설운영기관에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건복지부에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.129.go.kr",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260325UUWBM1115200182097728&atcflSn=1",
+      "servSeDetailNm": "2026년 노숙인 등의 복지사업 안내 v2.pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노숙인 등의 복지 및 자립지원에 관한 법률"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노숙인 등의 복지 및 자립지원에 관한 법률 시행령"
+     }
+    ]
+   }
+  },
+  "WLF00001155": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001155",
+    "servNm": "노인일자리 및 사회활동 지원사업",
+    "jurMnofNm": "보건복지부 노인지원과",
+    "tgtrDtlCn": "사회활동 지원사업 참여 조건에 부합하는 65세 이상 어르신을 지원하며, 일부 사업의 경우 60세 이상인 분들도 지원 가능합니다. \r(노인공익활동사업) 65세 이상 기초연금수급자, 직역연금수급자(배우자 포함, 일정소득 기준 이하일 경우) ※ 경로당 급식 지원에 한해 65세 이상 기초연금수급자 및 60~64세 차상위 계층 대기자가 없을 경우, 60세 이상 적합자 선발 가능\r(노인역량활용사업) 65세 이상(단, 일부유형은 60세 이상)\r(공동체사업단·취업지원사업) 60세 이상 사업특성 적합자\r신청 제외자는 다음과 같습니다.\r「국민기초생활보장법」에 의한 생계급여 수급자(취업지원(취업알선형) 제외)\r국민건강보험 직장가입자(취업알선형 제외) ※ 사회서비스형 및 시장형 사업단은 해당 사업단의 건강보험 직장가입자일 경우 해당 없음\r장기요양보험 등급 판정자 1~5등급, 인지지원등급(취업지원(취업알선형) 제외) ※ 인지등급자의 경우, 전문의의 활동 가능 진단서 첨부 시에 한해 신청 가능\r(사회서비스형) 65세 이상(단, 일부유형은 60세 이상)\r정부부처 및 지자체에서 추진하는 일자리사업에 2개 이상 참여하고 있는 자 ※ 노인일자리 및 사회활동 지원사업 내 중복참여 불가\r그 외 신청 제외자 해당 여부 등은 당해연도 직접일자리사업 중앙-지자체합동지침에 따름. 다만, 직접일자리사업 참여로 인해 실업급여를 수급한 후 노인일자리 사업에 신청할 경우, 90일 이후 참여가능(세부기준은 지자체합동지침 참고)\r과거 부정수급 등으로 사업 참여가 제한된 자(제한기간 종료 후 신청가능)\r국내 거주자 중 외국인",
+    "slctCritCn": "(노인공익활동사업) 소득인정액, 참여경력, 세대구성, 활동역량을 종합적으로 판단하여 선발합니다.\r(노인역량활용사업) 활동역량, 필요도, 사무역량, 인성, 대인관계 역량, 유관 자격증 보유를 종합적으로 판단하여 선발합니다.\r(공동체사업단) 관련분야 자격 및 경력, 세대구성, 기초연금 수급여부 등, 종합의견을 종합적으로 판단하여 선발합니다.\r(취업지원사업) 해당 기업의 선발 기준에 따라 선정합니다.",
+    "alwServCn": "노인일자리 및 사회활동지원사업 유형별 세부내용은 다음과 같습니다.\r(노인공익활동사업) 노인이 자기만족과 성취감 향상 및 지역사회 공익 증진을 위해 자발적으로 참여하는 봉사 활동(취약노인 지원, 취약계층지원, 공공시설봉사,경륜전수활동)에 월 30시간 이상 참여시 월 29만원을 지급합니다.\r(노인역량활용사업) 노인의 경력과 활동역량을 활용하여 사회적 도움이 필요한 영역(지역사회 돌봄, 안전 관련 등)에 서비스를 제공하는 일자리로 월 60시간, 월 63.4만원(주휴수당 별도)을 지급합니다.\r(공동체사업단) 노인에게 적합한 업종 중 소규모 매장 및 전문 직종 사업단 등을 공동으로 운영하여 일자리를 창출하는 사업으로, 일정기간 사업비 또는 참여자 인건비를 일부 보충지원하고 추가 사업소득으로 연중 운영합니다.\r(취업지원사업) 수요처의 요구에 의해서 일정 교육을 수료하거나 관련된 업무능력이 있는 자를 해당수요처로 연계하여 근무기간에 대한 일정 임금을 지급받을 수 있도록 합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "1544-3388",
+    "wlfareInfoOutlCn": "활기차고 건강한 노후생활을 영위할 수 있도록 다양한 일자리를 제공하고 사회활동을 지원하여 노인 복지 향상에 기여합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "일자리",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 기초자치단체 및 민간일자리 수행기관 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 기초자치단체 및 민간일자리 수행기관에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 기초자치단체 및 민간일자리 수행기관에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 기초자치단체 및 민간일자리 수행기관에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 기초자치단체 및 민간일자리 수행기관에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1544-3388",
+      "servSeDetailNm": "한국노인인력개발원"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.kordi.or.kr",
+      "servSeDetailNm": "한국노인인력개발원"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.mohw.go.kr",
+      "servSeDetailNm": "보건복지부"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260416UUWBM1446040186688927&atcflSn=1",
+      "servSeDetailNm": "2026년 노인 일자리 및 사회활동 지원사업 운영안내(지침).pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260416UUWBM1453400186690159&atcflSn=1",
+      "servSeDetailNm": "2026년 노인 일자리 및 사회활동 지원사업 운영안내(지침).pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인 일자리 및 사회활동 지원에 관한 법률"
+     }
+    ]
+   }
+  },
+  "WLF00001156": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001156",
+    "servNm": "재취업지원서비스 시행지원",
+    "jurMnofNm": "고용노동부 고령사회인력정책과",
+    "tgtrDtlCn": "재취업지원서비스를 제공하고자 하는 사업주를 지원합니다.",
+    "slctCritCn": "사업 공모에 참여하여 선정되는 기업을 지원합니다.",
+    "alwServCn": "재취업지원서비스 시행 사업주에게 제도설계 컨설팅, 인사 담당자 교육 등의 서비스를 제공합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "044-202-7461",
+    "wlfareInfoOutlCn": "재취업지원서비스 제도가 현장에 안착할 수 있도록 사업주에게 제도설계 컨설팅, 인사 담당자 교육 등의 서비스를 제공합니다.",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "기타",
+    "lifeArray": "중장년, 노년",
+    "intrsThemaArray": "일자리",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 노사발전재단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 고용노동부에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 고용노동부에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 고용노동부에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 고용노동부에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 노사발전재단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "044-202-7462",
+      "servSeDetailNm": "고용노동부"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.moel.go.kr",
+      "servSeDetailNm": "고용노동부"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "고용상 연령차별금지 및 고령자고용촉진에 관한 법률"
+     }
+    ]
+   }
+  },
+  "WLF00001164": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001164",
+    "servNm": "기초연금",
+    "jurMnofNm": "보건복지부 기초연금과",
+    "tgtrDtlCn": "만 65세 이상인 어르신으로서 소득인정액이 매년 보건복지부장관이 정하여 고시하는 금액 이하인 사람에게 지원합니다. \r단, 직역연금 수급권자와 그 배우자는 기초연금 지급대상에서 제외하나, 특례대상과 예외대상에 해당하는 경우는 수급권자의 범위에 포함",
+    "slctCritCn": "연령 : 만 65세이상인 자\r소득인정액 : 가구의 소득인정액이 선정기준액 이하인 자, 소득인정액은 아래와 같이 계산합니다.\r2026도 선정기준액은 단독가구는 2,470,000원, 부부가구는 3,952,000원\r소득인정액 = 소득평가액 + 재산의 소득환산액\r소득평가액 = {0.7 X (근로소득 - 116만원)} + 기타 소득\r재산의 소득환산액 = [ {(일반재산 - 기본재산액*) + (금융재산 - 2,000만원) - 부채} X 재산의 소득환산율 &divide; 12월] + P**\r *기본재산액은 대도시 및 특례시 1억3,500만원, 중소도시 8,500만원, 농어촌 7,250만원 **P는 고급자동차 및 회원권의 가액으로 월 100%의 소득환산율을 적용\r직역연금 수급권자 제외 요건은 아래과 같습니다. \r공무원, 사립학교교직원, 군인, 별정우체국직원 등 직역연금의 수급권자와 그 배우자는 기초연금 지급대상에서 제외\r(예외) 다음 어느 하나에 해당하는 직역연금의 수급권자 및 그 배우자는 기초연금 수급권자 범위에 포함\r * 연계퇴직연금 또는 연계퇴직유족연금 수급권자 중 직역재직기간이 10년 미만인 경우 * 유족연금일시금, 장해일시금, 비공무상 장해일시금, 비직무상 장해일시금, 퇴직유족연금일시금, 퇴직유족일시금을 받은 이후 5년이 경과된 경우\r(특례) 기초연금 수급권자 대상에서 제외되는 직역연금 수급권자 및 그 배우자 중 아래의 경우에 해당하는 자\r * 1949년 6월 30일 이전 출생자로 종전의 「기초노령연금법」에 따른 기초노령연금 수급권자가 소득인정액이 선정기준액 이하인 경우 * 1996년 6월 30일 이전 출생자로 「장애인연금법」 부칙 제4조에 따른 장애인연금 특례수급권자가 65세에 도달할 당시의 소득인정액이 선정기준액 이하인 경우",
+    "alwServCn": "매월 25일에 기준연금액(349,700원)과 국민연금 급여액 등을 고려하여 기초연금액을 지급합니다.* 25일이 토·공휴일인 경우에는 그 전 일에 지급\r기초연금액의 감액은 아래의 경우 이뤄집니다. \r(부부감액) 본인과 그 배우자가 모두 기초연금 수급권자인 경우에는 각각의 기초연금액에서 기초연금액의 20%를 감액\r(소득역전방지 감액) 소득인정액과 기초연금액(부부2인 수급가구는 부부감액 적용 이후)을 합산한 금액이 선정기준액 이상인 경우에는 선정기준액을 초과하는 금액의 범위에서 기초연금액의 일부를 감액",
+    "crtrYr": "2026",
+    "rprsCtadr": "1355",
+    "wlfareInfoOutlCn": "노인에게 기초연금을 지급하여 안정적인 소득기반을 제공함으로써 노인의 생활안정을 지원합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "생활지원, 서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 주소지 관할 시군구에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 전국 국민연금공단 지사 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 전국 읍면동 주민센터 또는 행정복지센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, (온라인신청) 복지로 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 주소지 관할 시군구에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 주소지 관할 시군구에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 주소지 관할 시군구에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 주소지 관할 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1355",
+      "servSeDetailNm": "국민연금공단"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.nps.or.kr",
+      "servSeDetailNm": "국민연금공단"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.129.go.kr",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=1035GOWF16GOWF161035&atcflSn=1",
+      "servSeDetailNm": "[별지 1의2] 소득·재산 신고서(신규¸ 변경)(사회보장급여 관련 공통서식에 관한 고시).hwp"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=0914GOWF16GOWF160914&atcflSn=1",
+      "servSeDetailNm": "[별지 1] 사회보장급여 신청(변경)서(사회보장급여 관련 공통서식에 관한 고시).hwp"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=1036GOWF16GOWF161036&atcflSn=1",
+      "servSeDetailNm": "[별지 1의3] 금융정보 등(금융·신용·보험정보) 제공 동의서(사회보장급여 관련 공통서식에 관한 고시).hwp"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260406UUWBM1452200184060788&atcflSn=1",
+      "servSeDetailNm": "★2026년 기초연금 사업안내.pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "기초연금법"
+     }
+    ]
+   }
+  },
+  "WLF00001169": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001169",
+    "servNm": "의료급여 틀니·치과임플란트",
+    "jurMnofNm": "보건복지부 기초의료보장과",
+    "tgtrDtlCn": "65세 이상 의료급여 수급권자를 대상으로 합니다. \r(노인틀니) 65세 이상 의료급여 수급권자\r(치과임플란트) 65세 이상 부분 무치악 환자(완전 무치악은 제외)",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "틀니, 치과임플란트에 대해 의료급여를 적용합니다.\r(틀니) 레진상 완전틀니, 금속상 완전틀니, 클라스프 부분틀니, 사전 임시 틀니, 사후 유지관리\r* 사후 유지관리는 틀니 급여화 이전에 비급여로 제작하여 사용하고 있는 수급권자 포함\r- 동일부위(상악·하악) 동일종류(완전틀니˙부분틀니)의 경우 7년에 1회 급여 적용* 단, 구강상태가 심각하게 변화되어 새로운 틀니제작이 불가피하다고 인정되는 의학적 소견이 있거나, 천재지변 등 그 밖의 부득이한 사유로 틀니를 재제작할 경우에 한하여 7년 이내에 재제작 가능\r(치과임플란트) 1인당 평생 2개 급여적용, 비귀금속도재관(PFM 크라운) 또는 지르코니아 크라운 보철수복 시술시 급여 인정 - 상･하악 구분 없이 구치부(어금니), 전치부(앞니) 모두 적용\r본인부담은 다음과 같습니다.\r(틀니) 급여비용총액의 1종 수급권자 5%, 2종 수급권자 15%\r(치과임플란트) 급여비용총액의 1종 수급권자 10%, 2종수급권자 20%\r의료급여 진료절차(1차&rarr;2차&rarr;3차)를 준용합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "틀니 및 치과임플란트에 대하여 의료급여를 실시하여 65세 이상 노인 수급권자의 경제적 부담을 완화하고 구강건강 향상을 도모합니다.",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현물지급",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "신체건강",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 의료급여기관이 국민건강보험공단 요양기관 정보마당에 전산 등록에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 보장기관(특별시장·광역시장·도지사, 시장·군수·구청장)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보장기관(특별시장·광역시장·도지사, 시장·군수·구청장)에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보장기관(특별시장·광역시장·도지사, 시장·군수·구청장)에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 의료서비스 제공: 의료기관, 급여비용 지급 : 보장기관에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보장기관(특별시장·광역시장·도지사, 시장·군수·구청장)에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1644-2000",
+      "servSeDetailNm": "건강보험심사평가원"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "044-202-3098",
+      "servSeDetailNm": "보건복지부기초의료보장과"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://www.129.go.kr",
+      "servSeDetailNm": "보건복지상담센터"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://www.hira.or.kr",
+      "servSeDetailNm": "건강보험심사평가원"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260423TTWAT1749230010554153&atcflSn=1",
+      "servSeDetailNm": "2026년 의료급여사업 안내.pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "의료급여법 시행령"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "의료급여법 시행규칙"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "의료급여수가의 기준 및 일반기준"
+     }
+    ]
+   }
+  },
+  "WLF00001175": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001175",
+    "servNm": "자립준비청년 자립수당 지급",
+    "jurMnofNm": "보건복지부 청년정책팀",
+    "tgtrDtlCn": "아동복지시설*, 가정위탁 보호종료 5년 이내 자립준비청년(보호종료아동)을 지원합니다.* 「아동복지법」 제52조 아동양육시설, 아동일시보호시설, 아동보호치료시설, 공동생활가정",
+    "slctCritCn": "아동복지시설, 가정위탁 보호종료 아동 중 보호종료일을 기준으로 과거 2년 이상 연속하여 보호를 받은 자로서 다음 사항 중 어느 하나에 해당하여야 합니다.\r* 아동복지시설 : 「아동복지법」제52조 아동양육시설, 아동일시보호시설, 아동보호치료시설, 공동생활가정* 과거 2년 계산 시 보호종료일, 보호시작일 속한 '월' 기준으로 산정함\r만 18세 이후 만기 또는 연장 보호종료된 자(단, '18년 8월 이후 보호종료자에 한함)\r만 15세 이후 보호조치가 조기 종료된 자로서 만 18세가 된 떄로부터 5년 이내인 자(단 아동복지법 시행('24.2.9.)이후 만 18세가 된 자부터 적용\r다만, 특별한 사유로 아동복지심의위원회에서 심의, 의결한 경우",
+    "alwServCn": "자립수당 결정 대상자 명의 계좌로 매월 50만원을 지급합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "자립준비청년(보호종료아동)에게 자립수당을 지급하여 보호종료 후 경제적 부담을 완화하고 복지향상을 통해 안정적 사회정착 및 성공적 자립을 지원합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청소년, 청년",
+    "intrsThemaArray": "생활지원",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 읍면동 행정복지센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 대상자 주민등록 상 주소지 시도에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 대상자 주민등록 상 주소지 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.129.go.kr",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "아동복지법"
+     }
+    ]
+   }
+  },
+  "WLF00001177": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001177",
+    "servNm": "장기요양 본인부담금 감경",
+    "jurMnofNm": "보건복지부 요양보험제도과",
+    "tgtrDtlCn": "노인장기요양보험 장기요양급여 이용자 중 아래에 해당하는 경우 본인부담금을 감경합니다.\r(본인부담금 100분의 60을 감경하는자)\r- 「의료급여법」제3조제1항제2호부터 제9호까지의 규정에 따른 수급자\r- 「국민건강보험법」시행규칙 제15조에 따라 국민건강보험공단으로부터 건강보험 본인부담액 경감 인정을 받은 자\r* 공단에 등록된 희귀난치성질환자, 중증질환자, 만성질환자 또는 18세 미만 아동의 소득인정액이 「국민기초생활 보장법」제2조제11호에 따른 기준 중위소득의 100분의 50이하인 경우 자격부여\r- 천재지변 등 보건복지부령으로 정하는 사유로 인하여 생계가 곤란한 자- 「국민건강보험법」 제69조 제4항 및 제5항의 월별 보험료액이 국민건강보험 가입자 종류별 및 가입자 수별 보험료 순위 0~25% 이하에 해당되며, 직장가입자는 재산이 일정 기준 이하인 자\r(본인부담금의 100분의 40을 감경하는 자)- 「국민건강보험법」 제69조제4항 및 제5항의 월별 보험료액이 국민건강보험 가입자 종류별 및 가입자수별 보험료 순위 25초과~50% 이하에 해당되며, 직장가입자는 재산이 일정기준 이하인 자",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "장기요양 급여이용시 발생하는 급여비용의 본인부담금의 60% 또는 40%를 감경하여 지원합니다.\r건강보험료 순위에 따른 감경적용 기준은 다음과 같습니다.\r- 보험료 순위 25% 이하인 경우 : 60% 감경 적용(재가 6%, 시설 8%)\r- 보험료 순위 50% 이하인 경우 : 40% 감경 적용(재가 9%, 시설 12%)",
+    "crtrYr": "2026",
+    "rprsCtadr": "1577-1000",
+    "wlfareInfoOutlCn": "노인장기요양보험 장기요양급여 이용자 중 건강보험료순위 50%이하자 및 기타의료급여 수급권자 등에게 본인부담금을 감경하여 서비스 이용부담을 완화합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "기타",
+    "lifeArray": "노년",
+    "intrsThemaArray": "신체건강, 생활지원, 보호·돌봄",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 국민건강보험공단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1577-1000",
+      "servSeDetailNm": "국민건강보험공단 상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.nhis.or.kr/",
+      "servSeDetailNm": "국민건강보험공단"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230329UUWBM1452180028749171&atcflSn=1",
+      "servSeDetailNm": "장기요양_본인부담금_감경에_관한_고시(전문).hwpx"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230329UUWBM1454050028749736&atcflSn=1",
+      "servSeDetailNm": "장기요양_본인부담금_감경에_관한_고시(전문).hwpx"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인장기요양보험법 시행규칙"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인장기요양보험법"
+     }
+    ]
+   }
+  },
+  "WLF00001179": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001179",
+    "servNm": "노인 무릎인공관절 수술 지원 사업",
+    "jurMnofNm": "보건복지부 노인건강과",
+    "tgtrDtlCn": "무릎인공관절 수술이 필요한 만 60세 이상 저소득층 노인을 대상으로 지원합니다.",
+    "slctCritCn": "(연령요건) 만 60세 이상\r(대상질환) 건강보험급여 '인공관절치환술(슬관절)' 인정기준에 준하는 질환자\r「국민기초생활 보장법」 기초생활수급자, 차상위계층, 「한부모가족지원법」에 따른 지원대상자",
+    "alwServCn": "수술비 지원 범위 : 본인부담금에 해당하는 검사비, 진료비 및 수술비를 120만원 한도로 실비 지원합니다. (한쪽 무릎 기준 120만원 한도 실비 지원)\r(지원제외) 간병비, 상급병실료, 선택진료비, 보호자 식대, 제증명료, 무릎인공관절수술과 관련이 없는 검사비, 치료비, 입원료 등, 지원대상자 통보 전 발생한 검사비, 진료비 및 수술비, 통원치료비\r(중복지원 제외) 노인 무릎인공관절수술 지원사업의 지원 대상자로서 의료비 지원을 받은 경우, 실손 보험금 수령 및 기타 타기관과의 지원 중복 수령(긴급 복지의료지원 등)이 발생할 경우, 지원 선정 취소 및 향후 지원사업 참여 제한, 지원금 환수 조치 등 불이익을 받을 수 있음.",
+    "crtrYr": "2026",
+    "rprsCtadr": "02-711-6599",
+    "wlfareInfoOutlCn": "무릎관절수술 지원을 통해 노인 건강을 보장하고 의료비 부담을 경감합니다.",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현물지급",
+    "lifeArray": "중장년, 노년",
+    "trgterIndvdlArray": "저소득, 한부모·조손",
+    "intrsThemaArray": "신체건강",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 보건소에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건소에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 노인의료나눔재단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 노인의료나눔재단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건복지부에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "02-585-6595",
+      "servSeDetailNm": "노인의료나눔재단"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.ok6595.or.kr",
+      "servSeDetailNm": "노인의료나눔재단"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260407TTWAT1831440010207644&atcflSn=1",
+      "servSeDetailNm": "2026_노인보건복지사업안내(1권).pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260407TTWAT1831530010207646&atcflSn=1",
+      "servSeDetailNm": "2026_노인보건복지사업안내(2권).pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인복지법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인복지법 시행령"
+     }
+    ]
+   }
+  },
+  "WLF00001181": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00001181",
+    "servNm": "중앙노인돌봄지원기관 운영지원",
+    "jurMnofNm": "보건복지부 노인정책과",
+    "tgtrDtlCn": "보건복지부로부터 중앙노인돌봄지원기관 운영을 위탁받은 법인을 지원합니다.",
+    "slctCritCn": "지원대상의 내용을 참고해 주시기 바랍니다.",
+    "alwServCn": "중앙노인돌봄지원기관의 인건비, 사업비, 운영비를 지원합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "1661-2129",
+    "wlfareInfoOutlCn": "중앙노인돌봄지원기관 수탁운영 법인을 지원하여 노인맞춤돌봄서비스 등의 원활한 추진을 도모합니다.",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "노년",
+    "intrsThemaArray": "생활지원, 보호·돌봄",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건복지부 노인정책과에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건복지부 노인정책과에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 중앙노인돌봄지원기관(독거노인종합지원센터)에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건복지부에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1661-2129",
+      "servSeDetailNm": "독거노인종합지원센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260401UUWBM1453230183457010&atcflSn=1",
+      "servSeDetailNm": "2026년 노인맞춤돌봄서비스 사업안내.pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인복지법"
+     }
+    ]
+   }
+  },
+  "WLF00003191": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00003191",
+    "servNm": "노인맞춤돌봄서비스",
+    "jurMnofNm": "보건복지부 노인정책과",
+    "tgtrDtlCn": "돌봄서비스가 필요한 65세 이상 &#9312;국민기초생활 수급자, &#9313;차상위 계층 또는 &#9314;기초연금수급자로서 유사 중복사업 자격에 해당되지 않는 자를 대상으로 합니다. ※ 다만, 시장·군수·구청장이 서비스가 필요하다고 인정하는 경우 예외적으로 제공 가능\r유사중복사업 자격 해당자는 다음과 같습니다. ※ 노인맞춤돌봄서비스는 예방적 돌봄서비스로, &#9312;~&#9316;까지의 유사중복사업을 노인맞춤돌봄서비스 보다 우선적으로 제공\r&#9312; 노인장기요양보험 등급자 \r&#9313; 가사·간병 방문지원사업 이용자 \r&#9314; 국가보훈부 보훈재가복지서비스 이용자 \r&#9315; 장애인 활동지원 사업 이용자 \r&#9316; 기타 국가 및 지방자치단체에서 시행하는 서비스 중 노인맞춤돌봄서비스와 유사한 재가서비스 이용자",
+    "slctCritCn": "대상자 선정 조사지를 통해 사회-신체-정신영역의 돌봄필요도에 따른 대상자 군을 결정합니다.\r(중점돌봄군) 신체적인 기능제한으로 일상생활지원 필요가 큰 대상- 대상자 선정조사 결과, &lsquo;신체&rsquo;영역이 &lsquo;상&rsquo;이면서 &lsquo;사회&rsquo;영역 또는 &lsquo;정신&rsquo;영역에서 &lsquo;중&rsquo; 또는 &lsquo;상&rsquo;이 1개 이상으로 판정된 대상자\r(일반돌봄군) 사회적인 관계 단절 및 일상생활의 어려움으로 돌봄이 필요가 있는 대상- 대상자 선정조사 결과, &lsquo;사회&rsquo;영역이 &lsquo;중&rsquo; 이상이면서, &lsquo;신체&rsquo;영역 또는 &lsquo;정신&rsquo;영역에서 &lsquo;중&rsquo; 또는 &lsquo;상&rsquo;이 1개 이상으로 판정된 대상자(중점돌봄군 제외)",
+    "alwServCn": "방문형, 통원형(집단 프로그램) 등의 직접 서비스(안전지원, 사회참여, 생활교육, 일상생활지원) 및 연계 서비스(민간후원 자원), 특화서비스, 사후관리서비스를 제공합니다.\r개인별 돌봄욕구, 필요정도에 따라 서비스 내용, 제공시간, 제공주기 등을 결정합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "일상생활 영위가 어려운 취약노인에게 적절한 돌봄서비스를 제공하여 안정적인 노후생활 보장, 노인의 기능·건강 유지 및 악화 예방을 지원합니다.",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "프로그램/서비스(서비스), 현물지급",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "생활지원, 안전·위기, 보호·돌봄",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 주민센터 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 주민센터에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구청에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 시군구청에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 노인맞춤돌봄서비스 수행기관에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 주민센터에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.mohw.go.kr",
+      "servSeDetailNm": "보건복지부"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260401UUWBM1453230183457010&atcflSn=1",
+      "servSeDetailNm": "2026년 노인맞춤돌봄서비스 사업안내.pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인복지법"
+     }
+    ]
+   }
+  },
+  "WLF00003194": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00003194",
+    "servNm": "시설급여",
+    "jurMnofNm": "보건복지부 요양보험제도과",
+    "tgtrDtlCn": "65세 이상 노인 및 노인성 질병*을 가진 65세 미만 국민(건강보험 적용자 + 의료급여 적용자)으로서 장기요양 1~5등급을 받은 사람을 대상으로 합니다.\r * 노인성 질병 : 치매, 뇌혈관 질환, 파킨슨병 및 관련질환 \r장기요양 1등급 또는 2등급인 수급자는 재가급여 또는 시설급여를 제공받을 수 있음\r장기요양 3등급부터 5등급(치매특별등급)까지인 수급자는 재가급여를 제공받을 수 있음\r다만, 다음과 같이 등급판정위원회가 심의하여 시설급여가 필요한 것으로 인정한 경우에는 시설급여를 제공받을 수 있음\r- 동일 세대의 가족구성원으로부터 수발이 곤란한 경우\r- 주거환경이 열악하여 시설입소가 불가피한 경우- 심신상태 수준이 재가급여를 이용할 수 없는 경우",
+    "slctCritCn": "소득수준과 상관없이 노인장기요양보험 가입자(국민건강보험 가입자와 동일)와 그 피부양자, 의료급여수급권자로서 65세 이상 노인과 64세 이하 노인성 질병이 있는 경우 신청 가능합니다.\r<장기요양등급 판정기준>\r(장기요양 1등급) 심신의 기능상태 장애로 일상생활에서 전적으로 다른 사람의 도움이 필요한 자로서 장기요양인정 점수가 95점 이상인 자\r(장기요양 2등급) 심신의 기능상태 장애로 일상생활에서 상당 부분 다른 사람의 도움이 필요한 자로서 장기요양인정 점수가 75점 이상 95점 미만인 자\r(장기요양 3등급) 심신의 기능상태 장애로 일상생활에서 부분적으로 다른 사람의 도움이 필요한 자로서 장기요양인정 점수가 60점 이상 75점 미만인 자\r(장기요양 4등급) 심신의 기능상태 장애로 일상생활에서 일정부분 다른 사람의 도움이 필요한 자로서 장기요양인정 점수가 51점 이상 60점 미만인 자\r(장기요양 5등급) 치매(제2조에 따른 노인성 질병에 해당하는 치매로 한정한다)환자로서 장기요양인정 점수가 45점 이상 51점 미만인 자",
+    "alwServCn": "노인요양시설, 노인요양공동생활가정 등에 장기간 입소하여, 신체활동 지원 및 심신기능 유지 향상을 위한 교육 훈련 등을 제공합니다.\r장기요양 급여비용의 20%를 본인이 부담합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "1577-1000",
+    "wlfareInfoOutlCn": "독립적인 일상 생활이 어려운 노인이나 노인질병이 있는 중등 수급자에게 장기요양기관 등 시설 입소를 통해 신체 활동 및 교육 훈련을 지원합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "시설입소",
+    "lifeArray": "노년",
+    "intrsThemaArray": "생활지원, 보호·돌봄",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 국민건강보험공단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 장기요양기관에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1577-1000",
+      "servSeDetailNm": "국민건강보험공단 장기요양보험"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.longtermcare.or.kr",
+      "servSeDetailNm": "국민건강보험공단 장기요양보험"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260330TTWAT1642500009763884&atcflSn=1",
+      "servSeDetailNm": "2026_노인보건복지사업안내(1권).pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260330TTWAT1643070009764006&atcflSn=1",
+      "servSeDetailNm": "2026_노인보건복지사업안내(2권).pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인장기요양보험법"
+     }
+    ]
+   }
+  },
+  "WLF00003205": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00003205",
+    "servNm": "중장년 기술창업센터 지원사업",
+    "jurMnofNm": "중소벤처기업부 창업생태계과",
+    "tgtrDtlCn": "만 40세 이상으로서 기술창업 분야의 예비 창업자 및 3년 이내 초기창업자를 대상으로 합니다.",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "중장년 기술창업센터 지원 주관기관 운영비, 창업공간, 상담 및 자원, 커뮤니티 운영, 기술창업교육을 제공합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "1357(내선번호 3번)",
+    "wlfareInfoOutlCn": "경력, 네트워크, 전문성을 보유한 중장년 (예비)창업자의 기술창업 활성화를 위해 창업교육과 창업거점 등을 지원합니다.",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "시설입소",
+    "lifeArray": "중장년, 노년",
+    "intrsThemaArray": "일자리, 교육",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 중장년 기술창업센터에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 중장년 기술창업센터에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 중장년 기술창업센터에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 중장년 기술창업센터에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 중장년 기술창업센터에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1357(내선번호 3번)",
+      "servSeDetailNm": "K-스타트업"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.K-startup.go.kr/",
+      "servSeDetailNm": "K-스타트업"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=2804GOWF13GOWF132804&atcflSn=1",
+      "servSeDetailNm": "2018년 창업사업화 지원사업 통합관리지침 개정본.hwp"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=2806GOWF13GOWF132806&atcflSn=1",
+      "servSeDetailNm": "회원가입_신청서.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "중소기업창업 지원법"
+     }
+    ]
+   }
+  },
+  "WLF00003215": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00003215",
+    "servNm": "한센인 피해자지원",
+    "jurMnofNm": "보건복지부 질병정책과",
+    "tgtrDtlCn": "한센인피해사건진상규명위원회에서 피해자로 결정한 사람을 지원합니다.\r「한센인피해사건의 진상규명 및 피해자 지원 등에 관한 법률」에 따라 위원회의 심의·의결로 결정된 피해자(생존자 본인에 한함)를 \r(위로지원금) 소득에 관계없이 한센인 피해자로 결정된 모든 한센인\r(의료지원금) 위원회에서 의료지원금 지급을 결정한 자",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "(위로지원금) 피해자에게 매월 20만원을 지급합니다.\r(의료지원금) 피해자별 상병내용, 향후치료비(추정서에 따라 다름) 등 위원회에서 지급결정한 금액을 지급합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "한센인 피해사건에 대한 진상을 파악하고, 피해자에게 의료지원과 위로지원금을 지원하여 생활 안정을 도모합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "노년",
+    "intrsThemaArray": "신체건강, 생활지원",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 시군구 보건소(기타: 한센인피해사건진상규명위원회)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구 보건소(기타: 한센인피해사건진상규명위원회)에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구 보건소(기타: 한센인피해사건진상규명위원회)에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구 보건소에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구 보건소(기타: 한센인피해사건진상규명위원회)에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지부 상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.129.go.kr",
+      "servSeDetailNm": "보건복지부 상담센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230307UUWBM1112170024864198&atcflSn=1",
+      "servSeDetailNm": "2022년 한센병사업관리지침.pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=2408GOWF12GOWF122408&atcflSn=1",
+      "servSeDetailNm": "한센인 피해사건 피해자 위로지원금 지급신청서.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "한센인피해사건의 진상규명 및 피해자생활지원 등에 관한 법률 시행규칙"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "한센인피해사건의 진상규명 및 피해자생활지원 등에 관한 법률 시행령"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "한센인피해사건의 진상규명 및 피해자생활지원 등에 관한 법률"
+     }
+    ]
+   }
+  },
+  "WLF00003230": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00003230",
+    "servNm": "영주귀국 사할린한인 정착비 및 시설운영 지원",
+    "jurMnofNm": "보건복지부 노인정책과",
+    "tgtrDtlCn": "영주 귀국 사할린한인 1세 및 1세의 배우자, 직계비속 1인과 그 배우자를 지원합니다.※ 2024.7.17. 개정 「사할린동포법」 시행 이후 : 사할린한인 1세, 배우자 및 자녀와 그 배우자",
+    "slctCritCn": "지원대상의 내용을 참고해 주시기 바랍니다.",
+    "alwServCn": "사할린동포와 그 동반가족의 영주귀국과 정착을 위해 다음을 지원합니다.\r신규입국자 임대주택 비용 2인 1가구 당 1,770만원- 국토교통부(LH공사)에서 임대아파트 확보, 복지부에서 임대주택 보증금 지급\r대상자 선정 후 신규 입국시 집기 비품비 140만원 지급\r신규 입국시 항공료 45만원 지급\r영구 및 국민임대주택 거주자에 특별생계비 매월 75,000원 지원(월 임대료 및 아파트관리비 지원)",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "일제강점기 강제징용당한 사할린한인을 대상으로 영주귀국 대상자를 선정하여 귀국 및 정착생활에 필요한 비용을 지원합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "시설입소, 기타, 현금지급",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "장애인, 저소득",
+    "intrsThemaArray": "생활지원, 주거",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 재외공관에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 대한적십자사에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 대한적십자사, 사할린영사관에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 대한적십자사, 재외동포청(입국결정), 사할린한인 특별지원금(지자체(읍면동))에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구, 사할린한인 국민임대주택 입주비용 (보건복지부)에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 재외동포청에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 대한적십자사에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1600-1004",
+      "servSeDetailNm": "한국토지주택공사"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.lh.or.kr/",
+      "servSeDetailNm": "한국토지주택공사"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.moj.go.kr/",
+      "servSeDetailNm": "법무부"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.redcross.or.kr/",
+      "servSeDetailNm": "대한적십자사"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.mohw.go.kr",
+      "servSeDetailNm": "보건복지부"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.129.go.kr",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20250220UUWBM1248120124671189&atcflSn=1",
+      "servSeDetailNm": "2025년 국민기초생활보장사업안내.pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230224UUWBM0105190023237947&atcflSn=1",
+      "servSeDetailNm": "[별지 서식] 영주귀국 및 정착 지원 신청서(사할린동포 지원에 관한 특별법 시행규칙).hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "사할린동포 지원에 관한 특별법"
+     }
+    ]
+   }
+  },
+  "WLF00003241": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00003241",
+    "servNm": "노후긴급자금 대부사업",
+    "jurMnofNm": "보건복지부 연금급여팀",
+    "tgtrDtlCn": "만 60세 이상의 국민연금 수급자를 대상으로 합니다.",
+    "slctCritCn": "지원대상의 내용을 참고해 주시기 바랍니다.",
+    "alwServCn": "전월세보증금, 의료비(배우자 포함), 배우자 장제비 및 재해복구비 용도의 긴급한 생활안정자금을 본인의 연간 연금수령액의 2배 이내(최대 1천만원) 실사용 비용에 대 낮은 금리로 빌려드립니다. ※ 실 소요액으로 연간 연금수령액의 2배 이내(최고 1,000만원 한도)",
+    "crtrYr": "2026",
+    "rprsCtadr": "1355",
+    "wlfareInfoOutlCn": "만 60세 이상의 국민연금 연금수급자에게 전월세보증금, 의료비(배우자 포함),배우자 장제비 및 재해복구비 용도의 긴급한 생활안정자금을 저리로 지원합니다.",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "중장년, 노년",
+    "intrsThemaArray": "생활지원, 서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 국민연금공단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민연금공단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민연금공단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민연금공단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민연금공단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1355",
+      "servSeDetailNm": "국민연금공단"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.nps.or.kr",
+      "servSeDetailNm": "국민연금공단"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=5514GOWF15GOWF155514&atcflSn=1",
+      "servSeDetailNm": "국민연금 노후긴급자금 대부 신청서.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "국민연금법"
+     }
+    ]
+   }
+  },
+  "WLF00003248": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00003248",
+    "servNm": "재가급여",
+    "jurMnofNm": "보건복지부 요양보험제도과",
+    "tgtrDtlCn": "65세 이상 노인 및 노인성 질병을 가진 65세 미만 국민으로서 장기요양 1~5등급 또는 인지지원등급을 받은 사람을 대상으로 합니다.* 노인성 질병 : 치매, 뇌혈관 질환, 파킨슨병 및 관련질환",
+    "slctCritCn": "소득수준과 상관없이 노인장기요양보험 가입자(국민건강보험 가입자와 동일)와 그 피부양자, 의료급여수급권자로서 65세 이상 노인과 64세 이하 노인성 질병이 있는 경우 신청 가능합니다.\r<장기요양등급 판정기준>\r(장기요양 1등급) 심신의 기능상태 장애로 일상생활에서 전적으로 다른 사람의 도움이 필요한 자로서 장기요양인정 점수가 95점 이상인 자\r(장기요양 2등급) 심신의 기능상태 장애로 일상생활에서 상당 부분 다른 사람의 도움이 필요한 자로서 장기요양인정 점수가 75점 이상 95점 미만인 자\r(장기요양 3등급) 심신의 기능상태 장애로 일상생활에서 부분적으로 다른 사람의 도움이 필요한 자로서 장기요양인정 점수가 60점 이상 75점 미만인 자\r(장기요양 4등급) 심신의 기능상태 장애로 일상생활에서 일정부분 다른 사람의 도움이 필요한 자로서 장기요양인정 점수가 51점 이상 60점 미만인 자\r(장기요양 5등급) 치매(제2조에 따른 노인성 질병에 해당하는 치매로 한정한다)환자로서 장기요양인정 점수가 45점 이상 51점 미만인 자\r(장기요양 인지지원등) 치매(제2조에 따른 노인성 질병에 해당하는 치매로 한정한다)환자로서 장기요양인정 점수가 45점 미만인 자",
+    "alwServCn": "장기요양요원이 수급자의 가정 등을 방문하여 서비스를 제공합니다. \r방문요양 : 신체활동 및 가사활동 등 지원\r방문목욕 : 목욕설비를 갖춘 장비를 이용하여 목욕 지원\r방문간호 : 간호, 진료의 보조, 요양에 관한 상담 또는 구강위생 등 지원\r주야간보호 : 하루 중 일정시간 동안 장기요양기관에서 보호\r단기보호 : 일정기간 동안 장기요양기관에서 보호\r복지용구 구입 및 대여\r장기요양 급여비용의 15%를 본인이 부담합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "1577-1000",
+    "wlfareInfoOutlCn": "독립적인 일상 생활이 어려운 노인과, 노인부양가정에 필요한 각종 서비스를 제공하여 건강하고 안정된 생활을 돕고 부양에 대한 부담을 줄여줍니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현물지급",
+    "lifeArray": "노년",
+    "intrsThemaArray": "생활지원, 보호·돌봄",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 국민건강보험공단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 재가장기요양기관에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민건강보험공단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1577-1000",
+      "servSeDetailNm": "국민건강보험공단 장기요양보험"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://www.longtermcare.or.kr",
+      "servSeDetailNm": "국민건강보험공단 장기요양보험"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260330TTWAT1644230009764251&atcflSn=1",
+      "servSeDetailNm": "2026_노인보건복지사업안내(1권).pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260330TTWAT1644300009764267&atcflSn=1",
+      "servSeDetailNm": "2026_노인보건복지사업안내(2권).pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인장기요양보험법"
+     }
+    ]
+   }
+  },
+  "WLF00003252": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00003252",
+    "servNm": "노인보호전문기관",
+    "jurMnofNm": "보건복지부 노인정책과",
+    "tgtrDtlCn": "학대피해노인 및 가족, 학대행위자를 대상으로 합니다.",
+    "slctCritCn": "지원대상의 내용을 참고해 주시기 바랍니다.",
+    "alwServCn": "노인학대 신고·접수 및 학대받는 노인 일시보호, 법률지원, 전문상담 등 서비스를 제공합니다.\r노인인식 개선 및 권익보호 등을 위한 노인학대 예방 홍보 및 교육을 실시합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "1577-1389",
+    "wlfareInfoOutlCn": "학대피해 노인에게 일시보호, 법률지원, 전문 상담 등의 서비스를 제공합니다.",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "시설입소, 프로그램/서비스(서비스)",
+    "lifeArray": "노년",
+    "intrsThemaArray": "안전·위기, 보호·돌봄, 법률",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 노인보호전문기관에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 노인보호전문기관에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 노인보호전문기관에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 노인보호전문기관에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 노인보호전문기관에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1577-1389",
+      "servSeDetailNm": "노인보호전문기관"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260416UUWBM1551520186714717&atcflSn=1",
+      "servSeDetailNm": "2026 노인보건복지사업안내(1권).pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인복지법"
+     }
+    ]
+   }
+  },
+  "WLF00003280": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00003280",
+    "servNm": "전립선등 노인성질환 예방관리",
+    "jurMnofNm": "보건복지부 건강정책과",
+    "tgtrDtlCn": "지역 보건소\r전립선 관리 환경이 취약한 도서벽지 등에 거주하는 55세 이상 전립선, 요실금 등 배뇨장애 의심자",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "보건소와 노인복지관을 대상으로 전립선 관리 교육을 실시합니다.\r도서지역에 거주하고 있는 55세 이상의 대상자에게 전립선 및 요실금 등 배뇨기계 질환 조기 검진, 진료상담 등을 무료로 지원합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "02-534-2214",
+    "wlfareInfoOutlCn": "고령화와 함께 급증하고 있는 전립선 질환 등을 조기에 진단하고, 예방과 관리를 위한 교육 및 홍보를 지원합니다.",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "프로그램/서비스(서비스), 현물지급",
+    "lifeArray": "중장년, 노년",
+    "intrsThemaArray": "신체건강",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 사업수행기관에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 사업수행기관에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 법인, 비영리민간단체 등 행정기관 허가 및 등록 단체에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건소에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 법인, 비영리민간단체 등 행정기관 허가 및 등록 단체에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "02-534-2214",
+      "servSeDetailNm": "한국전립선관리협회"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260414TTWAT1117210010372129&atcflSn=1",
+      "servSeDetailNm": "2026_노인보건복지사업안내(1권).pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260414TTWAT1117430010372135&atcflSn=1",
+      "servSeDetailNm": "2026_노인보건복지사업안내(2권).pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "국민건강증진법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인복지법"
+     }
+    ]
+   }
+  },
+  "WLF00004647": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00004647",
+    "servNm": "국민연금 출산크레딧",
+    "jurMnofNm": "보건복지부 연금급여팀",
+    "tgtrDtlCn": "자녀(출산 또는 입양)가 있는 국민연금 가입자 또는 가입자였던자가 노령연금 수급권을 취득한 자를 대상으로 합니다.",
+    "slctCritCn": "지원대상의 내용을 참고해 주시기 바랍니다.",
+    "alwServCn": "2008.1.1 이후 자녀를 출산(입양포함)한 국민연금 가입자에게 자녀수에 따라 가입기간을 추가로 인정합니다.\r자녀가 2명인 경우 : 자녀 1명마다 12개월을 더한 개월 수\r자녀가 3명 이상인 경우 : 첫째 및 둘째 자녀에 인정되는 24개월에 셋째 자녀 이상 1명마다 18개월씩 추가하여 더한 개월 수를 가입기간으로 추가 산입\r단, '26년1.1 시행 기준으로 '08년~'25년까지는 둘째부터 12개월, 셋째부터 자녀당 18개월 상한 50개월 적용",
+    "crtrYr": "2026",
+    "rprsCtadr": "1355",
+    "wlfareInfoOutlCn": "출산에 대해 연금 가입기간을 추가로 인정하여 출산 친화 환경을 조성하고 여성의 연금 수급 기회를 확대합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "노년",
+    "intrsThemaArray": "생활지원",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 국민연금공단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민연금공단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민연금공단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 국민연금공단에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민연금공단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민연금공단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1355",
+      "servSeDetailNm": "국민연금공단"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.nps.or.kr",
+      "servSeDetailNm": "국민연금공단"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "국민연금법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "국민연금법 시행령"
+     }
+    ]
+   }
+  },
+  "WLF00004648": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00004648",
+    "servNm": "(산재근로자)케어센터지원",
+    "jurMnofNm": "고용노동부 산재보상정책과",
+    "tgtrDtlCn": "(경기케어센터)\r입소가 결정된 날 현재 만 60세 이상의 자로 「산업재해보상보험법상」의 장해등급이 제1~3급에 해당하는 자\r요양종결 후 장해등급 심사 중인 자 중 중증요양상태등급이 제1~3급에 해당하는 이력이 있는 자 또는 의사 소견상 간병서비스가 필요하다고 판단되는 자\r(태백케어센터)\r입소가 결정된 날 현재 만 60세 이상의 진폐장해인, 비진폐장해인(만성폐쇄성폐질환 급여수급자, 진폐의증자)\r운영위원회의 결정이 있는 경우 만 60세 미만인 자도 입소 가능",
+    "slctCritCn": "지원대상 기준에 따르되, 다음 각 호의 사항을 종합적으로 판단하여 결정합니다. \r부양의무자의 부양능력\r신체적·정신적 상태\r일상생활 수행능력 정도\r과거병력·가족력·신체기능 등 의료적인 측면\r가족의 특성",
+    "alwServCn": "(경기케어센터) 1인실 100실로 운영되며 다음과 같은 서비스를 제공합니다. \r간병서비스(간호사 및 요양보호사의 체계적인 간병서비스 제공)\r건강지원서비스(촉탁의사 건강상담, 물리.작업요법, 혈당.혈압체크 등)\r취미 및 여가생활 지원서비스(취미교실 운영, 종교활동 등)\r(태백케어센터) 1인실 40실, 2인실 10실로 운영되며 다음과 같은 서비스를 제공합니다. \r일상생활지원서비스(식생활, 청결, 운동 등 일상생활에 필요한 사항 지원)\r건강지원서비스(촉탁의사 건강상담, 물리.작업요법, 혈당.혈압체크 등)\r취미 및 여가생활 지원서비스(취미교실 운영, 종교활동 등)",
+    "crtrYr": "2026",
+    "rprsCtadr": "031-359-0515",
+    "wlfareInfoOutlCn": "고령·중증의 산재장해인 대상 전문적 간병서비스 제공으로 안정된 생활 유지와 가족 간병부담 완화를 지원합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "시설입소",
+    "lifeArray": "중장년, 노년",
+    "intrsThemaArray": "신체건강, 안전·위기, 보호·돌봄",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 근로복지공단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 근로복지공단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 근로복지공단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 근로복지공단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 근로복지공단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "033-580-5262",
+      "servSeDetailNm": "태백케어센터"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "031-359-0515",
+      "servSeDetailNm": "경기케어센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=1388GOWF16GOWF161388&atcflSn=1",
+      "servSeDetailNm": "케어센터 운영지침.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "산업재해보상보험법"
+     }
+    ]
+   }
+  },
+  "WLF00004660": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00004660",
+    "servNm": "고령자 고용지원금",
+    "jurMnofNm": "고용노동부 고령사회인력정책과",
+    "tgtrDtlCn": "60세 이상인 근로자의 수가 증가하는 사업주를 지원합니다.",
+    "slctCritCn": "지원금을 받고자 하는 사업주는 다음의 지원요건을 모두 충족하여야 합니다. \r(사업적용기간) 고용보험성립일로부터 최초로 지원금을 신청(지급)한 분기 시작일의 바로 전날까지의 기간이 1년 이상일 것\r(고령자 수 증가) 매월 마지막 날 현재 해당 사업장에서 피보험자격 취득기간이 1년 초과한 고령자의 수를 기준으로 분기별 매월 말 현재 고령자 수 평균이 최초로 지원금을 신청한 분기 이전 3년간 매월 말 현재 고령자 수 월평균보다 증가할 것",
+    "alwServCn": "(지원금액 및 기간) 분기별 고령자 수 증가 1인당 30만원씩 최대 2년을 지원합니다.\r(지원한도) 분기별 월평균 피보험자 수의 30%이내 최대 30명 한도로 지원합니다.(10인 미만 사업장의 경우 3명)",
+    "crtrYr": "2026",
+    "rprsCtadr": "1350",
+    "wlfareInfoOutlCn": "60세 이상인 근로자수가 증가하는 사업주를 지원하여 고령자의 고용 안정을 도모합니다.",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "중장년, 노년",
+    "intrsThemaArray": "일자리",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 고용노동부 고용센터  에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 고용노동부에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 고용노동부에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 고용노동부에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 고용노동부에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1350",
+      "servSeDetailNm": "고용노동부 고객상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "http://www.moel.go.kr/",
+      "servSeDetailNm": "고용노동부 고객상담센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=1268GOWF16GOWF161268&atcflSn=1",
+      "servSeDetailNm": "고령자 고용지원금 시행지침_0117.pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=1273GOWF16GOWF161273&atcflSn=1",
+      "servSeDetailNm": "고령자 고용지원금 신청서.pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "고용보험법"
+     }
+    ]
+   }
+  },
+  "WLF00004661": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00004661",
+    "servNm": "청년월세 지원사업",
+    "jurMnofNm": "국토교통부 청년주거정책과",
+    "tgtrDtlCn": "※ '26년 신규수혜자 신청접수 기간: 3.30(월) 09:00 ~ 5.29(금) 16:00까지\r ※ 선정자 공지: 9.14(월)\r ※ '26년에는 6만명을 선정할 예정(지원자가 많을 경우 소득, 재산 등이 낮은 인원을 선정)\r ※ '26년 신규 수혜자는 '28년 12월까지만 지원  - '26년에 선정된 이후 지급 중지 등으로 인해 '28년까지 24개월(회) 지원을 다 못 받았다면, '29년 이후 정기 신청기간에 재신청(소득, 재산 재심사)하여 선정될 때 지원을 재개하고 잔여횟수만 지원\r19세~34세 독립거주 무주택 청년 중 청년가구 소득이 기준 중위소득 60% 이하이면서, 원가구 소득이 중위소득 100% 이하인 청년을 지원합니다. ※ &#9312; 30세 이상, &#9313;혼인(이혼), &#9314;미혼부·모, &#9315; 30세 미만 미혼 청년의 소득이 중위소득 50% 이상으로 생계를 달리한다고 시·군·구청장이 인정하는 경우 등은 원가구 소득 미고려\r(청년가구) 청년 + 배우자 + 직계비속 + 동일 주소지에 거주하는 그 외「민법」상 가족\r(원가구) 청년독립가구 + 1촌이내 직계혈족(부·모)\r아래에 해당하는 경우 지원 대상에서 제외합니다. \r주택 소유자(분양권, 입주권 포함)\r직계존속·형제·자매 등 2촌 이내 혈족(배우자의 2촌 이내 혈족 포함) 주택 임차\r공공주택특별법에 따른 공공임대주택(공무원임대주택 포함) 거주\r1실(방)에 다수가 거주하는 방식의 전대차인 경우(단, 1실에 다수가 거주하는 경우라도 임대인과 별도 임대차계약 체결 시 지원 가능)\r국토부 또는 지자체 에서 시행하는 청년월세 지원 수혜 중인 자(수혜종료 후 신청 가능) 등\r과거 '청년월세 한시 특별지원'사업에 선정되어 이미 24개월을 수혜받은 자 등",
+    "slctCritCn": "청년가구 소득·재산평가액 산정 기준은 다음과 같습니다. \r&#9312; 소득평가액이 「국민기초생활 보장법」 제2조제11호에 따른 기준 중위소득의 60% 이하 - 소득평가액 = ㉮근로소득 + ㉯사업소득 + ㉰재산소득 + ㉱공적이전소득 - ㉲근로·사업소득공제 \r&#9313; 일반재산, 자동차 등의 재산에 관하여 총재산가액이 1.22억원 이하 - 총재산가액= ㉳일반재산가액 + ㉴자동차가액 - ㉵부채(임차보증금 마련 용도의 부채만 인정)\r원가구 소득·재산평가액 산정 기준 다음과 같습니다. \r&#9312; 소득평가액이 「국민기초생활 보장법」 제2조제11호에 따른 기준 중위소득의 100% 이하 - 소득평가액 = ㉮근로소득 + ㉯사업소득 + ㉰재산소득 + ㉱공적이전소득 - ㉲근로·사업소득공제\r&#9313; 일반재산, 자동차 등의 재산에 관하여 총재산가액이 4.7억원 이하\r - 총재산가액= ㉳일반재산가액 + ㉴자동차가액 - ㉵부채(주택구입·임차보증금 마련 용도의 부채만 인정)\r \r * 참고\r  ㉮ (근로소득) 상시근로자소득 \r  ㉯ (사업소득) 기타사업소득 \r  ㉰ (재산소득) 임대소득, 이자소득 \r  ㉱ (공적이전소득) 국민연금급여, 사학퇴직연금급여, 공무원퇴직연금급여, 군인퇴직연금급여, 별정우체국연금, 산재보험급여(휴업급여, 장해급여, 유족급여, 상병보상금), 실업급여 \r  ㉲ (근로소득공제) 근로·사업소득30% \r  ㉳ (일반재산) 건축물(건물, 시설물, 기타), 주택, 토지(밭, 논, 대지, 임야, 기타), 임차보증금(전월세보증금, 상가보증금), 선박, 항공기, 회원권(골프, 콘도미니엄, 승마, 종합체육시설이용, 요트) \r  ㉴ (자동차) 자동차가액 \r  ㉵ (부채) 다음에 따른 증빙서류를 제출한 경우에만 인정\r  - 대출금 : 금융기관 대출금, 금융기관이외기관 대출금\r  - 공공기관 대출금 : 농지연금 등\r  ※ 주택구입, 임차보증금 마련 용도의 부채만 인정  ※ 취득한 주택의 등기사항 증명서 상 소유권 이전등기 접수일로부터 3개월 이내 대출한 자금의 경우 주택구입자금으로 인정",
+    "alwServCn": "월세로 거주하는 청년을 대상으로 실제 납부하는 임대료를 최대 480만원(월 최대 20만원)까지 최대 24개월(회) 동안 매월 분할하여 지원합니다.\r실제 월세 범위 내에서 지원하며, 임차보증금, 관리비 등은 제외 후 지원합니다.\r주거급여 수급자의 경우 주거급여액 중 월차임분(청년 주거급여 분리지급액 포함)을 차감한 금액만 지원합니다.\r방학기간 등으로 수급기간이 연속적이지 않더라도 지급기간 내 24개월(회)분을 지원합니다.\r지급기간 : ~ 2028년 12월\r \r2026년 신규 수혜자는 2028년 12월까지 지원\r2026년에 선정된 이후 지급 중지 등으로 인해 '28년까지 24개월(회) 지원을 다 못 받았다면, '29년 이후 정기 신청기간에 재신청(소득, 재산 재심사)하여 선정될 때 지원을 재개하고 잔여횟수만 지원",
+    "crtrYr": "2026",
+    "rprsCtadr": "1599-0001",
+    "wlfareInfoOutlCn": "고금리·고물가 등으로 경제적 어려움을 겪는 청년층의 주거비 부담 경감을 위해 월 최대20만원씩 최장 24개월간 월세를 지원합니다(생애1회).\n  ※ '26년 신규 신청기간: 3.30(월) 09:00 ~ 5.29(금) 16:00까지",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "주거",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지자체에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 지자체 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 지자체 또는 복지로 웹사이트(PC/모바일앱)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지자체에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 지자체에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지자체에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지자체에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1599-0001",
+      "servSeDetailNm": "국토교통부"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://www.molit.go.kr/",
+      "servSeDetailNm": "국토교통부"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://www.myhome.go.kr/",
+      "servSeDetailNm": "마이홈포털"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260325UUWBM0900380182060805&atcflSn=1",
+      "servSeDetailNm": "2026년 청년월세 지원사업 매뉴얼.pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260417UUWBM1009240186840795&atcflSn=1",
+      "servSeDetailNm": "2026년 청년월세 지원사업 신청서식.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "주거기본법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "청년기본법"
+     }
+    ]
+   }
+  },
+  "WLF00005004": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00005004",
+    "servNm": "치매검사비 지원",
+    "jurMnofNm": "보건복지부 노인건강과",
+    "tgtrDtlCn": "협약병원에서 치매진단검사 또는 감별검사가 필요한 자를 대상으로 합니다.\r협약병원 검사의뢰 전에 대상자가 타 병원에 입원 중은 아닌지, 사전에 확인하여 검사비 지원※ 협약병원과 입원 중인 병원 간 협의하여 대상자에게 필요서류 및 절차 안내\r협약병원과 입원 중인 병원 간에 협의가 없을 시 입원 중 외래진료는 비급여로 적용되어 검사비 지원 불가",
+    "slctCritCn": "치매 치료관리비 지원사업의 대상자 선정 기준 중에서 연령기준과 소득기준을 충족하여야 합니다.\r \r(연령기준) 만 60세 이상(초로기 환자도 선정 가능)※ 단, 진단검사는 만60세 미만일 경우에 비급여로 적용되어 검사비 지원 불가\r(소득기준) 기준 중위소득 120% 이하\r- 소득기준 판정 시 가구원 수 산정방법은 치매치료관리비 지원 사업 절차와 동일 - 장애인의료비 지원 대상자는 검진비 지원 제외(대상자가 협약병원에 장애인의료비 지원을 직접 신청)\r치매안심센터에서 직접 수행하는 진단검사는 소득판정 없이 무료검사가 가능합니다.",
+    "alwServCn": "1인당 검사비 지원 범위는 다음과 같습니다.\r \r진단검사 : 상한 15만원\r감별검사 : 의원·병원·종합병원급은 상한 8만원, 상급종합병원은 상한 11만원\r- 비급여항목을 제외한 급여항목의 본인부담비용만을 지원범위 내 실비 지원\r- 검사비 지원은 대상자별로 1회 지원 원칙이나 사전검사 결과와 대상자의 가정환경 및 소득수준, 보건소 관내 예산 상황을 고려하여 추가지원 가능- 의료급여수급권자 중 기초생활수급권자의 건강생활지원비(6,000원)에서 검사비용이 차감된 경우, 치매안심센터는 협약병원 통해 차감내역 확인 후 추가지원 가능",
+    "crtrYr": "2026",
+    "rprsCtadr": "1899-9988",
+    "wlfareInfoOutlCn": "치매조기검진을 통해 치매를 예방하고 진행을 완화하며, 이에 대한 검사비 부담을 경감합니다.",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "정신건강",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 치매안심센터에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건소(치매안심센터)에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건소(치매안심센터)에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건소(치매안심센터)에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 보건소(치매안심센터)에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1899-9988",
+      "servSeDetailNm": "치매상담콜센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://www.129.go.kr",
+      "servSeDetailNm": "보건복지상담센터"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://www.nid.or.kr",
+      "servSeDetailNm": "치매상담콜센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260325UUWBM1101430182092929&atcflSn=1",
+      "servSeDetailNm": "치매검사비 지원 신청서.pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260325UUWBM1053060182090740&atcflSn=1",
+      "servSeDetailNm": "2026년 치매정책 사업안내(본문)-최종.pdf"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "치매관리법 시행령"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "치매관리법"
+     }
+    ]
+   }
+  },
+  "WLF00005026": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00005026",
+    "servNm": "여성어업인 특화건강검진사업",
+    "jurMnofNm": "해양수산부 소득복지과",
+    "tgtrDtlCn": "51세 이상 여성어업인을 대상으로 합니다. (여성농업인 특수건강검진 대상자는 제외)\r어업경영체에 등록된 여성어업인\r｢어업인 확인서 발급규정｣에 따른 &rsquo;어업인 확인서&lsquo;를 발급받은 자\r어업을 행하고 있는 증빙이 필요합니다.\r지방자치단체에 검진 신청 후 대상자 선정결과를 통보받아야 합니다.",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "여성어업인 특화건강검진 시 건강검진비용을 보조합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "110",
+    "wlfareInfoOutlCn": "여성어업인에게 주로 발생하는 직업질환 유발요인에 대한 특수건강검진을 지원합니다.",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "기타",
+    "lifeArray": "중장년, 노년",
+    "intrsThemaArray": "신체건강",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 각 시도에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 각 시군구에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 해양수산부에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 해양수산부에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 해양수산부에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 해양수산부에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 해양수산부에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "110",
+      "servSeDetailNm": "해양수산부콜센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260507UUWBM0933510189825717&atcflSn=1",
+      "servSeDetailNm": "2026년도 여성어업인 특화건강검진 사업시행지침 자료.pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230224UUWBM1738530023389308&atcflSn=1",
+      "servSeDetailNm": "23년 여성어업인 특화건강검진 검진신청서.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "농어업인 삶의 질 향상 및 농어촌지역 개발촉진에 관한 특별법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "여성농어업인 육성법"
+     }
+    ]
+   }
+  },
+  "WLF00005031": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00005031",
+    "servNm": "발달장애인 긴급돌봄사업",
+    "jurMnofNm": "보건복지부 장애인서비스과",
+    "tgtrDtlCn": "6세 이상 65세 미만의 장애인복지법상 등록된 지적 및 자폐성 장애인을 대상으로 합니다.\r발달장애인 보호자가 긴급한 상황(병원 입원, 경조사, 신체적 심리적 소진 등)에 처한 경우 일시적(7일 이내)으로 24시간 돌봄을 지원합니다.\r이용 사유 및 이용사유별 이용기간은 다음과 같습니다.\r이용 기간 : 1회 이용시 최대 7일 이용가능하며, 연간 최대 30일을 초과하지 못함\r이용 사유 : 치료ㆍ입원, 경조사, 심리적 소진, 재난재해\r이용 사유 별 증빙 서류 제출해야하며, 갑작스러운 입원, 가족의 사망 등 증빙서류 발급이 신청 시 어려운 경우는 퇴소일까지 관련 증빙서류 제출",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "일상 생활 지원, 낮 활동 프로그램 지원, 야간 돌봄 지원, 식사 지원, 상담 및 정보 제공 등의 서비스를 제공합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "보호자의 긴급한 상황(입원, 경조사, 심리적 소진 등)으로 긴급돌봄이 필요한 발달장애인에게 일시적 돌봄을 지원합니다.",
+    "sprtCycNm": "년",
+    "srvPvsnNm": "프로그램/서비스(서비스)",
+    "lifeArray": "청소년, 청년",
+    "trgterIndvdlArray": "장애인",
+    "intrsThemaArray": "생활지원, 보호·돌봄",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 지역별 발달장애인지원센터에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 지역별 발달장애인 긴급돌봄센터에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지역별 발달장애인지원센터에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지역별 발달장애인 긴급돌봄센터에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지역별 발달장애인지원센터에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지역별 발달장애인 긴급돌봄센터에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지역별 발달장애인 긴급돌봄센터에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지역별 발달장애인지원센터에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지역별 발달장애인 긴급돌봄센터에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "시.도청 장애인 관련 부서",
+      "servSeDetailNm": "광역지방자치단체(시.도)"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.broso.or.kr",
+      "servSeDetailNm": "중앙장애아동발달장애인지원센터"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.129.go.kr",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260518UUWBM0941110191915339&atcflSn=1",
+      "servSeDetailNm": "★2026년 발달장애인 긴급돌봄서비스 사업안내.pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230507UUWBM2146280033665026&atcflSn=1",
+      "servSeDetailNm": "발달장애인 긴급돌봄센터 이용신청서.hwp"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20230507UUWBM2147110033665028&atcflSn=1",
+      "servSeDetailNm": "개인정보 수집이용 및 제3자 제공동의서.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "발달장애인 권리보장 및 지원에 관한 법률"
+     }
+    ]
+   }
+  },
+  "WLF00005445": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00005445",
+    "servNm": "자립준비청년(보호종료아동) 자립정착금 지원",
+    "jurMnofNm": "보건복지부 청년정책팀",
+    "tgtrDtlCn": "만 15세 이후 아동복지시설 및 가정위탁 보호가 조기 종료되었거나 (단, 「아동복지법」 시행('24.2.9)이후 만 18세가 된 자부터 적용), 만 18세 이후 보호종료된 자립준비청년(보호종료아동)에게 자립정착금을 지원합니다.",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "지급대상 모두에게 자립정착금 1인당 최소 1,000만원 이상 되도록 지급을 권고합니다. ※ 지자체 재원으로하는 지방이양사업",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "아동복지시설 및 가정위탁보호아동이 퇴소 또는 위탁종료 시 경제적 지원을 통해 안정적인 사회정착을 도모합니다.",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청소년, 청년",
+    "intrsThemaArray": "생활지원, 입양·위탁, 보호·돌봄",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 시군구에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 시군구에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 대상자 주민등록 상 주소지 시군구에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지부 상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.mohw.go.kr",
+      "servSeDetailNm": "보건복지부"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.129.go.kr",
+      "servSeDetailNm": "보건복지부 상담센터"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20240305UUWBM1519400073550066&atcflSn=1",
+      "servSeDetailNm": "2026년_아동분야 사업안내(2권).pdf"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20240308UUWBM0936240074329277&atcflSn=1",
+      "servSeDetailNm": "자립준비청년 자립정착금 수급자 확인서.hwp"
+     },
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20240308UUWBM0937590074330722&atcflSn=1",
+      "servSeDetailNm": "자립정착금 사용계획서.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "아동복지법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "아동복지법 시행령"
+     }
+    ]
+   }
+  },
+  "WLF00006215": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006215",
+    "servNm": "청년내일채움공제",
+    "jurMnofNm": "고용노동부 청년취업지원과",
+    "tgtrDtlCn": "만 15세~34세 이하로 중소.중견기업(5인이상 50인 미만 제조/건설업종 중소기업)에 정규직으로 취업한 청년을 지원합니다.",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "청년-기업-정부가 공동으로 공제금을 적립하여   만기(2년 또는 3년) 후 만기공제금 지원\r청년 본인이 2년간 400만원을 적립하면 정부(400만원)와 기업(400만원)이 공동 적립 &rarr; 2년 후 만기 공제급 1,200만원 + 이자 수령",
+    "crtrYr": "2026",
+    "rprsCtadr": "1350",
+    "wlfareInfoOutlCn": "청년-기업-정부 3자 적립을 통해 제조·건설업 중소기업 등에 취업한 청년의 장기근속을 유도합니다.",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청소년, 청년",
+    "intrsThemaArray": "서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 전국 고용센터에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 전국 고용센터에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 전국 고용센터에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 중소벤처기업진흥공단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 전국 고용센터에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1350",
+      "servSeDetailNm": "청년내일채움공제"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1588-6259",
+      "servSeDetailNm": "내일채움공제"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.sbcplan.or.kr",
+      "servSeDetailNm": "내일채움공제"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.work.go.kr",
+      "servSeDetailNm": "워크넷"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "고용정책 기본법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "청년고용촉진 특별법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "고용보험법 시행령"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "고용보험법"
+     }
+    ]
+   }
+  },
+  "WLF00006236": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006236",
+    "servNm": "고교 취업연계 장려금",
+    "jurMnofNm": "교육부 직업교육정책과",
+    "tgtrDtlCn": "직업계고, 일반고 직업교육 위탁과정 참여 졸업(예정)자를 대상으로 지원합니다.",
+    "slctCritCn": "아래 3가지 요건을 모두 충족한 자를 대상으로 지원합니다.\r(1) 기본요건 : 대한민국 국적자로 고교 취업연계 장려금을 신청한 자\r(2) 학력요건 : 직업계고 3학년 및 일반고 3학년 中 직업교육 위탁과정 6개월(180일) 이상 참여 학생 (미졸업시 전액 반환)\r(3) 재직요건 : 중소·중견 기업에 취업(재직)이 확인된 자로 근무시간이 주 15시간 이상인 자(고용보험 가입이력 정보로만 심사)\r1차 지급 시 3개월 재직 이력, 2차 지급 시 추가 9개월 간 재직이력 확인\r참여제한 대상 : 학생이 취업한 기업이 아래에 해당할 경우 장려금을 지급할 수 없습니다.\r기업 규모: 중소기업 및 중견기업이 아닌 대기업, 공공기관, 국가 및 지방자치단체, 공기업\r제외 업종: 부적격 업종(유흥, 사행성 업종, 무점포 소매업, 다단계 판매 등)\r특수 관계: 기업의 대표자가 학생의 부모인 경우",
+    "alwServCn": "직업계고, 일반고 직업교육 위탁과정 참여 고등학교 3학년 학생이 졸업후 중소·중견 기업에 취업한 경우, 재직기간에 따라 1인 500만원 분할 지급합니다.\r(1차) 사업기준일(고3년도 10.1.)로 부터 1년 이내 3개월 재직 시 200만원 지급\r(2차) 사업기준일(고3년도 10.1.)로 부터 30개월 이내 추가 9개월(총 1년) 재직 시 300만원 추가 지급",
+    "crtrYr": "2026",
+    "rprsCtadr": "1599-2000",
+    "wlfareInfoOutlCn": "고졸 기술·기능인재가 사회초기 안정적으로 정착할 수 있도록 취업연계 장려금 지원",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청년",
+    "intrsThemaArray": "일자리, 서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 한국장학재단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "청년고용촉진 특별법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "교육기본법"
+     }
+    ]
+   }
+  },
+  "WLF00006238": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006238",
+    "servNm": "고령자 계속고용장려금",
+    "jurMnofNm": "고용노동부 고령사회인력정책과",
+    "tgtrDtlCn": "정년에 도달한 근로자를 정년 이후에도 계속 고용하는 제도를 운영하는 사업주를 지원합니다.",
+    "slctCritCn": "지원금을 받고자 하는 사업주는 다음의 지원요건을 모두 충족하여야 합니다.\r1. 계속고용제도 시행일 이전 정년을 정하여 운영 중일 것\r2. 취업규칙, 단체협약 등 명시적인 노사 합의를 통해 다음 각 목의 어느 하나에 해당하는 계속고용제도를 운영 중일 것\r가. 정년의 1년 이상 연장\r나. 정년의 폐지\r다. 노사 합의로 정한 합리적 기준에 따라 결정된 자를 정년에 도달한 다음날로부터 6개월 이내에 1년 이상의 근로계약 체결하여 재고용\r3. 계속고용제도 시행일이 '22.7.1.이후부터 사업장 규모와 상관없이 60세 이상인 피보험자 수의 합이 100분의 30 이하일 것\r4. 2019년 1월 1일 이후에 계속고용제도를 도입·시행할 것",
+    "alwServCn": "계속 고용된 근로자 1인당 월 30만원씩 최대 3년간 총 1,080만원을 지원합니다.\r비수도권의 경우, '26년 1분기 지원대상부터 1인당 월 40만원씩 최대 3년간 총 1,440만원을 지원합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "1350",
+    "wlfareInfoOutlCn": "정년에 도달한 근로자를 정년 이후에도 계속 고용하는 제도를 운영하는 사업주에게 비용의 일부를 지원하여 고령자가 주된 일자리에서 계속 근로할 수 있도록 하는 사업입니다.",
+    "sprtCycNm": "분기",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "중장년, 노년",
+    "intrsThemaArray": "서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 고용노동부 고용센터에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 고용노동부에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 고용노동부에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 고용노동부에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 고용노동부에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1350",
+      "servSeDetailNm": "고용노동부"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.moel.go.kr",
+      "servSeDetailNm": "고용노동부"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.work24.go.kr",
+      "servSeDetailNm": "고용24"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "고용상 연령차별금지 및 고령자고용촉진에 관한 법률"
+     }
+    ]
+   }
+  },
+  "WLF00006246": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006246",
+    "servNm": "우수고등학교 해외유학 장학금(드림장학금)",
+    "jurMnofNm": "교육부 청년장학지원과",
+    "tgtrDtlCn": "국내 고교 2,3학년 재학(예정)자 중 해외대학 입학을 희망하는 저소득층(기초생활수급자, 차상위계층) 학생을 대상으로 지원합니다. * 단, 2년 이상 외국 학교에 재학하거나 거주한 자는 제외\r성적기준\r고교 재학 중 직전학기까지 전체학기 동안 이수한 과목 중 학년별 성적기준을 충족하는 과목들의 이수단위 합계가 24단위 이상(3학년) 또는 12단위 이상(2학년)\r학년별 성적기준: (고교3학년) 3등급 이내 또는 B 이상 / (고교2학년) 2등급 이내 또는 B이상\r영어과목의 경우 (고교3학년) 2등급 이내 또는 A 이상 / (고교2학년) 1등급 이내 또는 A이상",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "유학준비생(국내장학생)\r고교 2학년: 선발 후 익월부터 차년도 2월말까지 월 50만원 지원\r고교 3학년: 선발 후 익월부터 차년도 2월말까지 월 70만원 지원\r유학생(해외장학생)\r연간 최대 7만 USD(학비+체제비) 지원, 항공료는 별도\r * 체재비: 연간 최대 2만 USD까지 정액 지급(국가 및 도시 차등) * 재학 중 항공료 지원: 지원기간 중 총 1만 USD 이내에서 항공료 실비 지원",
+    "crtrYr": "2026",
+    "rprsCtadr": "1599-2000",
+    "wlfareInfoOutlCn": "학업에 대한 의지와 열정이 있는 저소득층 우수 고등학생에게 해외유학 기회를 제공하여 글로벌 인재로의 성장을 지원합니다.",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청소년, 청년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 한국장학재단 홈페이지에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단 홈페이지에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단 홈페이지에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단 홈페이지에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단 홈페이지에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1599-2000",
+      "servSeDetailNm": "한국장학재단 콜센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.kosaf.go.kr",
+      "servSeDetailNm": "한국장학재단"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "교육기본법"
+     }
+    ]
+   }
+  },
+  "WLF00006249": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006249",
+    "servNm": "해외취업 지원",
+    "jurMnofNm": "고용노동부 청년고용기획과",
+    "tgtrDtlCn": "[해외통합정보망(월드잡플러스)] 해외취업을 희망하는 청년\r[K-Move 스쿨] 대한민국 국민으로서 아래 요건에 해당하는 자\r&#9312; 34세 이하*로 해외취업에 결격사유가 없는 자\r (30% 범위 내에서 연령 초과하여 모집 가능) * 단, 군에 복무한 자에 대하여 1년 미만은 1세, 1년 이상 2년 미만은 2세, 2년 이상은 3세의 상한연령을 연장한다.\r&#9313; 구인업체가 요구한 채용조건(연령 등)에 부합하는 자\r&#9314; 최종 학교(대학교 이하) 졸업자 또는 최종학년인 자로 연수 종료 후 졸업 및 해외취업이 가능한 자\r[해외취업알선] 해외취업을 할 수 있는 합법적인 비자 발급이 가능한 자\r[해외취업정착금]\r&#9312; 신청연령기준 : 취업일 기준, 출생일을 산입하여 34세 이하인 자(단, 군경력 인정 시 최대 39세까지 가능)\r&#9313; 가구소득분위 기준 : 취업일 기준 본인, 부모, 배우자, 자녀의 합산소득이 '가구소득 3분위' 이하인 자가구원 전체의 건강보험료 합산액이 기준금액(2026년 기준 215,000원) 이하인 자\r&#9314; 이전에 정착지원금을 받은 적이 없는 자\r&#9315; 1차 지원금을 지급받은 자에 한하여 2차 지원금 신청이 가능하며, 1.2차 지원금을 지급받은 자에 한하여 3차 지원금 신청 가능\r&#9316; 취업인정기준을 충족하는 자(취업비자, 연봉 1,700만 원 이상, 단순노무직 제외 등)\r[해외일경험지원사업(WELL)] 대한민국 국적을 가진 만15세 이상 만34세 이하인 자로 해외일경험에 결격 사유가 없는 자 (군필자의 경우 의무복무기간에 비례하여 적용, 최대 만39세까지 가능)\r미취업자(단, 주 30시간 미만 일자리에 근무하는 자는 미취업자로 간주)\r해외 일경험에 필요한 언어능력을 갖춘 자로 참여기업 또는 운영기관 등의 선발기준에 부합한 자\r해외 일경험에 필요한 합법적인 비자발급이 가능한 자\r공단지원사업 &lsquo;참여청년 중복참여 제한&rsquo;에 해당하지 않는 자\r[국내재취업지원]\r&#9312; 공단 해외취업지원사업 참여자(해외일경험지원사업(WELL), 해외취업연수사업(K-Move스쿨), 해외취업알선 등)\r&#9313; 해외취업․연수․인턴십․창업 등 해외경험자(교육부, KOICA, KOTRA 등 타 사업 포함)\r&#9314; 해외진출 예정자(정부지원 해외진출사업을 통해 출국이 예정된 자)\r※ 참여 제한요건 : 34세 이하인 자(단, 군경력 인정 시 최대 39세까지 가능)",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "[해외통합정보망(월드잡플러스)] 해외취업을 희망하는 청년들에게 해외일자리 정보, 해외 생활정보, 취업비자 등 다양한 해외취업 정보제공, 정부지원사업 안내 등을 통해 해외취업활성화 도모\r[K-Move 스쿨] 교육비 등을 포함하여 1인당 최대 1,350만 원(운영기관 지급)※ 1인당 최대 트랙Ⅰ(300시간 이상) 800만원, 트랙 Ⅱ(800시간 이상) 최대 1,350만원, 新정해진대학(600시간 이상) 최대 1,000만 원 한도 지원\r[해외취업알선] 해외취업 온·오프라인 상담서비스, 해외취업 아카데미, 해외취업 전략설명회 등 해외취업 상담 및 지원\r[해외취업정착금] 1인당 최대 500만 원 지급※ 취업 기간에 따라 3회 분할지급(취업 후 1개월, 6개월, 12개월 후)\r[해외 K-move 센터] 해외 코트라 무역관을 활용하여 해외 양질의 일자리 발굴 및 취업알선, 헬프데스크 운영을 통한 취업자 사후관리 및 애로 사항 해소 지원, 현지 취업 박람회 개최를 통해 취업 지원\r[해외일경험지원사업(WELL)] 청년들에게 해외 일경험을 제공하여 글로벌 역량을 강화할 수 있도록 지원※국가별 지원금 상이\r[국내재취업지원]\r(글로벌 커리어 리턴업 프로그램) 국내 복귀(예정)자의 국내 재취업 역량 강화를 위한 &lsquo;핵심 세미나, 전문가 컨설팅, 실전 모의면접&rsquo; 등 전문적‧체계적 프로그램 운영\r(글로벌 커리어 리스타트 잡페어) 국내 구인기업과 구직자와의 만남의 장 제공으로 국내 복귀자의 국내 재취업 지원",
+    "crtrYr": "2026",
+    "rprsCtadr": "1644-8000",
+    "wlfareInfoOutlCn": "해외 취업을 희망하는 청년을 대상으로 구인기업 맞춤 교육 제공 및 양질의 해외 취업 일자리 연계를 지원합니다.",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "프로그램/서비스(서비스), 현금지급",
+    "lifeArray": "청년",
+    "intrsThemaArray": "일자리, 서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 한국산업인력공단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국산업인력공단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국산업인력공단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국산업인력공단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국산업인력공단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1644-8000",
+      "servSeDetailNm": "한국산업인력공단"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.worldjob.or.kr",
+      "servSeDetailNm": "월드잡플러스"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "직업안정법"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "청년고용촉진 특별법"
+     }
+    ]
+   }
+  },
+  "WLF00006254": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006254",
+    "servNm": "예술체육 비전장학금",
+    "jurMnofNm": "교육부 청년장학지원과",
+    "tgtrDtlCn": "대한민국 국적 소지자로서 사업 참여대학의 예술 및 체육계열 학과(부) 재학생을 대상으로 지원합니다.\r학업성적 및 학생역량을 고려하여 대학이 자체 선발하되, 경제적 수준이 낮을수록 가점 부여\r전공 탐색 유형(대학생 1학년): 경제적 수준, 학업성적, 전공 분야 우수성, 성장가능성 등을 평가할 수 있도록 대학 자체선발기준 수립\r전공 확립 유형(대학생 3학년): 학업성적(60%) + 경제적 수준 및 학생역량(40%) 비중으로 대학 자체선발기준을 수립하되, 기본자격 요건*(성적 및 이수학점 기준) 충족 필요 * 기본자격 요건: 직전학기까지의 총 평균성적이 백분위 90점 이상 또는 평점 3.6이상/4.5만점(3.4이상/4.3만점), 취득 이수학점이 소속 대학 졸업이수학점의 40% 이상",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "전공탐색 유형 지원 내용\r지원대상: 사업 참여 대학의 인문사회계열 학과(부) 1학년 재학생\r지원금액: I유형: 등록금(전액), 생활비 학기당 250만원, II유형: 등록금(전액) ※ 기초생활보장 수급자는 생활비 학기당 250만 원 추가 지원\r지원기간: 최대 4년(정규 8학기)\r전공확립 유형 지원 내용\r지원대상: 사업 참여 대학의 인문사회계열 학과(부) 3학년 재학생\r지원금액: I유형: 등록금(전액), 생활비 학기당 250만원, II유형: 등록금(전액) ※ 기초생활보장 수급자는 생활비 학기당 250만 원 추가 지원\r지원기간: 최대 2년(정규 4학기)",
+    "crtrYr": "2026",
+    "rprsCtadr": "1599-2290",
+    "wlfareInfoOutlCn": "전공분야별로 재능과 소질을 개발하여 예술 및 체육분야를 선도할 수 있는 인재로 육성을 도모합니다.",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청년",
+    "intrsThemaArray": "서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 한국장학재단 홈페이지에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단 홈페이지에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단 홈페이지에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단 홈페이지에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단 홈페이지에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1599-2290",
+      "servSeDetailNm": "한국장학재단"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.kosaf.go.kr",
+      "servSeDetailNm": "한국장학재단"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "교육기본법"
+     }
+    ]
+   }
+  },
+  "WLF00006255": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006255",
+    "servNm": "생계유지곤란자 병역감면",
+    "jurMnofNm": "병무청 병역공개과",
+    "tgtrDtlCn": "신청대상자는 아래와 같습니다. \r현역병 입영통지된 사람과 현역병으로 복무중인 사람(상근예비역 포함) \r보충역(사회복무요원 소집대상자, 사회복무요원 등), 기타 이 법에 의하여 보충역에 편입된 사람 \r대체복무요원 소집통지된 사람과 대체복무요원으로 복무중인 사람",
+    "slctCritCn": "2026년도 생계곤란 병역감면 처리기준은 아래와 같습니다.\r부양비 기준: 부양능력을 초과하는 피부양자 기준\r남성 부양의무자 1명에 피부양자 3명 이상\r여성 부양의무자 1명에 피부양자 2명 이상\r피부양자만 있는 경우\r연령기준\r부양의무자 19~59세\r피부양자 19세미만\r65세 이상, 자활가능자 60세~64\r재산액 : 2026년 재산액 기준(9,856만원 이하)\r월 수입액 : 중위소득 40%(4인 기준 2,597,895원)",
+    "alwServCn": "병역감면(전시근로역) 또는 소집면제(소집해제) 처분",
+    "crtrYr": "2026",
+    "rprsCtadr": "1588-9090",
+    "wlfareInfoOutlCn": "본인이 아니면 가족의 생계를 유지할 수 없는 사람에 대하여 가족의 부양비, 재산액, 월수입액이 법령에서 규정된 기준에 모두 해당되는 경우 병역감면하는 제도입니다.",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "감면",
+    "lifeArray": "청년",
+    "intrsThemaArray": "서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 병무청에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 병무청에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 병무청에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 병무청에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 병무청에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 병무청에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1588-9090",
+      "servSeDetailNm": "병무청"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.mma.go.kr",
+      "servSeDetailNm": "병무청"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "병역법"
+     }
+    ]
+   }
+  },
+  "WLF00006266": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006266",
+    "servNm": "청년미래적금",
+    "jurMnofNm": "금융위원회 청년정책과",
+    "tgtrDtlCn": "아래 가입요건을 모두 충족하는 대한민국 거주 청년을 지원합니다.\r1. 나이요건 : 신규 가입일 기준 만 19세 ~ 34세 이하인 청년 (병역이행기간 최대 6년 추가 인정)\r2. 소득요건\r(일반형) 개인소득 7,500만원 이하 또는 연매출 3억원 이하 소상공인 중 가구 중위소득 200% 이하인 자\r(우대형) 개인소득 3,600만원 이하 중소기업 재직자 또는 연매출 1억원 이하 영세 소상공인 중 가구 중위소득 150% 이하인 자\r단, 비과세소득만 있는 경우는 제외하나, 육아휴직급여(육아휴직수당 포함) 또는 군장병급여만 있는 경우는 가입요건 소득에 포함\r일반형 소득요건 충족하는 중소기업 취업자는 우대형으로 분류\r3.  금융소득요건\r가입일이 속한 과세기간의 직전 3개 과세기간 중 1회 이상 금융소득종합과세대상*에 해당하지 않는 자\r* 이자소득 및 배당소득이 2천만원을 초과하는 자\r직전과세기간의 소득이 확정되기 이전에는 전전년도의 소득을 기준으로 산정함\r국세청의 소득확인증명서를 통해 소득확인이 이루어짐",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "은행이자에 더해 납입액의 일정비율로 정부기여금 지원 및 이자소득 비과세 혜택 제공",
+    "crtrYr": "2026",
+    "rprsCtadr": "1397",
+    "wlfareInfoOutlCn": "청년의 중장기 자산형성 지원을 위한 정책형 금융상품으로, 만기 3년 동안 매월 50만원 한도 내에서 자유롭게 납입 가능한 정부지원형 적금 상품입니다. 2026년 6월 예정",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "기타",
+    "lifeArray": "청년",
+    "intrsThemaArray": "생활지원, 서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 취급기관 모집 중에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 서민금융진흥원에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 서민금융진흥원에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 서민금융진흥원에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 서민금융진흥원에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1397(내선 3번)",
+      "servSeDetailNm": "서민금융진흥원"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://www.kinfa.or.kr",
+      "servSeDetailNm": "서민금융진흥원"
+     },
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://www.fsc.go.kr",
+      "servSeDetailNm": "금융위원회"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "조세특례제한법"
+     }
+    ]
+   }
+  },
+  "WLF00006270": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006270",
+    "servNm": "중소기업 취업연계 장학사업 (희망사다리 I유형)",
+    "jurMnofNm": "교육부 청년장학지원과",
+    "tgtrDtlCn": "대한민국 국적자로 선발 학기 기준으로 사업 참여대학*에 재학 중인 자(대학 3학년 이상, 전문대 2학년 이상) * (사업 참여대학) 사업 참여 가능 대학** 중 중소기업 취업연계 장학사업에 참여 중인 대학** (사업 참여 가능 대학) 「고등교육법」 제2조 제1호(대학), 제2호(산업대학), 제4호(전문대학)에 해당하는 대학․산업대학․전문대학 및 특별법에 따라 설립된 대학 중 국립대법인, 과학기술원, 전통문화대, 한국농수산대, 한국에너지공과대학\r선발기준\r(신규 장학생) 학생 성적과 중소기업 취.창업 의지를 평가하여 대학별로 장학생을 추천하고 재단 심사 후 최종 선발\r동점자에 대한 처리기준은 대학 별도 기준*에 포함하여 마련* 단, 사업 취지를 고려하여 소득 수준은 사용 불가(저소득층 우대만 인정 가능)",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "등록금 전액, 취창업지원금 200만원(학기별)을 지원합니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "1800-0499",
+    "wlfareInfoOutlCn": "중소․중견기업 취업 및 창업을 희망하는 대학생에게 장학금을 지원합니다.",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "기타",
+    "lifeArray": "청년",
+    "intrsThemaArray": "일자리, 교육",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 한국장학재단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 한국장학재단에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1800-0499",
+      "servSeDetailNm": "희망사다리 사업 전문 상담센터(한국장학재단)"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.kosaf.go.kr",
+      "servSeDetailNm": "한국장학재단"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "교육기본법"
+     }
+    ]
+   }
+  },
+  "WLF00006286": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006286",
+    "servNm": "고졸 후학습자 장학사업(희망사다리Ⅱ유형)",
+    "jurMnofNm": "교육부 청년장학지원과",
+    "tgtrDtlCn": "(지원 대상) 대한민국 국적자로 최종 학력이 고졸이며, 성적 및 재직요건을 충족한 자\r최종 학력은 재단 보유 졸업자 데이터, 국가평생교육진흥원 학점은행제 데이터, 대학이 제공하는 입학유형을 기준으로 함\r직전 학기 성적이 100점 만점의 70점 이상인 재학생\r전문학사 취득자가 전공 심화 과정 및 4년제 대학에 신·편입하는 경우 별도 조건을 적용하여 예외적으로 지원 가능\r[고졸 후학습자 장학사업 대상 대학]\r「고등교육법」 제2조 제1호(대학), 제2호(산업대학), 제4호(전문대학), 제5호(원격대)에 해당하는 대학\r특별법에 따라 설립된 대학 중 국립대법인, 과학기술원, 전통문화대, 한국농수산대, 한국에너지공과대학\r* 단, 대학기본역량진단평가 결과 재정지원 제한 Ⅱ유형 대학은 지원 제한",
+    "slctCritCn": "지원대상의 상세 기준은 아래와 같습니다.\r1. 연령(30점) : 청년 30점(34세 이하), 비청년 20점(35세), 19점(36세) &hellip; 1점(54세 이상)\r2. 재직기관(40점) : 중소·중견기업 40점, 비영리기관 20점, 대기업 10점\r3. 출신고교(25점) : 직업계고 25점, 위탁교육과정 수료 20점, 일반고 등 15점, 기학사(전문학사학위 보유자) 10점\r4. 기업 재직기간(5점) : 6년 이상 5점, 5년 이상 4점, 4년 이상 3점, 3년 이상 2점, 2년 이상 1점, 2년 미만 0점",
+    "alwServCn": "현 재직기업 유형 및 규모에 따라 등록금 차등 지원\r중소, 중견 기업 재직자 : 등록금 전액 지원\r대기업, 비영리기관(비영리법인 및 비사업자) 재직자 : 등록금 50% 지원\r신규장학생으로 선발된 겨우 향후 별도 신청 없이 계속 장학생으로 심사 진행되며, 계속 장학생 요건 충족 시 등록금 지원\r등록금 고지서 상 우선감면 또는 후 지급됩니다.",
+    "crtrYr": "2026",
+    "rprsCtadr": "1599-2000",
+    "wlfareInfoOutlCn": "고졸 졸업 후 대학 진학 일변도로 인한 과잉 학력 및 청년 일자리의 구조적 문제 해소를 위한 선취업 후학습 활성화를 도모합니다.",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "기타",
+    "lifeArray": "청년",
+    "intrsThemaArray": "교육",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 한국장학재단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 한국장학재단에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1599-2000",
+      "servSeDetailNm": "한국장학재단 고객센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.kosaf.go.kr",
+      "servSeDetailNm": "한국장학재단 고객센터"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "교육기본법"
+     }
+    ]
+   }
+  },
+  "WLF00006291": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006291",
+    "servNm": "요실금 치료지원 사업",
+    "jurMnofNm": "보건복지부 노인건강과",
+    "tgtrDtlCn": "연령기준 : 만 60세 이상인 자\r진단기준 : 의료기관에서 요실금으로 진단(주·부상병으로 아래 상병코드 중 하나 이상 포함)을 받고 의료비를 지출한 자 R32 상세불명의 요실금, N394 기타 명시된 요실금, N3941 혼합성 요실금, N393 스트레스(복압성) 요실금, N3940 절박성 요실금, N3948 기타 명시된 요실금(범람 요실금, 반사성 요실금, 전체 요실금)\r소득수준 :「국민기초생활보장법」에 따른 수급자 또는 차상위계층, 「한부모가족지원법」에 따른 지원대상자\r※차상위계층은 &#9312; 차상위계층 건강보험 본인부담 경감, &#9313; 차상위 장애(아동) 수당, &#9314; 차상위 장애인 연금, &#9315; 차상위 자활근로, &#9316; 차상위계층 자격 확인을 통해 인정 ※확인방법 : 지방자치단체(시･군･구) 및 사회보장정보시스템을 통한 자격 확인 또는 차상위계층 자격결정 통보문/확인서 등",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "지원 대상자는 요실금 치료 후 우선 의료기관에 의료비를 납부하고, 처방전·영수증·진료비 상세내역서 등 의료비 청구를 위해 필요한 구비서류 발급 요청\r청구된 의료비 중 지원 범위에 해당하는 금액을 확인하여 신청한 계좌로 의료비 지급\r검사비, 약제비, 물리치료비, 수술비 등 요실금 치료 관련 의료비 본인부담금을 연 100만원 범위 내에서 실비 지원 ※ 예산 소진 시 조기 마감될 수 있음\r단, 1회 시술·수술의 본인부담금이 100만원을 초과하는 경우* 예외적으로 연 200만원까지 지원 가능 * 인공요도괄약근수술(R3567, R3568, R3566), 천수신경조절술(SY625, SY626) 등",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "요실금 진단을 받은 저소득 노인 등을 대상으로 요실금 치료에 필요한 비용 지원을 통해 노인의 삶의 질을 개선하고자 합니다.",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "노년",
+    "trgterIndvdlArray": "저소득, 한부모·조손",
+    "intrsThemaArray": "신체건강, 서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 관할 시군구 보건소에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 관할 시군구 보건소에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 관할 시군구 보건소에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 관할 시군구 보건소에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 관할 시군구 보건소에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 관할 시군구 보건소에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지부 상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.mohw.go.kr",
+      "servSeDetailNm": "보건복지부"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260430UUWBM2121230189069345&atcflSn=1",
+      "servSeDetailNm": "2026년 요실금 치료지원 사업 안내(안).hwpx"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "노인복지법"
+     }
+    ]
+   }
+  },
+  "WLF00006301": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006301",
+    "servNm": "위기청년(가족돌봄, 고립은둔) 전담 지원사업",
+    "jurMnofNm": "보건복지부 청년정책팀",
+    "tgtrDtlCn": "가족돌봄청(소)년(13세~34세)으로, 가족돌봄청년 세부선정 기준은 아래와 같습니다.\r \r&#9312;돌봄대상가족이 있을 것(고령,장애,질병,중증수술 등)\r&#9313;돌봄대상가족과 도움필요 아동ㆍ청년 외 35세 이상 다른 가족 구성원이 없을 것 (35세 이상 가족 구성원이 거주불명, 국외체류, 장애 등으로 실질적으로 돌봄을 수행할 수 없는 상황에 있는 경우 예외)\r&#9314;돌봄대상가족과 도움필요 아동ㆍ청년의 「주민등록법」상 주소지가 일치할 것(주소지가 다르더라도 실질적 돌봄을 유지하는 경우 예외)\r고립은둔청년(19세~34세)으로,  세부 선정기준은 아래와 같습니다.\r고립청년: 사회활동이 현저히 줄어들고(외부 외출 제한적), 위급 시 도움을 요청할 수 있는 사적·인적 지지체계가 부재한 청년\r은둔청년: 사회활동이 사실상 없으며, 물리적으로 방 또는 집 등 제한된 공간에서 나오지 않아 인적 관계망이 완전히 단절된 청년.  * 소득·재산 기준: 사례관리 선정 단계에서는 소득 및 재산 조사를 별도로 수행하지 않음 (단, 자기돌봄비 특별지급 등 세부 급여 항목에 한해 중위소득 기준 적용).",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "자기계발, 건강관리 및 신체적/정신적 회복 등 지원대상자의 미래준비에 필요한 비용을 결제할 수 있도록 자기돌봄비 200만원 1회 지급",
+    "crtrYr": "2026",
+    "rprsCtadr": "129",
+    "wlfareInfoOutlCn": "청년들에게 공정한 출발 기회 제공하고, 위기청년 조기 발굴 및 회복과 자립을 지원합니다.",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "기타",
+    "lifeArray": "청소년, 청년",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 인천청년미래센터에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 충북청년미래센터에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 울산청년미래센터에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 전북청년미래센터에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 전북청년미래센터에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 울산청년미래센터에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 충북청년미래센터에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 인천청년미래센터에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 인천청년미래센터에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 충북청년미래센터에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 울산청년미래센터에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 전북청년미래센터에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 인천청년미래센터에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 충북청년미래센터에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 울산청년미래센터에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 전북청년미래센터에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 인천청년미래센터에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 충북청년미래센터에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 울산청년미래센터에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 전북청년미래센터에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "129",
+      "servSeDetailNm": "보건복지상담센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.mohw2030.co.kr",
+      "servSeDetailNm": "청년ON"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "보조금 관리에 관한 법률"
+     },
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "가족돌봄 등 위기아동ㆍ청년 지원에 관한 법률"
+     }
+    ]
+   }
+  },
+  "WLF00006303": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006303",
+    "servNm": "치매안심재산관리서비스 시범사업",
+    "jurMnofNm": "보건복지부 노인건강과",
+    "tgtrDtlCn": "치매환자, 경도인지장애진단자 등 재산관리 위험이 있거나 위험이 예상되는 자로 기초연금수급권자를 대상으로 지원합니다.",
+    "slctCritCn": "시범사업 대상자는 치매환자, 경도인지장애 진단자 등 재산관리 위험이 있거나 위험이 예상되는 자로 기초연금 수급권자(65세 이상)으로,\r치매, 경도인지장애 진단자가 아니어도 경제적 학대 판정 또는 의심되는 경우 포함\r기초연금 수급권자 아니라도 65세 미만 조기 발병 치매환자 중 기초생활수급자‧차상위계층 등 저소득층은 대상에 포함\r서비스 이용자는 이용료 부담이 원칙이나 시범사업 기간에 한해 면제하고,기초연금수급권자가 아닌 자가 서비스를 희망하는 경우 비용 부담(연0.5%)** 조기발병(65세 이하) 치매이면서 저소득층(기초생활수급자, 차상위)라면 예외적 지원(무료)",
+    "alwServCn": "치매안심재산관리서비스 계약서에 기재된 시점부터 위탁재산 배분을 시작하며, 배분금액 및 주기 등은 계약전 작성한 개인별 재정지원계획서에 따릅니다.\r배분금 종류는 &lsquo;통상지출&rsquo;과 &lsquo;특별지출&rsquo;로 구분\r➊ (통상지출) 개인별 재정지원계획서에 반영되어 있는 지출 항목으로, 개인별 재정지원계획서에 기재된대로 처리\r➋ (특별지출) 개인별 재정지원계획 수립 시 예측하지 못했던 지출항목으로 의료비, 간병비 등이 있을 수 있음 - (배분방법) 수익자의 신청(증빙서류)*에 따라 처리하며, 안건별로 치매안심재산관리위원회의 사전심의 또는 사후보고를 거침",
+    "crtrYr": "2026",
+    "rprsCtadr": "1355",
+    "wlfareInfoOutlCn": "치매환자를 사기, 갈취 등 경제적 피해로부터 예방하고, 욕구필요에 맞는 재정배분을 통해 안전한 노후를 보장합니다.",
+    "sprtCycNm": "월",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "중장년, 노년",
+    "trgterIndvdlArray": "저소득",
+    "intrsThemaArray": "신체건강, 서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 국민연금공단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민연금공단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민연금공단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 국민연금공단에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민연금공단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 국민연금공단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1355",
+      "servSeDetailNm": "국민연금공단"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1899-9988",
+      "servSeDetailNm": "치매안심센터"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.nps.or.kr",
+      "servSeDetailNm": "국민연금공단"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260522UUWBM0722150193055521&atcflSn=1",
+      "servSeDetailNm": "2026년 치매안심 재산관리서비스 시범사업 사업안내.hwpx"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "사회보장급여의 이용ㆍ제공 및 수급권자 발굴에 관한 법률"
+     }
+    ]
+   }
+  },
+  "WLF00006305": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006305",
+    "servNm": "고졸자 후속관리 지원모델 개발사업",
+    "jurMnofNm": "교육부 직업교육정책과",
+    "tgtrDtlCn": "진로미결정 직업계고 졸업생을 대상으로 지원합니다.",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "미취업 직업계고 졸업생 진로상담 및 취업 지원(일자리 취업정보 제공, 교육훈련, 취업컨설팅 등)",
+    "crtrYr": "2026",
+    "rprsCtadr": "1599-2000",
+    "wlfareInfoOutlCn": "미취업 또는 군 전역후 취업을 희망하는 직업계고 졸업생을 대상으로 거점학교에서 취업지원 서비스를 제공할 수 있도록 지원합니다.",
+    "sprtCycNm": "수시",
+    "srvPvsnNm": "기타",
+    "lifeArray": "청년",
+    "intrsThemaArray": "일자리, 교육",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 직업계고 지역 거점학교 30개교 에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지역별 직업계고 거점학교 에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 해당없음에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지역별 직업계고 거점학교 에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 지역별 직업계고 거점학교 에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1599-2000",
+      "servSeDetailNm": "한국장학재단"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "https://www.kosaf.go.kr",
+      "servSeDetailNm": "한국장학재단"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260608TTWAT1630360011701924&atcflSn=1",
+      "servSeDetailNm": "2026년 고졸자후속관리지원 모델 개발 사업_시행계획_배포용.hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "청년고용촉진 특별법"
+     }
+    ]
+   }
+  },
+  "WLF00006316": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006316",
+    "servNm": "전문기술인재장학금",
+    "jurMnofNm": "교육부 전문대학지원과",
+    "tgtrDtlCn": "고등교육법 제2조 제4호에 해당하는 전문대학, 사업 참여대학 재학생 중 취업 역량 개발 노력과 성취가 우수한 학생을 대상으로 지원합니다.",
+    "slctCritCn": "직전 학기 12학점 이상 이수하고, 직전 학기까지 총평균성적이 백분위 점수 80점이상인 자(1학년은 취업역량 개발 계획, 학업성적 등으로 평가)",
+    "alwServCn": "지원금액\rⅠ유형: 등록금(수업료) 및 생활비 학기당 250만 원 지원(400명 내외)\rⅡ유형: 등록금(수업료) 지원(740명 내외) ※ 등록금 일부를 지원받는 국가유공자, 보훈대상자, 탈북대학생 등의 경우 학생부담분만 지원\r지원기간\r(지원기간) 연 단위로 선발하여 지원(연1회 선발을 통해 당해연도 1년(1~2개 학기) 지원)\r(지원한도) 소속 대학의 학제 및 정규학기를 기준으로 학생별 최대 지원 가능 횟수 범위 내에서 지원 가능",
+    "crtrYr": "2026",
+    "rprsCtadr": "1599-2000",
+    "wlfareInfoOutlCn": "취업역량 개발노력이 우수한 전문대 학생이 안정적으로 학업 및 자기개발에 정진할 수 있도록 지원합니다.",
+    "sprtCycNm": "반기",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청년",
+    "intrsThemaArray": "교육, 서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 한국장학재단에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 한국장학재단에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "1599-2000",
+      "servSeDetailNm": "한국장학재단"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.kosaf.go.kr",
+      "servSeDetailNm": "한국장학재단"
+     }
+    ],
+    "basfrmList": [
+     {
+      "servSeCode": "040",
+      "servSeDetailLink": "https://bokjiro.go.kr/ssis-tbu/CmmFileUtil/getDownload.do?atcflId=20260515UUWBM1434410191670772&atcflSn=1",
+      "servSeDetailNm": "붙임1. 2026년도 전문기술인재 장학사업 시행계획(안).hwp"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "교육기본법"
+     }
+    ]
+   }
+  },
+  "WLF00006318": {
+   "fetchedOn": "2026-12-22",
+   "detail": {
+    "servId": "WLF00006318",
+    "servNm": "경계선지능청년지원 사업",
+    "jurMnofNm": "고용노동부 장애인고용과",
+    "tgtrDtlCn": "경계선 지능(IQ 71~84) 청년(18~39세)을 지원합니다.",
+    "slctCritCn": "지원대상의 내용을 참고해주시기 바랍니다.",
+    "alwServCn": "경계선 지능 청년을 위한 각종 상담\r경계선 지능 청년을 위한 기초 소양 및 구직 기술 습득 프로그램 운영\r(취업희망 시) 국민취업지원제도, 청년 일경험 지원사업 등 연계",
+    "crtrYr": "2026",
+    "rprsCtadr": "1350",
+    "wlfareInfoOutlCn": "경계선 지능인 청년의 특성·욕구를 고려한 맞춤형 취업 프로그램 제공하여 직업역량 강화 및 노동을 통한 자립을 지원합니다.",
+    "sprtCycNm": "1회성",
+    "srvPvsnNm": "현금지급",
+    "lifeArray": "청년",
+    "intrsThemaArray": "서민금융",
+    "applmetList": [
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "거주지 읍/면/동 주민센터, 공모 선정된 지자체(선정 여부, 고용노동부 홈페이지 참조)에서 ‘서비스 신청’",
+      "servSeDetailNm": "신청기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 공모 선정된 지자체(선정 여부, 고용노동부 홈페이지 참조)에서 조사 및 심사",
+      "servSeDetailNm": "조사기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 공모 선정된 지자체(선정 여부, 고용노동부 홈페이지 참조)에서 보장 결정",
+      "servSeDetailNm": "결정기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "이의가 있을 경우, 담당 시/군/구청 또는 공모 선정된 지자체(선정 여부, 고용노동부 홈페이지 참조)에 이의 신청 접수",
+      "servSeDetailNm": "이의신청접수기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 공모 선정된 지자체(선정 여부, 고용노동부 홈페이지 참조)에서 대상자에게 서비스 제공",
+      "servSeDetailNm": "지급기관연락처목록"
+     },
+     {
+      "servSeCode": "070",
+      "servSeDetailLink": "담당 시/군/구청 또는 공모 선정된 지자체(선정 여부, 고용노동부 홈페이지 참조)에서 서비스 제공 이후 대상자의 상황 관리",
+      "servSeDetailNm": "사후관리기관목록"
+     }
+    ],
+    "inqplCtadrList": [
+     {
+      "servSeCode": "010",
+      "servSeDetailNm": "고용노동부"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "02-2133-3972",
+      "servSeDetailNm": "서울특별시 평생교육과"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "051-888-3145",
+      "servSeDetailNm": "부산광역시 복지정책과"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "042-270-0862",
+      "servSeDetailNm": "대전광역시 교육도서관과"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "031-8045-6012",
+      "servSeDetailNm": "안양시 평생학습과"
+     },
+     {
+      "servSeCode": "010",
+      "servSeDetailLink": "031-8024-2727",
+      "servSeDetailNm": "평택시 평생학습과"
+     }
+    ],
+    "inqplHmpgReldList": [
+     {
+      "servSeCode": "020",
+      "servSeDetailLink": "www.moel.go.kr",
+      "servSeDetailNm": "고용노동부"
+     }
+    ],
+    "baslawList": [
+     {
+      "servSeCode": "030",
+      "servSeDetailNm": "고용정책 기본법"
+     }
+    ]
+   }
+  }
+ }
+}
