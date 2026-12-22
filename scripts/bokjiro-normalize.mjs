@@ -2,7 +2,7 @@
 // 목록(LcgvWelfarelist)과 상세(LcgvWelfaredetailed) 응답을 합쳐서 씁니다.
 // 글자 정리 규칙(가운뎃점은 쉼표로, HTML 기호는 안전한 글자로)은 온통청년, 정부24 변환기와 같습니다.
 
-import { tidy, text, blank, cut, lines, url } from './ontong-normalize.mjs';
+import { tidy, text, blank, cut, lines, url, addFull, allLines } from './ontong-normalize.mjs';
 import { amountText, methodText, GU } from './gov24-normalize.mjs';
 import { asList } from './xml-lite.mjs';
 
@@ -79,7 +79,8 @@ export function normalizeService(r, { detail = null, aud = '어르신', today = 
 
   const gu = GU.includes(tidy(pick('sggNm'))) ? tidy(pick('sggNm')) : '';
   const desc = text(pick('servDgst'));
-  const amount = won(amountText(lines(split(d.alwServCn)), desc) || desc);
+  const supportLines = lines(split(d.alwServCn));
+  const amount = won(amountText(supportLines, desc) || desc);
   const target = lines(split(d.sprtTrgtCn)).map(won);
   const cond = [gu ? `대전 ${gu} 거주` : '대전 거주', ...target].join(', ');
 
@@ -157,6 +158,7 @@ export function normalizeService(r, { detail = null, aud = '어르신', today = 
   const links = [[applyUrl, '신청 페이지'], [homepage, '관련 홈페이지']].filter(([u], i, a) => u && u !== p.source && a.findIndex(([v]) => v === u) === i);
   if (links[0]) { p.source2 = links[0][0]; p.source2Label = links[0][1]; }
   if (links[1]) { p.source3 = links[1][0]; p.source3Label = links[1][1]; }
+  addFull(p, { amount: allLines(supportLines.map(won), amount), condition: cond, extra: extra.join('. '), method });
   return p;
 }
 

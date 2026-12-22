@@ -2,7 +2,7 @@
 // 목록(NationalWelfarelistV001)과 상세(NationalWelfaredetailedV001) 응답을 합쳐서 씁니다.
 // 전국 공통 서비스라서 대전 시민도 받을 수 있습니다. 글자 정리 규칙(가운뎃점은 쉼표로 등)은 다른 변환기와 같습니다.
 
-import { tidy, text, blank, cut, lines, url } from './ontong-normalize.mjs';
+import { tidy, text, blank, cut, lines, url, addFull, allLines } from './ontong-normalize.mjs';
 import { amountText, methodText } from './gov24-normalize.mjs';
 import { split, won, linkNote, category as themeCategory, CYCLE, VETERAN, names } from './bokjiro-normalize.mjs';
 import { asList } from './xml-lite.mjs';
@@ -148,5 +148,6 @@ export function normalizeNational(r0, { detail = null, aud = '어르신', life =
   const links = [[applyUrl, '신청 페이지'], [homepage, '관련 홈페이지']].filter(([u], i, a) => u && u !== p.source && a.findIndex(([v]) => v === u) === i);
   if (links[0]) { p.source2 = links[0][0]; p.source2Label = links[0][1]; }
   if (links[1]) { p.source3 = links[1][0]; p.source3Label = links[1][1]; }
+  addFull(p, { amount: allLines(support.map(won), amount), condition: cond, extra: extra.join('. '), method });
   return p;
 }

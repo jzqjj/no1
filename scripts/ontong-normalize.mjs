@@ -198,19 +198,23 @@ export function normalize(r, { today = new Date(), planTasks = null, verifiedOn 
   const whoFull = who && !oper && dept && area ? area + ' ' + who : who;
   const methodFallback = apply ? '온라인 신청 (아래 ‘신청 페이지’ 링크)' : whoFull ? whoFull + '에 문의' : '';
 
+  const amountLine = support[0] || descLines[0] || otherSupport[0] || '공고문에서 지원 내용 확인';
+  const condText = cond.join(', ') || '공고문에서 신청 자격 확인', extraText = extra.join('. ');
+  const methodFull = methodLine(r.plcyAplyMthdCn) || methodFallback;
+
   const p = {
     id: 'ontong-' + no,
     name,
     type: category(r),
     aud: '청년',
     min, max,
-    amount: cut(support[0] || descLines[0] || otherSupport[0] || '공고문에서 지원 내용 확인', 60),
+    amount: cut(amountLine, 60),
     desc: cut(descLines[0] || support[0] || '', 90),
-    condition: cut(cond.join(', ') || '공고문에서 신청 자격 확인', 300),
-    extra: cut(extra.join('. '), 400),
+    condition: cut(condText, 300),
+    extra: cut(extraText, 400),
     docs,
     start, deadline, period,
-    method: cut(methodLine(r.plcyAplyMthdCn) || methodFallback, 90),
+    method: cut(methodFull, 90),
     status,
     source: DETAIL_URL + no,
     sourceLabel: '온통청년',
@@ -234,6 +238,7 @@ export function normalize(r, { today = new Date(), planTasks = null, verifiedOn 
   if (district) p.district = district;
   if (apply) { p.source2 = apply; p.source2Label = '신청 페이지'; }
   if (ref1 && ref1 !== apply) { p.source3 = ref1; p.source3Label = '참고 사이트'; }
+  addFull(p, { amount: allLines(allSupport, amountLine), condition: condText, extra: extraText, method: methodFull });
   return p;
 }
 
@@ -256,4 +261,15 @@ export function keep(p, today = new Date()) {
 }
 
 // 정부24 어르신 정책 변환기(gov24-normalize.mjs)도 같은 글자 정리 규칙을 씀
+// 상세 화면용 전체 글: 카드에는 짧게 자른 글(지원 내용 60자 등)을 쓰고, 잘렸거나 지원 내용이 여러 줄이면 원래 글 전체를 full에 따로 담음.
+// 화면(app.js)은 상세 화면에서 full이 있으면 full을 씀 (줄바꿈은 줄을 나눠 보여 줌).
+export function addFull(p, all) {
+  const f = {};
+  for (const [k, v] of Object.entries(all)) { const t = typeof v === 'string' ? v.trim() : ''; if (t && t !== p[k]) f[k] = t; }
+  if (Object.keys(f).length) p.full = f;
+  return p;
+}
+// 지원 내용 전체: 고른 줄이 지원 내용 글 안에 있으면 모든 줄을, 아니면(정책 설명 등에서 고른 경우) 고른 줄을 자르지 않고 씀
+export const allLines = (ls, chosen) => (chosen && ls.some(l => l.includes(chosen)) ? ls.join('\n') : chosen || '');
+
 export { text, blank, cut, lines, methodLine, ymd, dot, url };

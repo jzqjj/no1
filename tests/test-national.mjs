@@ -47,4 +47,12 @@ const e = normalizeNational({ servId: 'WLF00000001', servNm: '시험 &middot; �
 ok(e.condition.includes('①수급자, ②차상위') && !e.name.includes('&') && !JSON.stringify(e).includes('＆#'), '변환 뒤 문자 표기 없음: ' + e.condition);
 const ph = normalizeNational({ servId: 'WLF00000002', servNm: '전화 시험' }, { detail: { inqplCtadrList: [{ servSeDetailNm: '한국실명예방재단', servSeDetailLink: '02- 718-1102' }] }, aud: '어르신', today });
 ok(ph.extra.includes('한국실명예방재단 02-718-1102'), '전화번호 빈칸 붙이기: ' + ph.extra);
+// 상세 화면용 전체 글: 카드에는 짧게, 상세에는 지원 내용 모든 줄과 자르지 않은 자격
+const longSupport = '매월 본인 저축액 10만원 이상(매월 전월 23일부터 현월 22일까지 입금) 대비 정부지원금을 정액 매칭합니다.\r중위소득 50% 이하: 30만원 정액 매칭\r정책대상별 추가지원금 지급이 가능합니다.';
+const f = normalizeNational({ servId: 'WLF00000003', servNm: '저축 시험' }, { detail: { alwServCn: longSupport, tgtrDtlCn: '만 19세 이상 34세 이하 청년. ' + '가'.repeat(400) }, aud: '청년', today });
+ok(f.amount.length <= 60 && f.amount.endsWith('…'), '카드 지원 내용은 짧게: ' + f.amount);
+ok(f.full && f.full.amount.split('\n').length === 3 && f.full.amount.includes('30만원 정액 매칭') && !f.full.amount.includes('…'), '상세 지원 내용은 모든 줄: ' + (f.full && f.full.amount));
+ok(f.condition.endsWith('…') && f.full.condition.length > f.condition.length && !f.full.condition.endsWith('…'), '상세 자격은 자르지 않음');
+const s = normalizeNational({ servId: 'WLF00000004', servNm: '짧은 시험' }, { detail: { alwServCn: '월 20만원 지원' }, aud: '청년', today });
+ok(!s.full, '짧고 한 줄이면 full 없음');
 console.log(`중앙부처 변환 규칙 시험 ${n}개 통과`);

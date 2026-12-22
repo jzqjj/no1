@@ -3,7 +3,7 @@
 // 글자 정리 규칙(가운뎃점은 쉼표로, HTML 기호는 안전한 글자로)은 온통청년 변환기와 같습니다.
 // 인증키는 이 파일과 관계없습니다. 키는 수집 프로그램이 환경변수에서만 읽습니다.
 
-import { tidy, text, blank, cut, lines, url } from './ontong-normalize.mjs';
+import { tidy, text, blank, cut, lines, url, addFull, allLines } from './ontong-normalize.mjs';
 
 export const GU = ['동구', '중구', '서구', '유성구', '대덕구'];
 const DETAIL_BASE = 'https://www.gov.kr/portal/rcvfvrSvc/dtlEx/';   // 상세 주소가 없을 때 쓰는 정부24(보조금24) 주소
@@ -142,7 +142,8 @@ export function normalizeService(r, { cond = null, detail = null, today = new Da
   else { periodText = cut(text(pick('신청기한')), 40) || '신청 일정 확인'; status = '일정 확인'; }
 
   const desc = text(r.서비스목적요약 || d.서비스목적);
-  const amount = amountText(lines(pick('지원내용')), desc) || desc;
+  const supportLines = lines(pick('지원내용'));
+  const amount = amountText(supportLines, desc) || desc;
 
   const target = lines(pick('지원대상'));
   const cond1 = [gu ? `대전 ${gu} 거주` : '대전 거주', ...target].join(', ');
@@ -199,6 +200,7 @@ export function normalizeService(r, { cond = null, detail = null, today = new Da
   if (!blank(pick('선정기준'))) p.selectionRule = cut(text(pick('선정기준')), 120);
   if (gu) p.district = gu;
   if (online && online !== p.source) { p.source2 = online; p.source2Label = '온라인 신청'; }
+  addFull(p, { amount: allLines(supportLines, amount), condition: cond1, extra: extra.join('. '), method: methodMain });
   return p;
 }
 
