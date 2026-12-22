@@ -1,0 +1,92 @@
+# 매일 아침 온통청년(대전 청년정책), 정부24(대전 어르신 정책), 복지로(대전 청년, 어르신 복지서비스)에서 새 정책을 가져와 data 폴더의 파일을 갱신합니다.
+# 바뀐 내용이 있으면 저장소에 올리고, Vercel이 그걸 보고 사이트를 자동으로 다시 배포합니다.
+# 인증키는 저장소 Settings > Secrets and variables > Actions 에 넣어 둡니다.
+#   ONTONG_KEY_PLCY  온통청년 청년정책API 인증키
+#   DATA_GO_KR_KEY   공공데이터포털 일반 인증키(Decoding). 정부24, 복지로 수집에 같이 씀. 없으면 둘 다 건너뜀
+# 한쪽 수집이 실패해도 다른 쪽은 계속 갱신하고, 마지막에 실패로 표시해서 알 수 있게 합니다.
+# Actions 탭에서 "Run workflow" 버튼을 누르면 바로 한 번 실행할 수도 있습니다.
+
+name: 정책 자동 수집 (온통청년, 정부24, 복지로)
+
+on:
+  schedule:
+    - cron: '17 21 * * *'   # 매일 한국시간 오전 6시 17분
+  workflow_dispatch:
+    inputs:
+      debug:
+        description: '원자료를 실행 기록에 남길 수집 (고르는 규칙 점검용)'
+        type: choice
+        options: ['없음', '정부24', '복지로', '연결점검']
+        default: '없음'
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+
+      # 연결 점검: 인증키 없이 공공 API 주소에 접속만 해 봄 (Run workflow의 debug에서 '연결점검'을 고를 때만, 수집은 안 함)
+      - name: 공공 API 연결 점검
+        if: inputs.debug == '연결점검'
+        run: |
+          getent ahosts apis.data.go.kr | head -4 || true
+          for u in https://apis.data.go.kr/B554287/LocalGovernmentWelfareInformations/LcgvWelfarelist http://apis.data.go.kr/B554287/LocalGovernmentWelfareInformations/LcgvWelfarelist https://apis.data.go.kr/ https://www.data.go.kr/ https://api.odcloud.kr/api https://www.bokjiro.go.kr/; do
+            echo "$u -> $(curl -4 -m 25 -sS -o /dev/null -w '%{http_code} 연결 %{time_connect}s' "$u" 2>&1 | tr '\n' ' ')"
+          done
+
+      - name: 온통청년에서 대전 청년정책 가져오기
+        id: ontong
+        if: inputs.debug != '연결점검'
+        continue-on-error: true
+        env:
+          ONTONG_KEY_PLCY: ${{ secrets.ONTONG_KEY_PLCY }}
+          # 중앙부처, 공공기관의 전국 정책까지 넣으려면 아래 줄 맨 앞의 # 을 지우세요 (수백 건이 될 수 있음)
+          # ONTONG_SCOPE: all
+        run: node scripts/collect-ontong.mjs
+
+      - name: 정부24에서 대전 어르신 정책 가져오기
+        id: gov24
+        if: inputs.debug != '연결점검'
+        continue-on-error: true
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          GOV24_DEBUG: ${{ inputs.debug == '정부24' && '1' || '' }}
+        run: node scripts/collect-gov24.mjs
+
+      # 복지로(apis.data.go.kr)는 GitHub 서버에서 가끔 연결이 안 될 때가 있어서, 연결 실패는 경고만 남기고 기존 데이터를 지킴
+      - name: 복지로에서 대전 청년, 어르신 복지서비스 가져오기
+        id: bokjiro
+        if: inputs.debug != '연결점검'
+        continue-on-error: true
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          BOKJIRO_DEBUG: ${{ inputs.debug == '복지로' && '1' || '' }}
+        run: node scripts/collect-bokjiro.mjs
+
+      - name: 바뀐 내용이 있으면 저장소에 올리기
+        run: |
+          git config user.name "daejeonfit-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ontong-policies.js data/ontong-policies.json data/gov24-policies.js data/gov24-policies.json data/bokjiro-policies.js data/bokjiro-policies.json
+          if git diff --cached --quiet; then
+            echo "바뀐 정책이 없어요."
+          else
+            git commit -m "공공 정책 자동 갱신"
+            git push
+          fi
+
+      - name: 실패한 수집이 있으면 알리기
+        if: steps.ontong.outcome == 'failure' || steps.gov24.outcome == 'failure' || steps.bokjiro.outcome == 'failure'
+        run: |
+          echo "온통청년 수집: ${{ steps.ontong.outcome }}, 정부24 수집: ${{ steps.gov24.outcome }}, 복지로 수집: ${{ steps.bokjiro.outcome }}"
+          echo "실패한 쪽은 기존 데이터를 그대로 두었어요. 위의 단계 기록에서 이유를 확인해 주세요."
+          exit 1
