@@ -45,4 +45,6 @@ ok(notForResidents(details.WLF00001164) === null && notForResidents(details.WLF0
 ok(decodeEntities('&#9312;수급자 &rsquo;확인서&lsquo; &divide; 12 &amp;#9313;') === '①수급자 ’확인서‘ ÷ 12 ②', '문자 표기 풀기');
 const e = normalizeNational({ servId: 'WLF00000001', servNm: '시험 &middot; 서비스' }, { detail: { tgtrDtlCn: '65세 이상 &#9312;수급자, &#9313;차상위' }, aud: '어르신', today });
 ok(e.condition.includes('①수급자, ②차상위') && !e.name.includes('&') && !JSON.stringify(e).includes('＆#'), '변환 뒤 문자 표기 없음: ' + e.condition);
+const ph = normalizeNational({ servId: 'WLF00000002', servNm: '전화 시험' }, { detail: { inqplCtadrList: [{ servSeDetailNm: '한국실명예방재단', servSeDetailLink: '02- 718-1102' }] }, aud: '어르신', today });
+ok(ph.extra.includes('한국실명예방재단 02-718-1102'), '전화번호 빈칸 붙이기: ' + ph.extra);
 console.log(`중앙부처 변환 규칙 시험 ${n}개 통과`);

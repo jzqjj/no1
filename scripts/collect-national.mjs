@@ -32,7 +32,9 @@ const OUT = args.includes('--out') ? resolve(args[args.indexOf('--out') + 1]) : 
 const DEBUG = process.env.NATIONAL_DEBUG === '1';
 const now = new Date();
 const kst = args.includes('--today') ? args[args.indexOf('--today') + 1] : new Date(now.getTime() + 9 * 3600 * 1000).toISOString().slice(0, 10);
-const verifiedOn = kst.replace(/-/g, '.');
+// 다시 만들기(--rebuild)는 API를 확인하지 않으므로, 마지막 확인 날짜와 받은 목록 수는 지난번 값을 그대로 씀
+const prevPayload = (() => { try { return JSON.parse(readFileSync(join(OUT, 'national-policies.json'), 'utf8')); } catch { return null; } })();
+const verifiedOn = args.includes('--rebuild') && prevPayload?.updatedOn ? prevPayload.updatedOn : kst.replace(/-/g, '.');
 const today = new Date(kst + 'T00:00:00Z');
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 let calls = 0;
@@ -229,13 +231,14 @@ async function main() {
   // 저장된 상세는 지금 고른 서비스 것만 남김
   const keepIds = new Set(pickedAll.map(x => x.id));
   const items = Object.fromEntries(Object.entries(cache).filter(([id]) => keepIds.has(id)).sort(([a], [b]) => a.localeCompare(b)));
-  const payload = { updatedAt: now.toISOString(), updatedOn: verifiedOn, source: '복지로 중앙부처 복지서비스', fetched: rows.length, picked: pickedAll.length, waiting, skipped, count: policies.length, policies };
+  const keepOld = REBUILD && prevPayload;
+  const payload = { updatedAt: keepOld ? prevPayload.updatedAt : now.toISOString(), updatedOn: verifiedOn, source: '복지로 중앙부처 복지서비스', fetched: keepOld ? prevPayload.fetched : rows.length, picked: pickedAll.length, waiting, skipped, count: policies.length, policies };
   mkdirSync(OUT, { recursive: true });
   writeFileSync(join(OUT, 'national-policies.json'), JSON.stringify(payload, null, 1) + '\n');
   writeFileSync(join(OUT, 'national-policies.js'),
     '/* 자동으로 만든 파일입니다. 직접 고치지 마세요. scripts/collect-national.mjs 가 매일 새로 만듭니다. */\n' +
     'window.DAEJEONFIT_NATIONAL=' + JSON.stringify(payload) + ';\n');
-  writeFileSync(detailsPath, JSON.stringify({ 설명: '중앙부처 복지서비스 상세 응답을 저장해 둔 것입니다. 하루 호출 한도 때문에 scripts/collect-national.mjs 가 다시 쓰고, 오래된 것부터 새로 받습니다.', updatedAt: now.toISOString(), items }, null, 1) + '\n');
+  if (!REBUILD) writeFileSync(detailsPath, JSON.stringify({ 설명: '중앙부처 복지서비스 상세 응답을 저장해 둔 것입니다. 하루 호출 한도 때문에 scripts/collect-national.mjs 가 다시 쓰고, 오래된 것부터 새로 받습니다.', updatedAt: now.toISOString(), items }, null, 1) + '\n');
   const skipText = Object.entries(skipped).map(([k, v]) => `${k} ${v}건`).join(', ');
   console.log(`중앙부처 복지서비스 ${rows.length}건 중 ${pickedAll.length}건을 골라 ${policies.length}건을 저장했어요. (뺀 것: ${skipText || '없음'}, 상세를 기다리는 서비스 ${waiting}건, 형식 오류 ${broken}건, API 호출 ${calls}회)`);
   for (const p of policies.slice(0, 30)) console.log(`  - [${p.aud}] ${p.name} | ${p.type} | ${p.period}`);

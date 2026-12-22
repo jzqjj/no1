@@ -89,9 +89,11 @@ export function normalizeNational(r0, { detail = null, aud = '어르신', life =
   const applyText = (applyLine ? applyLine.value : '') || tidy(d.aplyMtdCn, { keepLines: true });
   const how = methodText(split(applyText));
   const applyUrl = url(applyRows.map(x => x.value).find(isUrl) || (tidy(applyText).match(/https?:\/\/[^\s()<>"']+/) || [])[0]);
-  const contactRows = rowsOf(d.inqplCtadrList).filter(x => !isUrl(x.value));
+  // 전화번호 안의 빈칸('02- 718-1102')은 붙여서 번호가 끊기지 않게 함 (화면의 전화 연결이 번호를 제대로 찾도록)
+  const phone = s => String(s ?? '').replace(/(\d)\s*-\s*(?=\d)/g, '$1-');
+  const contactRows = rowsOf(d.inqplCtadrList).filter(x => !isUrl(x.value)).map(x => ({ ...x, value: phone(x.value) }));
   const contacts = contactRows.map(c => [c.name, c.value].filter(Boolean).join(' '));
-  const rep = text(pick('rprsCtadr'));
+  const rep = phone(text(pick('rprsCtadr')));
   if (!contacts.length && rep) contacts.push(rep);
   const homepage = url(rowsOf(d.inqplHmpgReldList).map(x => x.value).find(isUrl) || '');
   const link = url(r?.servDtlLink ?? d.servDtlLink);
