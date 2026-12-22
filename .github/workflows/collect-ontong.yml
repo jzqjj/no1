@@ -1,4 +1,5 @@
 # 매일 아침 온통청년(대전 청년정책), 정부24(대전 어르신 정책), 복지로(대전 청년, 어르신 복지서비스)에서 새 정책을 가져와 data 폴더의 파일을 갱신합니다.
+# 이어서 원작자가 손으로 넣은 정책을 같은 목록(과 복지로 중앙부처 복지서비스)에서 찾아 날짜와 종료 여부를 확인합니다 (data/seed-status.js).
 # 바뀐 내용이 있으면 저장소에 올리고, Vercel이 그걸 보고 사이트를 자동으로 다시 배포합니다.
 # 인증키는 저장소 Settings > Secrets and variables > Actions 에 넣어 둡니다.
 #   ONTONG_KEY_PLCY  온통청년 청년정책API 인증키
@@ -16,7 +17,7 @@ on:
       debug:
         description: '원자료를 실행 기록에 남길 수집 (고르는 규칙 점검용)'
         type: choice
-        options: ['없음', '정부24', '복지로', '연결점검']
+        options: ['없음', '정부24', '복지로', '연결점검', '짝찾기']
         default: '없음'
 
 permissions:
@@ -72,11 +73,24 @@ jobs:
           BOKJIRO_DEBUG: ${{ inputs.debug == '복지로' && '1' || '' }}
         run: node scripts/collect-bokjiro.mjs
 
+      # 원작자 정책 자동 확인: 위 세 수집이 남긴 목록(.cache)과 복지로 중앙부처 복지서비스 목록에서 data/seed-links.json 의 짝을 찾아 확인
+      # debug에서 '짝찾기'를 고르면 정책마다 짝 후보를 실행 기록에 남기기만 함
+      - name: 원작자 정책 자동 확인
+        id: seeds
+        if: inputs.debug != '연결점검'
+        continue-on-error: true
+        env:
+          DATA_GO_KR_KEY: ${{ secrets.DATA_GO_KR_KEY }}
+          SEEDS_FIND: ${{ inputs.debug == '짝찾기' && '1' || '' }}
+        run: node scripts/check-seeds.mjs
+
       - name: 바뀐 내용이 있으면 저장소에 올리기
         run: |
           git config user.name "daejeonfit-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ontong-policies.js data/ontong-policies.json data/gov24-policies.js data/gov24-policies.json data/bokjiro-policies.js data/bokjiro-policies.json
+          for f in data/ontong-policies.js data/ontong-policies.json data/gov24-policies.js data/gov24-policies.json data/bokjiro-policies.js data/bokjiro-policies.json data/seed-status.js data/seed-status.json; do
+            if [ -f "$f" ]; then git add "$f"; fi
+          done
           if git diff --cached --quiet; then
             echo "바뀐 정책이 없어요."
           else
@@ -85,8 +99,8 @@ jobs:
           fi
 
       - name: 실패한 수집이 있으면 알리기
-        if: steps.ontong.outcome == 'failure' || steps.gov24.outcome == 'failure' || steps.bokjiro.outcome == 'failure'
+        if: steps.ontong.outcome == 'failure' || steps.gov24.outcome == 'failure' || steps.bokjiro.outcome == 'failure' || steps.seeds.outcome == 'failure'
         run: |
-          echo "온통청년 수집: ${{ steps.ontong.outcome }}, 정부24 수집: ${{ steps.gov24.outcome }}, 복지로 수집: ${{ steps.bokjiro.outcome }}"
+          echo "온통청년 수집: ${{ steps.ontong.outcome }}, 정부24 수집: ${{ steps.gov24.outcome }}, 복지로 수집: ${{ steps.bokjiro.outcome }}, 원작자 정책 확인: ${{ steps.seeds.outcome }}"
           echo "실패한 쪽은 기존 데이터를 그대로 두었어요. 위의 단계 기록에서 이유를 확인해 주세요."
           exit 1

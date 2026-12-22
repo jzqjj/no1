@@ -17,6 +17,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { normalize, planTaskLookup, daejeonScope, keep } from './ontong-normalize.mjs';
+import { saveCache } from './seed-cache.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const API = 'https://www.youthcenter.go.kr/go/ythip/getPlcy';
@@ -81,6 +82,10 @@ async function main() {
       await new Promise(r => setTimeout(r, 300));
     }
     if (raw.length < total) console.warn(`주의: 전체 ${total}건 중 ${raw.length}건만 가져왔어요. MAX_PAGES 또는 PAGE_SIZE를 늘려 주세요.`);
+    // 원작자 정책 자동 확인이 같은 목록을 쓰도록 남김 (담당자 이름 칸은 남기지 않음)
+    if (raw.length >= total) saveCache('ontong.json', raw.map(r => ({ plcyNo: r.plcyNo, plcyNm: r.plcyNm, aplyPrdSeCd: r.aplyPrdSeCd, aplyYmd: r.aplyYmd,
+      bizPrdBgngYmd: r.bizPrdBgngYmd, bizPrdEndYmd: r.bizPrdEndYmd, sprvsnInstCdNm: r.sprvsnInstCdNm, operInstCdNm: r.operInstCdNm, rgtrInstCdNm: r.rgtrInstCdNm,
+      rgtrHghrkInstCdNm: r.rgtrHghrkInstCdNm, rgtrUpInstCdNm: r.rgtrUpInstCdNm, zipCd: r.zipCd, lastMdfcnDt: r.lastMdfcnDt, refUrlAddr1: r.refUrlAddr1, aplyUrlAddr: r.aplyUrlAddr, scope: daejeonScope(r) || '' })));
   }
 
   const treePath = join(ROOT, 'data', 'plan-tree.json');

@@ -15,6 +15,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseXml, asList } from './xml-lite.mjs';
 import { pickService, normalizeService, keepService } from './bokjiro-normalize.mjs';
+import { saveCache } from './seed-cache.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://apis.data.go.kr/B554287/LocalGovernmentWelfareInformations/';
@@ -105,6 +106,7 @@ async function main() {
       return;
     }
     list = await listDaejeon(key);
+    if (list.length) saveCache('bokjiro-local.json', list);   // 원작자 정책 자동 확인이 같은 목록을 씀
     if (!list.length) {
       console.error('복지로에서 대전 서비스를 하나도 받지 못했어요. 활용신청 승인이나 공공데이터포털 점검을 확인해 주세요. 기존 데이터는 그대로 둡니다.');
       process.exit(2);

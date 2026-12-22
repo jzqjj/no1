@@ -13,6 +13,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { normalizeService, isDaejeonOrg, isSenior, keepService } from './gov24-normalize.mjs';
+import { saveCache } from './seed-cache.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const BASE = 'https://api.odcloud.kr/api/gov24/v3/';
@@ -97,6 +98,9 @@ async function main() {
       process.exit(2);
     }
     console.log(`소관기관유형: ${count(list, '소관기관유형')}`);
+    // 원작자 정책 자동 확인이 같은 전국 목록을 쓰도록 남김
+    saveCache('gov24.json', list.map(r => ({ 서비스ID: r.서비스ID, 서비스명: r.서비스명, 소관기관명: r.소관기관명, 소관기관유형: r.소관기관유형, 부서명: r.부서명,
+      신청기한: r.신청기한, 수정일시: r.수정일시, 등록일시: r.등록일시, 상세조회URL: r.상세조회URL, 서비스분야: r.서비스분야, 사용자구분: r.사용자구분 })));
   }
 
   const daejeon = list.filter(isDaejeonOrg);
